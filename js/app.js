@@ -7,6 +7,7 @@
     KS: "Kansas",
     MS: "Mississippi",
     NM: "New Mexico",
+    CO: "Colorado",
   };
 
   const SEASON_COLORS = {
@@ -87,7 +88,7 @@
       season: els.season.value,
       month: els.month.value,
       state: els.state.value,
-      radius: Number(els.radius.value),
+      radius: els.radius.value,
       length: els.length.value,
       tba: els.tba.checked,
     };
@@ -100,7 +101,7 @@
       if (f.season !== "all" && event.season !== f.season) return false;
       if (f.month !== "all" && String(event.month) !== f.month) return false;
       if (f.state !== "all" && event.st !== f.state) return false;
-      if (event.mi > f.radius) return false;
+      if (f.radius !== "all" && event.mi > Number(f.radius)) return false;
       if (!matchesLength(event, f.length)) return false;
       if (f.q) {
         const hay = [event.name, event.city, event.st, STATE_NAMES[event.st], event.dist, event.terrain, event.dateLabel]
@@ -278,7 +279,7 @@
     if (fit && list.length) {
       const bounds = L.latLngBounds(list.map(function (event) { return [event.lat, event.lng]; }));
       bounds.extend([home.lat, home.lng]);
-      map.fitBounds(bounds.pad(0.12));
+      map.fitBounds(bounds.pad(0.16), { maxZoom: 7 });
     }
   }
 
@@ -287,7 +288,7 @@
     els.season.value = "all";
     els.month.value = "all";
     els.state.value = "all";
-    els.radius.value = "600";
+    els.radius.value = "all";
     els.length.value = "all";
     els.tba.checked = false;
     selectedId = null;
@@ -296,7 +297,7 @@
   }
 
   function initMap() {
-    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([31.4, -97.2], 6);
+    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([34.2, -99.4], 5);
     setBasemap("voyager");
     L.circle([home.lat, home.lng], {
       radius: home.radiusMi * 1609.344,

@@ -2304,6 +2304,1764 @@
         }
       ],
       "terrain": "Big Bend desert, gravel park roads, sand, and singletrack. Organizer notes very challenging sections."
+    },
+    {
+      "id": "lazy-llama",
+      "name": "Lazy Llama Gravel Ride",
+      "start": "2027-10-09",
+      "dateLabel": "Oct 9, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Mounds",
+      "st": "OK",
+      "lat": 35.876403,
+      "lng": -96.061037,
+      "mi": 400,
+      "dist": "12, 25, 50 mi, plus a shared-cash 100 mi route",
+      "url": "https://www.bikereg.com/78110",
+      "status": "confirmed",
+      "distancesMi": [
+        12,
+        25,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78110",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78110"
+        }
+      ],
+      "terrain": "New gravel event in Mounds, south of Tulsa (Big Wheel Events / Bixby Bicycles)."
+    },
+    {
+      "id": "black-towns-ok",
+      "name": "Black Towns of Oklahoma Bike Tour",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Muskogee",
+      "st": "OK",
+      "lat": 35.745219,
+      "lng": -95.372376,
+      "mi": 403,
+      "dist": "12, 25, 45, 60 mi road/gravel routes, plus Gravel 25 mi and Gravel 45 mi options",
+      "url": "https://www.bikereg.com/78676",
+      "status": "confirmed",
+      "distancesMi": [
+        12,
+        25,
+        45,
+        60
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78676",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78676"
+        }
+      ],
+      "terrain": "Road and gravel tour from Muskogee visiting historic Black towns (Tullahassee, Red Bird, Taft, Summit, Rentiesville); shuttle returns on some routes."
+    },
+    {
+      "id": "mega-mid-south",
+      "name": "Mega Mid South",
+      "start": "",
+      "dateLabel": "2027 TBA (typically October; 2026 grand depart was Oct 17)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Stillwater",
+      "st": "OK",
+      "lat": 36.115631,
+      "lng": -97.058572,
+      "mi": 406,
+      "dist": "300 mi self-supported gravel loop (free, no entry fee)",
+      "url": "https://www.midsouthgravel.com/mega",
+      "status": "tba",
+      "distancesMi": [
+        300
+      ],
+      "elevation": "Mega Mid South route: 301.3 mi, 15,530 ft",
+      "elevationNote": "From the official Mega Mid South RideWithGPS route embedded on midsouthgravel.com/mega. 2027 grand depart date not announced as of Dec 21, 2026.",
+      "courseUrl": "https://www.midsouthgravel.com/mega",
+      "routeMaps": [
+        {
+          "label": "Official Mega Mid South page",
+          "url": "https://www.midsouthgravel.com/mega"
+        },
+        {
+          "label": "Mega Mid South RideWithGPS",
+          "url": "https://ridewithgps.com/routes/47271129"
+        }
+      ],
+      "terrain": "All historical Mid South routes through the Cross Timbers, starting and ending at District Bicycles in Stillwater."
+    },
+    {
+      "id": "osage-passage",
+      "name": "Osage Passage",
+      "start": "",
+      "dateLabel": "2027 TBA (typically early October; 2026 was Oct 2\u20134)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Zink Ranch (Skiatook)",
+      "st": "OK",
+      "lat": 36.298058,
+      "lng": -96.188296,
+      "mi": 426,
+      "dist": "12, 38, 60 mi (2026 routes); longer 100 mi and 300 mi XL options listed in prior editions",
+      "url": "https://www.osagepassage.com/",
+      "status": "tba",
+      "distancesMi": [
+        12,
+        38,
+        60
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.osagepassage.com/routes",
+      "routeMaps": [
+        {
+          "label": "Official routes page",
+          "url": "https://www.osagepassage.com/routes"
+        }
+      ],
+      "terrain": "Osage County prairie gravel; 2026 38 mi route had 25 mi of gravel and over 2,000 ft of climbing."
+    },
+    {
+      "id": "rock-island-ride",
+      "name": "Rock Island Ride",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late September/early October; 2026 was Oct 3)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Chickasha",
+      "st": "OK",
+      "lat": 35.051216,
+      "lng": -97.937004,
+      "mi": 331,
+      "dist": "41 mi gravel route, plus road routes of 10, 28, 42, 63 mi (2026)",
+      "url": "https://wheelbrothers.com/rock-island-ride/",
+      "status": "tba",
+      "distancesMi": [
+        41
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://wheelbrothers.com/rock-island-ride/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://wheelbrothers.com/rock-island-ride/"
+        }
+      ],
+      "terrain": "Charity ride from downtown Chickasha with one gravel route."
+    },
+    {
+      "id": "illinois-river-ramble",
+      "name": "Illinois River Ramble",
+      "start": "",
+      "dateLabel": "2027 TBA (typically mid November; 2026 was Nov 14)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Tahlequah",
+      "st": "OK",
+      "lat": 35.91537,
+      "lng": -94.969956,
+      "mi": 422,
+      "dist": "30, 62 mi (ride, not a race)",
+      "url": "https://www.tahlequahtrails.org/event-details/illinois-river-ramble-2026",
+      "status": "tba",
+      "distancesMi": [
+        30,
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.tahlequahtrails.org/event-details/illinois-river-ramble-2026",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.tahlequahtrails.org/event-details/illinois-river-ramble-2026"
+        }
+      ],
+      "terrain": "Gravel backroads of Cherokee and Adair counties; 62 mi route has a lot of climbing and chunky roads."
+    },
+    {
+      "id": "caja-gravel-santa-fe",
+      "name": "Santa Fe Century \u2013 Caja Gravel\u00f3n & Caja Gravelito",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027 (gravel day; Santa Fe Century weekend May 7\u20139)",
+      "month": 5,
+      "season": "Spring",
+      "city": "Santa Fe",
+      "st": "NM",
+      "lat": 35.68761,
+      "lng": -105.938456,
+      "mi": 604,
+      "dist": "Caja Gravel\u00f3n ~55 mi, Caja Gravelito ~25 mi (Saturday gravel rides)",
+      "url": "https://www.santafecentury.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        55
+      ],
+      "elevation": "2027 Caja Gravel 53.0 mi: 2,369 ft \u00b7 2027 Caja Gravelito 24.6 mi: 1,221 ft",
+      "elevationNote": "From the official 2027 RideWithGPS routes embedded on santafecentury.com/maps.",
+      "courseUrl": "https://www.santafecentury.com/maps/",
+      "routeMaps": [
+        {
+          "label": "Official maps page",
+          "url": "https://www.santafecentury.com/maps/"
+        },
+        {
+          "label": "Caja Gravel 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56411897",
+          "year": "2027"
+        },
+        {
+          "label": "Caja Gravelito 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57489101",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Gravel through Caja del Rio, the Ortiz Mountains and Galisteo Basin."
+    },
+    {
+      "id": "charcoal-burner",
+      "name": "Vermejo Charcoal Burner Gravel",
+      "start": "2027-05-15",
+      "dateLabel": "May 15, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Raton (Vermejo Park Ranch)",
+      "st": "NM",
+      "lat": 36.897923,
+      "lng": -104.435482,
+      "mi": 598,
+      "dist": "41, 66, 99 mi",
+      "url": "https://charcoalburnergravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        41,
+        66,
+        99
+      ],
+      "elevation": "Long 99.1 mi: 6,412 ft \u00b7 Medium 66.5 mi: 4,593 ft \u00b7 Short 40.9 mi: 3,063 ft",
+      "elevationNote": "From the official RideWithGPS course links on charcoalburnergravel.com (routes labeled 2026 long/medium and 2025 short).",
+      "courseUrl": "https://charcoalburnergravel.com/",
+      "routeMaps": [
+        {
+          "label": "Long 99 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/45144758"
+        },
+        {
+          "label": "Medium 66 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54518103"
+        },
+        {
+          "label": "Short 41 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/45425745"
+        }
+      ],
+      "terrain": "Private two-track ranch roads, rural dirt and gravel on the 558,000-acre Vermejo Park Ranch."
+    },
+    {
+      "id": "day-of-the-tread",
+      "name": "Day of the Tread \u2013 Bosque Boneshaker Gravel Grinder",
+      "start": "2027-10-23",
+      "dateLabel": "Oct 23, 2027 (gravel day; weekend Oct 23\u201324)",
+      "month": 10,
+      "season": "Fall",
+      "city": "Albuquerque",
+      "st": "NM",
+      "lat": 35.0841,
+      "lng": -106.65099,
+      "mi": 615,
+      "dist": "8, 17, 31, 50, 73 mi (about 60% paved, 40% dirt)",
+      "url": "https://dayofthetread.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        8,
+        17,
+        31,
+        50,
+        73
+      ],
+      "elevation": "2026 routes: 50 mi 2,271 ft \u00b7 73 mi 2,292 ft",
+      "elevationNote": "From the 2026 RideWithGPS routes linked on dayofthetread.com/boneshaker-gravel-grinder; 2027 routes not posted.",
+      "courseUrl": "https://dayofthetread.com/boneshaker-gravel-grinder/",
+      "routeMaps": [
+        {
+          "label": "Official Bosque Boneshaker page",
+          "url": "https://dayofthetread.com/boneshaker-gravel-grinder/"
+        },
+        {
+          "label": "2026 50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55214367",
+          "year": "2026"
+        },
+        {
+          "label": "2026 73 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/52319007",
+          "year": "2026"
+        },
+        {
+          "label": "2026 31 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/48299313",
+          "year": "2026"
+        },
+        {
+          "label": "2026 17 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/48284584",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Bosque riverside trails, canal levee roads and a gentle climb toward the Sandias; Day of the Dead themed."
+    },
+    {
+      "id": "svr-feb",
+      "name": "South Valley Roubaix (February)",
+      "start": "",
+      "dateLabel": "2027 TBA (typically February; 2026 was Feb 21)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Albuquerque",
+      "st": "NM",
+      "lat": 35.084103,
+      "lng": -106.650985,
+      "mi": 615,
+      "dist": "About 42 mi (5 laps of ~8 mi), 3-lap option ~25.5 mi (2026) \u2013 free Dusty Roadrunner series",
+      "url": "https://dustyroadrunner.weebly.com/february-21---south-valley-roubaix.html",
+      "status": "tba",
+      "distancesMi": [
+        26,
+        42
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://dustyroadrunner.weebly.com/february-21---south-valley-roubaix.html",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://dustyroadrunner.weebly.com/february-21---south-valley-roubaix.html"
+        }
+      ],
+      "terrain": "Mostly flat mix of pavement and dirt roads in Albuquerque's South Valley / wildlife refuge."
+    },
+    {
+      "id": "pi-day-roubaix",
+      "name": "Pi Day Roubaix",
+      "start": "",
+      "dateLabel": "2027 TBA (typically mid March; 2026 was Mar 14)",
+      "month": 0,
+      "season": "TBA",
+      "city": "La Cueva (Mora County)",
+      "st": "NM",
+      "lat": 35.872358,
+      "lng": -106.642871,
+      "mi": 644,
+      "dist": "28, 49 mi (2026)",
+      "url": "https://www.gravelcalendar.com/events/pi-day-roubaix-50-30-1770672769917x595604827078918100",
+      "status": "tba",
+      "distancesMi": [
+        28,
+        49
+      ],
+      "elevation": "2026 routes: 28 mi 1,375 ft \u00b7 49 mi 2,534 ft",
+      "elevationNote": "From the organizer-listed RideWithGPS routes on the nmgravel Gravel Calendar event page (2026 edition).",
+      "courseUrl": "https://www.gravelcalendar.com/events/pi-day-roubaix-50-30-1770672769917x595604827078918100",
+      "routeMaps": [
+        {
+          "label": "Gravel Calendar event page",
+          "url": "https://www.gravelcalendar.com/events/pi-day-roubaix-50-30-1770672769917x595604827078918100"
+        },
+        {
+          "label": "Pi day Roubaix 49 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53677253",
+          "year": "2026"
+        },
+        {
+          "label": "Le Petite Roubaix 28 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54080044",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Mora County dirt-road climbs (canyon des coyotes, Clevelandberg, Morphyberg); 50\u201360% gravel."
+    },
+    {
+      "id": "withington",
+      "name": "Withington",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late April; 2026 was Apr 25)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Magdalena",
+      "st": "NM",
+      "lat": 34.11699,
+      "lng": -107.243372,
+      "mi": 616,
+      "dist": "38 mi (2026) \u2013 free Dusty Roadrunner series",
+      "url": "https://dustyroadrunner.weebly.com/april-25th---withington.html",
+      "status": "tba",
+      "distancesMi": [
+        38
+      ],
+      "elevation": "38 mi: ~4,000 ft (organizer description, 2026 course)",
+      "elevationNote": "Organizer states the 2026 course \"packs ~4,000 feet of climbing\".",
+      "courseUrl": "https://dustyroadrunner.weebly.com/april-25th---withington.html",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://dustyroadrunner.weebly.com/april-25th---withington.html"
+        },
+        {
+          "label": "Withington Strava route",
+          "url": "https://www.strava.com/routes/3333676919441949386"
+        }
+      ],
+      "terrain": "Up-and-down forest roads in the pines near Magdalena, climbing to Monica Saddle."
+    },
+    {
+      "id": "el-rito-epic",
+      "name": "El Rito Epic",
+      "start": "",
+      "dateLabel": "2027 TBA (typically June; 2026 was Jun 20)",
+      "month": 0,
+      "season": "TBA",
+      "city": "El Rito",
+      "st": "NM",
+      "lat": 36.344161,
+      "lng": -106.188001,
+      "mi": 643,
+      "dist": "Multiple course options (2026) \u2013 free Dusty Roadrunner series",
+      "url": "https://dustyroadrunner.weebly.com/june-20th---el-rito-epic.html",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://dustyroadrunner.weebly.com/june-20th---el-rito-epic.html",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://dustyroadrunner.weebly.com/june-20th---el-rito-epic.html"
+        },
+        {
+          "label": "El Rito route 1 Strava",
+          "url": "https://www.strava.com/routes/3494577355737761248"
+        },
+        {
+          "label": "El Rito route 2 Strava",
+          "url": "https://www.strava.com/routes/3494579936456675808"
+        },
+        {
+          "label": "El Rito route 3 Strava",
+          "url": "https://www.strava.com/routes/3494584915363871482"
+        },
+        {
+          "label": "El Rito route 4 Strava",
+          "url": "https://www.strava.com/routes/3494588140877439540"
+        }
+      ],
+      "terrain": "Northern NM mountains on Tour Divide / CDT roads; lots of climbing."
+    },
+    {
+      "id": "maxwell-house-grind",
+      "name": "Maxwell House Grind",
+      "start": "",
+      "dateLabel": "2027 TBA (typically early June; 2026 was Jun 6)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Maxwell",
+      "st": "NM",
+      "lat": 36.541502,
+      "lng": -104.543571,
+      "mi": 584,
+      "dist": "33, 74 mi (2026)",
+      "url": "https://www.gravelcalendar.com/events/maxwell-house-grind-1749682927518x875951463601274900",
+      "status": "tba",
+      "distancesMi": [
+        33,
+        74
+      ],
+      "elevation": "2026 routes: Short Shot 33 mi 1,212 ft \u00b7 Double Espresso 74 mi 3,670 ft",
+      "elevationNote": "From the organizer-listed route stats on the nmgravel Gravel Calendar event page (2026 edition).",
+      "courseUrl": "https://www.gravelcalendar.com/events/maxwell-house-grind-1749682927518x875951463601274900",
+      "routeMaps": [
+        {
+          "label": "Gravel Calendar event page",
+          "url": "https://www.gravelcalendar.com/events/maxwell-house-grind-1749682927518x875951463601274900"
+        },
+        {
+          "label": "Short Shot 33 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55085866",
+          "year": "2026"
+        },
+        {
+          "label": "Maxwell House Grind 74 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55085887",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Mostly dirt/gravel (90\u201395%) on the northeastern NM plains."
+    },
+    {
+      "id": "quartz-hill",
+      "name": "Quartz Hill",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late August; 2026 was Aug 30)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Grants",
+      "st": "NM",
+      "lat": 35.154123,
+      "lng": -107.859096,
+      "mi": 678,
+      "dist": "Short, medium and long loops (2026) \u2013 free Dusty Roadrunner series",
+      "url": "https://dustyroadrunner.weebly.com/august-30---quartz-hill.html",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://dustyroadrunner.weebly.com/august-30---quartz-hill.html",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://dustyroadrunner.weebly.com/august-30---quartz-hill.html"
+        },
+        {
+          "label": "Quartz Hill route 1 Strava",
+          "url": "https://www.strava.com/routes/3521691633114972272"
+        },
+        {
+          "label": "Quartz Hill route 2 Strava",
+          "url": "https://www.strava.com/routes/3521700131566851848"
+        },
+        {
+          "label": "Quartz Hill route 3 Strava",
+          "url": "https://www.strava.com/routes/3521708803054208400"
+        }
+      ],
+      "terrain": "Around Mt. Sedgwick south of Grants, with gravel-bikeable singletrack."
+    },
+    {
+      "id": "svr-sept",
+      "name": "South Valley Roubaix (September)",
+      "start": "",
+      "dateLabel": "2027 TBA (typically September; 2026 was Sep 20)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Albuquerque",
+      "st": "NM",
+      "lat": 35.084103,
+      "lng": -106.650985,
+      "mi": 615,
+      "dist": "About 35 mi (5 laps), 3-lap option ~21 mi (2026) \u2013 free Dusty Roadrunner series",
+      "url": "https://dustyroadrunner.weebly.com/september-20---south-valley-roubaix.html",
+      "status": "tba",
+      "distancesMi": [
+        21,
+        35
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://dustyroadrunner.weebly.com/september-20---south-valley-roubaix.html",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://dustyroadrunner.weebly.com/september-20---south-valley-roubaix.html"
+        },
+        {
+          "label": "South Valley Roubaix lap Strava",
+          "url": "https://www.strava.com/routes/3459745423432050646"
+        }
+      ],
+      "terrain": "Mostly flat mix of pavement and dirt roads in the South Valley."
+    },
+    {
+      "id": "quebradas-kraken",
+      "name": "Quebradas Desert Kraken",
+      "start": "",
+      "dateLabel": "2027 TBA (typically November; 2026 was Nov 8)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Socorro",
+      "st": "NM",
+      "lat": 34.057286,
+      "lng": -106.89308,
+      "mi": 595,
+      "dist": "Short, long and XL courses (2026) \u2013 free Dusty Roadrunner series",
+      "url": "https://dustyroadrunner.weebly.com/november-8th---quebradas-desert-kraken.html",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://dustyroadrunner.weebly.com/november-8th---quebradas-desert-kraken.html",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://dustyroadrunner.weebly.com/november-8th---quebradas-desert-kraken.html"
+        },
+        {
+          "label": "Quebradas route 1 Strava",
+          "url": "https://www.strava.com/routes/2900485824094834714"
+        },
+        {
+          "label": "Quebradas route 2 Strava",
+          "url": "https://www.strava.com/routes/2900496094110166520"
+        },
+        {
+          "label": "Quebradas route 3 Strava",
+          "url": "https://www.strava.com/routes/3156287559582801446"
+        }
+      ],
+      "terrain": "Quebradas backcountry badlands and Rio Grande bosque trails east of Socorro."
+    },
+    {
+      "id": "old-man-winter",
+      "name": "Old Man Winter Bike Rally & Run",
+      "start": "2027-02-07",
+      "dateLabel": "Feb 7, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Lyons",
+      "st": "CO",
+      "lat": 40.224432,
+      "lng": -105.270532,
+      "mi": 808,
+      "dist": "23, 40, 75 mi rides (plus runs)",
+      "url": "https://www.oldmanwinterrally.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        23,
+        40,
+        75
+      ],
+      "elevation": "2027 routes: 23 mi 832 ft \u00b7 40 mi 1,649 ft \u00b7 75 mi 5,607 ft",
+      "elevationNote": "From the RideWithGPS routes labeled \"2027\" embedded on oldmanwinterrally.com. Organizer notes course details are subject to 2027 confirmation.",
+      "courseUrl": "https://www.oldmanwinterrally.com/",
+      "routeMaps": [
+        {
+          "label": "Official event site",
+          "url": "https://www.oldmanwinterrally.com/"
+        },
+        {
+          "label": "2027 23 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57560878",
+          "year": "2027"
+        },
+        {
+          "label": "2027 40 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57486515",
+          "year": "2027"
+        },
+        {
+          "label": "2027 75 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57485867",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Winter mixed-terrain Boulder County roads; may be snow-packed."
+    },
+    {
+      "id": "desert-gravel",
+      "name": "Desert Gravel",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Fruita",
+      "st": "CO",
+      "lat": 39.158883,
+      "lng": -108.733641,
+      "mi": 875,
+      "dist": "30, 50, 75, 100, 125 mi",
+      "url": "https://www.desertgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        50,
+        75,
+        100,
+        125
+      ],
+      "elevation": "Fruitadens 31.6 mi: 1,172 ft \u00b7 Pterodactyl 51.1 mi: 2,388 ft \u00b7 Stegosaurus 76.2 mi: 3,615 ft \u00b7 Triceratops 102 mi: 5,224 ft \u00b7 Utahraptor 123.5 mi: 6,496 ft",
+      "elevationNote": "From the official course pages on desertgravel.com (course maps labeled 2026).",
+      "courseUrl": "https://www.desertgravel.com/the-course",
+      "routeMaps": [
+        {
+          "label": "Official course page",
+          "url": "https://www.desertgravel.com/the-course"
+        },
+        {
+          "label": "Fruitadens 30 mi",
+          "url": "https://www.desertgravel.com/fruitadens-30miles"
+        },
+        {
+          "label": "Pterodactyl 50 mi",
+          "url": "https://www.desertgravel.com/pterodactyl-50miles"
+        },
+        {
+          "label": "Stegosaurus 75 mi",
+          "url": "https://www.desertgravel.com/stegosaurus-75miles"
+        },
+        {
+          "label": "Triceratops 100 mi",
+          "url": "https://www.desertgravel.com/triceratops-100miles"
+        },
+        {
+          "label": "Utahraptor 125 mi",
+          "url": "https://www.desertgravel.com/utahraptor-125miles"
+        }
+      ],
+      "terrain": "High-desert gravel along the Colorado/Utah borderlands."
+    },
+    {
+      "id": "dirty-edge",
+      "name": "The Dirty Edge Gravel (Adventure Fest)",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Fruita",
+      "st": "CO",
+      "lat": 39.158883,
+      "lng": -108.733641,
+      "mi": 875,
+      "dist": "50K (~33 mi)",
+      "url": "https://geminiadventures.com/bike/adventure-fest/adventure-fest-the-dirty-edge-gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        33
+      ],
+      "elevation": "50K (~33 mi): ~2,200 ft",
+      "elevationNote": "Organizer course breakdown on the official Dirty Edge page.",
+      "courseUrl": "https://geminiadventures.com/bike/adventure-fest/adventure-fest-the-dirty-edge-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://geminiadventures.com/bike/adventure-fest/adventure-fest-the-dirty-edge-gravel"
+        },
+        {
+          "label": "Dirty Edge RideWithGPS",
+          "url": "https://ridewithgps.com/routes/51012879"
+        }
+      ],
+      "terrain": "100% gravel/dirt in the North Fruita Desert (18 Road), Book Cliffs."
+    },
+    {
+      "id": "wild-horse",
+      "name": "Wild Horse Gravel",
+      "start": "2027-05-15",
+      "dateLabel": "May 15\u201316, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "De Beque",
+      "st": "CO",
+      "lat": 39.334775,
+      "lng": -108.215286,
+      "mi": 862,
+      "dist": "30 (Hoedown), 77 (Gunslinger), 95 (Mustang) mi",
+      "url": "https://geminiadventures.com/bike/wild-horse-gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        77,
+        95
+      ],
+      "elevation": "2027 Hoedown 30.4 mi: 2,117 ft \u00b7 2027 Gunslinger 76.6 mi: 6,049 ft \u00b7 2027 Mustang 97.3 mi: 7,983 ft",
+      "elevationNote": "From the official 2027 RideWithGPS routes linked on the Gemini Adventures Wild Horse page.",
+      "courseUrl": "https://geminiadventures.com/bike/wild-horse-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://geminiadventures.com/bike/wild-horse-gravel"
+        },
+        {
+          "label": "Hoedown 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57843105",
+          "year": "2027"
+        },
+        {
+          "label": "Gunslinger 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57102710",
+          "year": "2027"
+        },
+        {
+          "label": "Mustang 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55845794",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Rugged western Colorado gravel and ranch roads, including private High Lonesome Ranch roads."
+    },
+    {
+      "id": "outlaw-gravel",
+      "name": "Outlaw Gravel",
+      "start": "2027-05-23",
+      "dateLabel": "May 23, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Steamboat Springs",
+      "st": "CO",
+      "lat": 40.4848,
+      "lng": -106.831735,
+      "mi": 871,
+      "dist": "40, 66 mi (solo or team of 2)",
+      "url": "https://runsignup.com/Race/CO/SteamboatSprings/OUTLAWGRAVEL",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        66
+      ],
+      "elevation": "Long course (2027 route): 67.0 mi, 4,723 ft",
+      "elevationNote": "From the RideWithGPS route \"Outlaw Gravel Long Course 2027\" shown on The Gravel Stash Outlaw page; short-course elevation not published.",
+      "courseUrl": "https://runsignup.com/Race/CO/SteamboatSprings/OUTLAWGRAVEL",
+      "routeMaps": [
+        {
+          "label": "Registration / course info",
+          "url": "https://runsignup.com/Race/CO/SteamboatSprings/OUTLAWGRAVEL"
+        },
+        {
+          "label": "Long Course 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54270836",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Routt County gravel with timed segments and neutral sections."
+    },
+    {
+      "id": "iron-horse-gravel",
+      "name": "Iron Horse Bicycle Classic \u2013 La Strada La Plata Gravel",
+      "start": "2027-05-30",
+      "dateLabel": "May 30, 2027 (gravel day; weekend May 29\u201330)",
+      "month": 5,
+      "season": "Spring",
+      "city": "Durango",
+      "st": "CO",
+      "lat": 37.276948,
+      "lng": -107.8766,
+      "mi": 756,
+      "dist": "55 mi gravel race",
+      "url": "https://www.ironhorsebicycleclassic.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        55
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.ironhorsebicycleclassic.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.ironhorsebicycleclassic.com/"
+        }
+      ],
+      "terrain": "Rugged southwest Colorado gravel starting in downtown Durango."
+    },
+    {
+      "id": "farmstand-50",
+      "name": "Farmstand 50",
+      "start": "2027-05-30",
+      "dateLabel": "May 30, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Pueblo",
+      "st": "CO",
+      "lat": 38.263995,
+      "lng": -104.614187,
+      "mi": 677,
+      "dist": "50 mi (single distance, limited entry)",
+      "url": "https://www.grassrootsgravel.com/farmstand-50-27",
+      "status": "confirmed",
+      "distancesMi": [
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.grassrootsgravel.com/farmstand-50-27",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.grassrootsgravel.com/farmstand-50-27"
+        }
+      ],
+      "terrain": "Well-maintained farm roads on \"The Mesa\", Pueblo's agricultural area; minimal climbing."
+    },
+    {
+      "id": "pikes-peak-apex",
+      "name": "Pikes Peak APEX \u2013 Queen of the Canyons Gravel",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027 (gravel day; weekend Jun 5\u20136)",
+      "month": 6,
+      "season": "Summer",
+      "city": "Colorado Springs",
+      "st": "CO",
+      "lat": 38.833958,
+      "lng": -104.825348,
+      "mi": 716,
+      "dist": "135 mi Queen of the Canyons, 65 mi Mini Majesty, 25 mi Mini-Mini Majesty",
+      "url": "https://www.coloradospringssports.org/events/pikes-peak-apex/",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        65,
+        135
+      ],
+      "elevation": "Queen of the Canyons 132.4 mi: 11,720 ft \u00b7 Mini Majesty 61.4 mi: 5,522 ft \u00b7 Mini-Mini Majesty 20.9 mi: 2,855 ft (RideWithGPS); organizer cites 135 mi / 11,000+ ft",
+      "elevationNote": "From the official RideWithGPS routes linked on the Pikes Peak APEX event page (2026 course files).",
+      "courseUrl": "https://www.coloradospringssports.org/events/pikes-peak-apex/",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.coloradospringssports.org/events/pikes-peak-apex/"
+        },
+        {
+          "label": "Queen of the Canyons RideWithGPS",
+          "url": "https://ridewithgps.com/routes/48924125"
+        },
+        {
+          "label": "Mini Majesty RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49249642"
+        },
+        {
+          "label": "Mini-Mini Majesty RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55083288"
+        }
+      ],
+      "terrain": "Gold Camp Road, Shelf Road, Phantom Canyon on the Gold Belt Tour; timed sections."
+    },
+    {
+      "id": "summer-vibes",
+      "name": "Summer Vibes Bike Rally & Run \u2013 Gravel Rally & Enduro",
+      "start": "2027-06-06",
+      "dateLabel": "Jun 6, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Lyons",
+      "st": "CO",
+      "lat": 40.224432,
+      "lng": -105.270532,
+      "mi": 808,
+      "dist": "50K Gravel Rally (32 mi), 100K Gravel Enduro",
+      "url": "https://www.summervibesrally.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        32,
+        62
+      ],
+      "elevation": "50K Gravel Rally 32 mi: 1,189 ft",
+      "elevationNote": "Organizer figure on summervibesrally.com. Routes shown are from the previous edition, subject to 2027 confirmation.",
+      "courseUrl": "https://www.summervibesrally.com/",
+      "routeMaps": [
+        {
+          "label": "Official event site",
+          "url": "https://www.summervibesrally.com/"
+        },
+        {
+          "label": "50K Gravel Rally page",
+          "url": "https://www.summervibesrally.com/50k"
+        },
+        {
+          "label": "100K Gravel Enduro page",
+          "url": "https://www.summervibesrally.com/100k"
+        }
+      ],
+      "terrain": "Boulder County loop, about half gravel and half pavement."
+    },
+    {
+      "id": "kowtown",
+      "name": "KowTown Gravel",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Kremmling",
+      "st": "CO",
+      "lat": 40.058739,
+      "lng": -106.38863,
+      "mi": 833,
+      "dist": "28 (Calf), 40 (Cow), 70 (Steer), 100 (Bull) mi \u2013 2027 courses",
+      "url": "https://www.kowtowngravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        28,
+        40,
+        70,
+        100
+      ],
+      "elevation": "2027 Calf 28.6 mi: 2,075 ft \u00b7 Cow 40.4 mi: 3,308 ft \u00b7 Steer 69.0 mi: 4,932 ft \u00b7 Bull 100.3 mi: 8,640 ft",
+      "elevationNote": "From the official 2027 RideWithGPS routes linked on kowtowngravel.com/courses.",
+      "courseUrl": "https://www.kowtowngravel.com/courses",
+      "routeMaps": [
+        {
+          "label": "Official courses page",
+          "url": "https://www.kowtowngravel.com/courses"
+        },
+        {
+          "label": "Calf 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56960353",
+          "year": "2027"
+        },
+        {
+          "label": "Cow 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56960519",
+          "year": "2027"
+        },
+        {
+          "label": "Steer 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57088482",
+          "year": "2027"
+        },
+        {
+          "label": "Bull 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57085430",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Grand County ranch-country gravel, including the Grouse Mountain climb."
+    },
+    {
+      "id": "san-juan-gravel-classic",
+      "name": "San Juan Gravel Classic",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Ridgway",
+      "st": "CO",
+      "lat": 38.152769,
+      "lng": -107.761726,
+      "mi": 789,
+      "dist": "22, 46 mi (supported ride, not a race)",
+      "url": "https://runsignup.com/Race/CO/Ridgway/SanJuanGravelClassic",
+      "status": "confirmed",
+      "distancesMi": [
+        22,
+        46
+      ],
+      "elevation": "22 mi: ~1,500 ft \u00b7 44\u201346 mi: ~4,300 ft (organizer description)",
+      "elevationNote": "Organizer description on the RunSignup page (22-mile out-and-back with about 1,500 ft; longer route with just over 4,300 ft).",
+      "courseUrl": "https://runsignup.com/Race/CO/Ridgway/SanJuanGravelClassic",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/CO/Ridgway/SanJuanGravelClassic"
+        }
+      ],
+      "terrain": "Quiet backroads of Ouray County with big mountain views; starts at Ridgway Town Park."
+    },
+    {
+      "id": "roosevelts-rough-ride",
+      "name": "Roosevelt's Rough Ride",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Estes Park",
+      "st": "CO",
+      "lat": 40.377193,
+      "lng": -105.523216,
+      "mi": 824,
+      "dist": "15, 28, 45 mi",
+      "url": "http://www.runningwildevents.com/races/roosevelts-rough-ride",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        28,
+        45
+      ],
+      "elevation": "Blue 15 mi: 2,000 ft \u00b7 Black 28 mi: 5,000 ft \u00b7 Pink 45 mi: 8,000 ft",
+      "elevationNote": "Organizer course options on the Running Wild Events page.",
+      "courseUrl": "http://www.runningwildevents.com/races/roosevelts-rough-ride",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "http://www.runningwildevents.com/races/roosevelts-rough-ride"
+        },
+        {
+          "label": "Course map 1 Strava",
+          "url": "https://www.strava.com/routes/3545531317839522432"
+        },
+        {
+          "label": "Course map 2 Strava",
+          "url": "https://www.strava.com/routes/3545531935506430060"
+        },
+        {
+          "label": "Course map 3 Strava",
+          "url": "https://www.strava.com/routes/3548123306616229038"
+        }
+      ],
+      "terrain": "Off-road forest roads in Roosevelt National Forest; gravel and e-bikes welcome."
+    },
+    {
+      "id": "foco-fondo",
+      "name": "FoCo Fondo",
+      "start": "2027-06-19",
+      "dateLabel": "Jun 17\u201320, 2027 (main rides Saturday, Jun 19)",
+      "month": 6,
+      "season": "Summer",
+      "city": "Fort Collins",
+      "st": "CO",
+      "lat": 40.587178,
+      "lng": -105.077011,
+      "mi": 823,
+      "dist": "12, 32, 60, 100, 118 mi",
+      "url": "https://www.focofondo.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        12,
+        32,
+        60,
+        100,
+        118
+      ],
+      "elevation": "32 mi: ~1,300 ft \u00b7 60 mi: ~2,560 ft \u00b7 100 mi: ~5,100 ft \u00b7 118 mi: ~7,432 ft",
+      "elevationNote": "Organizer figures on focofondo.com/the-routes (page still titled 2026 routes; 2027 distances listed as 12, 32, 60, 100, 118 mi, pending permits).",
+      "courseUrl": "https://www.focofondo.com/the-routes",
+      "routeMaps": [
+        {
+          "label": "Official routes page",
+          "url": "https://www.focofondo.com/the-routes"
+        }
+      ],
+      "terrain": "Northern Colorado rolling gravel and mixed terrain from New Belgium Brewing."
+    },
+    {
+      "id": "bighorn-gravel",
+      "name": "Bighorn Gravel",
+      "start": "2027-06-19",
+      "dateLabel": "Jun 19, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Gypsum",
+      "st": "CO",
+      "lat": 39.646929,
+      "lng": -106.951711,
+      "mi": 831,
+      "dist": "20 (Gravel Curious), 52 (Little Bighorn), 85 (Ram's Horn Escape) mi",
+      "url": "https://www.bighornevents.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        52,
+        85
+      ],
+      "elevation": "Ram's Horn Escape 85 mi: ~10,000 ft \u00b7 Little Bighorn 52 mi: ~5,700 ft \u00b7 Gravel Curious 20 mi: ~2,000 ft",
+      "elevationNote": "Organizer figures on bighornevents.com (race day and course maps pages).",
+      "courseUrl": "https://www.bighornevents.com/course-maps",
+      "routeMaps": [
+        {
+          "label": "Official course maps",
+          "url": "https://www.bighornevents.com/course-maps"
+        },
+        {
+          "label": "Ram's Horn Escape RideWithGPS",
+          "url": "https://ridewithgps.com/routes/52734716",
+          "year": "2026"
+        },
+        {
+          "label": "Little Bighorn RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54681040",
+          "year": "2026"
+        },
+        {
+          "label": "Gravel Curious RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54078153",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Rugged forest/BLM roads, chunky doubletrack and high-alpine terrain; not champagne gravel."
+    },
+    {
+      "id": "sbt-grvl",
+      "name": "SBT GRVL",
+      "start": "2027-06-27",
+      "dateLabel": "Jun 27, 2027 (weekend Jun 25\u201327)",
+      "month": 6,
+      "season": "Summer",
+      "city": "Steamboat Springs",
+      "st": "CO",
+      "lat": 40.4848,
+      "lng": -106.831735,
+      "mi": 871,
+      "dist": "25 (Green), 53 (Red), 73 (Blue), 108 (Black) mi",
+      "url": "https://www.sbtgrvl.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        53,
+        73,
+        108
+      ],
+      "elevation": "2027 Green 25 mi: 1,822 ft \u00b7 Red 53 mi: 4,198 ft \u00b7 Blue 73 mi: 5,843 ft \u00b7 Black 108 mi: 8,189 ft",
+      "elevationNote": "Organizer figures on the official SBT GRVL 2027 Courses page.",
+      "courseUrl": "https://www.sbtgrvl.com/2027courses",
+      "routeMaps": [
+        {
+          "label": "Official 2027 courses page",
+          "url": "https://www.sbtgrvl.com/2027courses"
+        },
+        {
+          "label": "Green 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56513694",
+          "year": "2027"
+        },
+        {
+          "label": "Red 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54801151",
+          "year": "2027"
+        },
+        {
+          "label": "Blue 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54800825",
+          "year": "2027"
+        },
+        {
+          "label": "Black 2027 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55016139",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Routt County champagne gravel; Black and Blue have significant climbing and loose sections."
+    },
+    {
+      "id": "ned-gravel",
+      "name": "Ned Gravel",
+      "start": "2027-07-11",
+      "dateLabel": "Jul 11, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Nederland",
+      "st": "CO",
+      "lat": 39.961376,
+      "lng": -105.510831,
+      "mi": 800,
+      "dist": "Bronze ~10, Silver ~20, Gold ~50, Tungsten 70 mi (2026 courses)",
+      "url": "https://www.nedgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        10,
+        20,
+        50,
+        70
+      ],
+      "elevation": "Silver ~20 mi: 2,200 ft \u00b7 Gold ~50 mi: ~5,900 ft \u00b7 Tungsten 70 mi: 8,300 ft (2026 race guide)",
+      "elevationNote": "From the organizer race info page (2026 Ned Gravel Race Guide); 2027 courses not yet posted.",
+      "courseUrl": "https://www.nedgravel.com/race-info/",
+      "routeMaps": [
+        {
+          "label": "Official race info / courses",
+          "url": "https://www.nedgravel.com/race-info/"
+        }
+      ],
+      "terrain": "Steep, technical Peak to Peak gravel at 8,000\u201310,300 ft."
+    },
+    {
+      "id": "bird-to-bird",
+      "name": "Bird to Bird \u2013 Gravel Bike Ride",
+      "start": "2027-07-25",
+      "dateLabel": "Jul 25, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Gunnison",
+      "st": "CO",
+      "lat": 38.544355,
+      "lng": -106.926928,
+      "mi": 774,
+      "dist": "37 mi",
+      "url": "https://www.bikesignup.com/Race/Events/CO/Gunnison/birdtobird",
+      "status": "confirmed",
+      "distancesMi": [
+        37
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/Events/CO/Gunnison/birdtobird",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/Events/CO/Gunnison/birdtobird"
+        }
+      ],
+      "terrain": "Community gravel ride starting at Bluebird Real Estate in Gunnison."
+    },
+    {
+      "id": "sunlight-gravel",
+      "name": "Sunlight Gravel",
+      "start": "2027-07-31",
+      "dateLabel": "Jul 31, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Glenwood Springs (Sunlight Mountain Resort)",
+      "st": "CO",
+      "lat": 39.546638,
+      "lng": -107.324694,
+      "mi": 839,
+      "dist": "29 (Ascent), 41 (Pursuit), 87 (Summit) mi",
+      "url": "https://www.sunlightgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        29,
+        41,
+        87
+      ],
+      "elevation": "Ascent 29 mi: ~3,787 ft \u00b7 Pursuit 41 mi: ~5,752 ft \u00b7 Summit 87 mi: ~10,854 ft",
+      "elevationNote": "Organizer figures on sunlightgravel.com.",
+      "courseUrl": "https://www.sunlightgravel.com/the-course",
+      "routeMaps": [
+        {
+          "label": "Official course page",
+          "url": "https://www.sunlightgravel.com/the-course"
+        },
+        {
+          "label": "The Ascent 29",
+          "url": "https://www.sunlightgravel.com/the-ascent-29"
+        },
+        {
+          "label": "The Pursuit 41",
+          "url": "https://www.sunlightgravel.com/the-pursuit-41"
+        },
+        {
+          "label": "The Summit 87",
+          "url": "https://www.sunlightgravel.com/the-summit-87"
+        }
+      ],
+      "terrain": "National forest roads through aspens; sustained climbing. Inaugural edition."
+    },
+    {
+      "id": "crooked-gravel",
+      "name": "Crooked Gravel",
+      "start": "2027-08-07",
+      "dateLabel": "Aug 7, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Winter Park",
+      "st": "CO",
+      "lat": 39.918042,
+      "lng": -105.785563,
+      "mi": 806,
+      "dist": "25 (Rambler), 67 (Grinder), 93 (Epic) mi",
+      "url": "https://geminiadventures.com/bike/crooked-gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        67,
+        93
+      ],
+      "elevation": "Rambler 24.2 mi: 1,712 ft \u00b7 Grinder 66.6 mi: 5,457 ft \u00b7 Epic 92.4 mi: 7,553 ft",
+      "elevationNote": "From the official RideWithGPS routes embedded on the Gemini Adventures Crooked Gravel page.",
+      "courseUrl": "https://geminiadventures.com/bike/crooked-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://geminiadventures.com/bike/crooked-gravel"
+        },
+        {
+          "label": "Rambler RideWithGPS",
+          "url": "https://ridewithgps.com/routes/51122606"
+        },
+        {
+          "label": "Grinder RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49467792"
+        },
+        {
+          "label": "Epic RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57087632"
+        }
+      ],
+      "terrain": "High-mountain gravel topping out around 10,500 ft."
+    },
+    {
+      "id": "tour-de-steamboat",
+      "name": "Tour de Steamboat (gravel routes)",
+      "start": "2027-08-21",
+      "dateLabel": "Aug 21, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Steamboat Springs",
+      "st": "CO",
+      "lat": 40.4848,
+      "lng": -106.831735,
+      "mi": 871,
+      "dist": "Gravel routes: 50, 112 mi (plus road routes 25, 46, 66 mi)",
+      "url": "https://www.tourdesteamboat.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        50,
+        112
+      ],
+      "elevation": "112 mi gravel: 6,012 ft \u00b7 50 mi gravel: 2,422 ft",
+      "elevationNote": "Organizer figures on tourdesteamboat.com/routes.",
+      "courseUrl": "https://www.tourdesteamboat.com/routes/",
+      "routeMaps": [
+        {
+          "label": "Official routes page",
+          "url": "https://www.tourdesteamboat.com/routes/"
+        }
+      ],
+      "terrain": "Non-competitive charity ride; 112 mi Lynx Pass Assault on remote South Routt gravel."
+    },
+    {
+      "id": "mad-gravel",
+      "name": "Mad Gravel",
+      "start": "2027-09-05",
+      "dateLabel": "Sep 4\u20136, 2027 (gravel races Sunday)",
+      "month": 9,
+      "season": "Fall",
+      "city": "Elbert (Peaceful Valley)",
+      "st": "CO",
+      "lat": 39.219154,
+      "lng": -104.536717,
+      "mi": 728,
+      "dist": "Hemi Hustle 30, Hemi Five-O 50, Hemi 80+ mi",
+      "url": "https://www.madgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        50,
+        80
+      ],
+      "elevation": "Hemi Hustle 32.8 mi: 1,764 ft \u00b7 Hemi Five-O 55.1 mi: 2,680 ft \u00b7 Hemi 83.9 mi: 3,981 ft",
+      "elevationNote": "From the RideWithGPS routes (labeled Mad Gravel 2026) embedded on the official Mad Gravel course pages. Organizer text gives conflicting Hemi climbing figures (over 4,200 ft vs over 6,400 ft).",
+      "courseUrl": "https://www.madgravel.com/events",
+      "routeMaps": [
+        {
+          "label": "Official events page",
+          "url": "https://www.madgravel.com/events"
+        },
+        {
+          "label": "Hemi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53870723",
+          "year": "2026"
+        },
+        {
+          "label": "Hemi Five-O RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53870735",
+          "year": "2026"
+        },
+        {
+          "label": "Hemi Hustle RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53870737",
+          "year": "2026"
+        }
+      ],
+      "terrain": "100% gravel and dirt roads of Elbert County, from McNeil Ranch at Peaceful Valley."
+    },
+    {
+      "id": "gunni-grinder",
+      "name": "The Gunni Grinder",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Gunnison",
+      "st": "CO",
+      "lat": 38.544355,
+      "lng": -106.926928,
+      "mi": 774,
+      "dist": "30, 60ish, 120 mi",
+      "url": "https://www.thegunnigrinder.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        60,
+        120
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.thegunnigrinder.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.thegunnigrinder.com/"
+        }
+      ],
+      "terrain": "Remote, rugged Gunnison County backcountry gravel and dirt roads."
+    },
+    {
+      "id": "rampart-rager",
+      "name": "Rampart Rager Gravel",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Colorado Springs",
+      "st": "CO",
+      "lat": 38.833958,
+      "lng": -104.825348,
+      "mi": 716,
+      "dist": "50K, 70K, 100K",
+      "url": "https://www.rampartragergravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        43,
+        62
+      ],
+      "elevation": "Short course route 25.7 mi: 3,371 ft \u00b7 Medium route 39.4 mi: 4,563 ft \u00b7 Long route 57.2 mi: 6,252 ft",
+      "elevationNote": "From the official RideWithGPS routes linked on rampartragergravel.com.",
+      "courseUrl": "https://www.rampartragergravel.com/course-info",
+      "routeMaps": [
+        {
+          "label": "Official course info",
+          "url": "https://www.rampartragergravel.com/course-info"
+        },
+        {
+          "label": "Short course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/38579257"
+        },
+        {
+          "label": "Medium route RideWithGPS",
+          "url": "https://ridewithgps.com/routes/38579227"
+        },
+        {
+          "label": "Long course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/38831369"
+        }
+      ],
+      "terrain": "~80% gravel and dirt in Garden of the Gods and Pike National Forest (Rampart Range Road)."
+    },
+    {
+      "id": "salida-76",
+      "name": "Salida 76",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Salida",
+      "st": "CO",
+      "lat": 38.53712,
+      "lng": -105.990968,
+      "mi": 739,
+      "dist": "76 mi, 76 km (~47 mi)",
+      "url": "https://www.salida76.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        47,
+        76
+      ],
+      "elevation": "2026 Salida76 Banquet 76.7 mi: 6,975 ft \u00b7 2026 Salida76 Lite 46.9 mi: 4,805 ft",
+      "elevationNote": "From the 2026 RideWithGPS routes embedded on salida76.com; 2027 routes not posted.",
+      "courseUrl": "https://www.salida76.com/",
+      "routeMaps": [
+        {
+          "label": "Official event site",
+          "url": "https://www.salida76.com/"
+        },
+        {
+          "label": "2026 Banquet 76 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/38495510",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Lite 76 km RideWithGPS",
+          "url": "https://ridewithgps.com/routes/40941018",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Remote Colorado backcountry gravel from Riverside Park in Salida."
+    },
+    {
+      "id": "royal-gorge-gravel",
+      "name": "Royal Gorge Gravel",
+      "start": "2027-09-19",
+      "dateLabel": "Sep 18\u201319, 2027 (race Sunday, Sep 19)",
+      "month": 9,
+      "season": "Fall",
+      "city": "Ca\u00f1on City",
+      "st": "CO",
+      "lat": 38.442251,
+      "lng": -105.23488,
+      "mi": 708,
+      "dist": "15 (Skyline), 30 (Gorge), 50 (Red Rock), 100 (Phantom) mi",
+      "url": "https://www.royalgorgegravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        30,
+        50,
+        100
+      ],
+      "elevation": "2026 Skyline 15: 16.4 mi 1,370 ft \u00b7 Gorge 30: 28.3 mi 2,973 ft \u00b7 Red Rock 50: 50.9 mi 4,647 ft \u00b7 Phantom 100: 100.2 mi 9,305 ft",
+      "elevationNote": "From the 2026 RideWithGPS routes linked on royalgorgegravel.com; 2027 routes not posted.",
+      "courseUrl": "https://www.royalgorgegravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event site",
+          "url": "https://www.royalgorgegravel.com/"
+        },
+        {
+          "label": "2026 Skyline 15 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53918912",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Gorge 30 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54257699",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Red Rock 50 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54257639",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Phantom 100 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54257483",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Canyon country gravel around Ca\u00f1on City; formerly The Crippler."
+    },
+    {
+      "id": "rad-dirt-fest",
+      "name": "Life Time Rad Dirt Fest",
+      "start": "2027-09-25",
+      "dateLabel": "Sep 25, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Trinidad",
+      "st": "CO",
+      "lat": 37.169397,
+      "lng": -104.500541,
+      "mi": 615,
+      "dist": "40 (Habanero, 47.2 mi), 70 (Anteloop, 68.2 mi), 110 (Stubborn Dolores, 113 mi) mi",
+      "url": "https://www.theraddirt.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        47,
+        68,
+        113
+      ],
+      "elevation": "Habanero 47.2 mi: 4,540 ft \u00b7 Anteloop 68.2 mi: 6,696 ft \u00b7 Stubborn Dolores 113 mi: 10,613 ft",
+      "elevationNote": "Organizer \"Course Numbers\" on the official Rad Dirt Fest course pages (theraddirt.com).",
+      "courseUrl": "https://www.theraddirt.com/info/",
+      "routeMaps": [
+        {
+          "label": "Official info page",
+          "url": "https://www.theraddirt.com/info/"
+        },
+        {
+          "label": "Stubborn Dolores 110 page",
+          "url": "https://www.theraddirt.com/stubborndolores/"
+        },
+        {
+          "label": "Anteloop 70 page",
+          "url": "https://www.theraddirt.com/anteloop/"
+        },
+        {
+          "label": "Habanero 40 page",
+          "url": "https://www.theraddirt.com/habanero/"
+        },
+        {
+          "label": "Stubborn Dolores RideWithGPS",
+          "url": "https://ridewithgps.com/routes/51731077"
+        },
+        {
+          "label": "Anteloop RideWithGPS",
+          "url": "https://ridewithgps.com/routes/51731390"
+        },
+        {
+          "label": "Habanero RideWithGPS",
+          "url": "https://ridewithgps.com/routes/51731396"
+        }
+      ],
+      "terrain": "90%+ maintained gravel on the southern Colorado plateau beneath the Spanish Peaks."
+    },
+    {
+      "id": "grassroots-gravel",
+      "name": "Grassroots Gravel",
+      "start": "2027-10-09",
+      "dateLabel": "Oct 8\u20139, 2027 (race Saturday, Oct 9)",
+      "month": 10,
+      "season": "Fall",
+      "city": "Pueblo",
+      "st": "CO",
+      "lat": 38.263995,
+      "lng": -104.614187,
+      "mi": 677,
+      "dist": "Four distances (2027 course info coming soon, per organizer)",
+      "url": "https://www.grassrootsgravel.com/grg-2027",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.grassrootsgravel.com/grg-2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.grassrootsgravel.com/grg-2027"
+        }
+      ],
+      "terrain": "Well-maintained Pueblo County gravel with rolling terrain and a big climb on the long course."
+    },
+    {
+      "id": "pony-xpress",
+      "name": "Pony Xpress Gravel 160",
+      "start": "",
+      "dateLabel": "2027 TBA (organizer: \"Paused for 2026, see you May 2027\")",
+      "month": 0,
+      "season": "TBA",
+      "city": "Cokedale (Trinidad)",
+      "st": "CO",
+      "lat": 37.145297,
+      "lng": -104.621099,
+      "mi": 618,
+      "dist": "30, 50, 100 mi",
+      "url": "http://coloradogravelgrinderchampionship.com/",
+      "status": "tba",
+      "distancesMi": [
+        30,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "http://coloradogravelgrinderchampionship.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "http://coloradogravelgrinderchampionship.com/"
+        }
+      ],
+      "terrain": "Remote southern Colorado gravel near Trinidad."
+    },
+    {
+      "id": "ride-the-cog",
+      "name": "Ride the Cog",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late August; 2026 was Aug 29)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Hayden",
+      "st": "CO",
+      "lat": 40.495001,
+      "lng": -107.258846,
+      "mi": 886,
+      "dist": "27 (Mud Route), 31 (Gravel Grinder), 43 (Combined Ride) mi",
+      "url": "https://ridethecog.com/",
+      "status": "tba",
+      "distancesMi": [
+        27,
+        31,
+        43
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://ridethecog.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://ridethecog.com/"
+        }
+      ],
+      "terrain": "West Routt County gravel including the steep Hayden Cog road climb."
     }
   ]
 }
