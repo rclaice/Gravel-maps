@@ -7,6 +7,7 @@
     KS: "Kansas",
     MS: "Mississippi",
     NM: "New Mexico",
+    CO: "Colorado",
   };
 
   const SEASON_COLORS = {
@@ -16,6 +17,11 @@
     Fall: "#b5522a",
     TBA: "#7a746c",
   };
+
+  const REGION_BOUNDS = [
+    [25.84, -109.06],
+    [41.0, -88.1],
+  ];
 
   const BASEMAPS = {
     voyager: {
@@ -87,7 +93,7 @@
       season: els.season.value,
       month: els.month.value,
       state: els.state.value,
-      radius: Number(els.radius.value),
+      radius: els.radius.value,
       length: els.length.value,
       tba: els.tba.checked,
     };
@@ -100,7 +106,7 @@
       if (f.season !== "all" && event.season !== f.season) return false;
       if (f.month !== "all" && String(event.month) !== f.month) return false;
       if (f.state !== "all" && event.st !== f.state) return false;
-      if (event.mi > f.radius) return false;
+      if (f.radius !== "all" && event.mi > Number(f.radius)) return false;
       if (!matchesLength(event, f.length)) return false;
       if (f.q) {
         const hay = [event.name, event.city, event.st, STATE_NAMES[event.st], event.dist, event.terrain, event.dateLabel]
@@ -275,10 +281,16 @@
       selectedId = null;
       closeDrawer();
     }
-    if (fit && list.length) {
-      const bounds = L.latLngBounds(list.map(function (event) { return [event.lat, event.lng]; }));
-      bounds.extend([home.lat, home.lng]);
-      map.fitBounds(bounds.pad(0.12));
+    if (fit) {
+      const f = currentFilters();
+      const showingRegion = !f.q && f.season === "all" && f.month === "all" && f.state === "all" &&
+        f.radius === "all" && f.length === "all";
+      if (showingRegion) {
+        map.fitBounds(REGION_BOUNDS, { padding: [8, 8] });
+      } else if (list.length) {
+        const bounds = L.latLngBounds(list.map(function (event) { return [event.lat, event.lng]; }));
+        map.fitBounds(bounds.pad(0.18), { maxZoom: 8, padding: [36, 36] });
+      }
     }
   }
 
@@ -287,7 +299,7 @@
     els.season.value = "all";
     els.month.value = "all";
     els.state.value = "all";
-    els.radius.value = "600";
+    els.radius.value = "all";
     els.length.value = "all";
     els.tba.checked = false;
     selectedId = null;
@@ -296,7 +308,7 @@
   }
 
   function initMap() {
-    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([31.4, -97.2], 6);
+    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([33.6, -98.6], 6);
     setBasemap("voyager");
     L.circle([home.lat, home.lng], {
       radius: home.radiusMi * 1609.344,
@@ -326,9 +338,7 @@
   }
 
   function bindUi() {
-    ["input", "change"].forEach(function (type) {
-      els.search.addEventListener(type, function () { refresh(false); });
-    });
+    els.search.addEventListener("input", function () { refresh(false); });
     [els.season, els.month, els.state, els.radius, els.length, els.tba].forEach(function (el) {
       el.addEventListener("change", function () { refresh(true); });
     });
@@ -340,6 +350,10 @@
     });
     document.querySelectorAll(".basemap button").forEach(function (btn) {
       btn.addEventListener("click", function () { setBasemap(btn.dataset.base); });
+    });
+    window.addEventListener("resize", function () {
+      map.invalidateSize();
+      refresh(true);
     });
   }
 
@@ -360,6 +374,7 @@
       });
       initMap();
       bindUi();
+      map.invalidateSize();
       refresh(true);
     })
     .catch(function (error) {

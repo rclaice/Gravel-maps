@@ -1,6 +1,6 @@
 # Gravel maps
 
-Interactive map of 2027 gravel rides and races within 600 miles of Austin, Texas.
+Interactive map of 2027 gravel rides and races across Texas, Oklahoma, New Mexico, Colorado, and surrounding states (Arkansas, Kansas, Louisiana, and Mississippi).
 
 **Live site:** [https://rclaice.github.io/Gravel-maps/](https://rclaice.github.io/Gravel-maps/)
 
@@ -42,10 +42,11 @@ Each event needs:
 
 Do not invent elevation numbers or route-map URLs. If an organizer has not published them, leave `elevation` as `null` and link the official event or course page. The map will show **Not yet published**.
 
-The homepage marker is Austin (`30.2672, -97.7431`) with a 600-mile radius ring.
+The homepage marker is Austin (`30.2672, -97.7431`) with a 600-mile radius ring as a reference from home base. The distance filter defaults to **All**, so events beyond 600 miles in Colorado and western New Mexico stay visible until you narrow the range.
 
 ## Data notes
 
-- 54 events have confirmed 2027 dates. Seven recurring events are TBA and stay hidden until **Show TBA events** is on.
+- 86 events have confirmed 2027 dates. Twenty-one recurring events are TBA and stay hidden until **Show TBA events** is on.
+- Coverage includes Texas, Oklahoma, New Mexico, Colorado, Arkansas, Kansas, Louisiana, and Mississippi.
 - Dates, cities, coordinates, distances from Austin, and official URLs come from the verified 2027 dataset checked on Dec 21, 2026.
 - Elevation and route maps were added only from official event pages or organizer-linked RideWithGPS / Garmin courses. Prior-year figures are labeled with that year.
