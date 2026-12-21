@@ -124,7 +124,7 @@
       "status": "confirmed",
       "distancesMi": [],
       "elevation": null,
-      "elevationNote": null,
+      "elevationNote": "Routes are sent the week of the event. 2027 maps and elevation are not published.",
       "courseUrl": "https://www.ruleofthree.bike/ruleof399",
       "routeMaps": [
         {
@@ -132,7 +132,7 @@
           "url": "https://www.ruleofthree.bike/ruleof399"
         }
       ],
-      "terrain": "Mixed tarmac, gravel, and singletrack."
+      "terrain": "Northwest Arkansas tarmac, gravel, and singletrack. Courses are unmarked and self-supported."
     },
     {
       "id": "el-camino-real",
@@ -380,18 +380,27 @@
       "url": "https://www.rougeroubaix.com/",
       "status": "confirmed",
       "distancesMi": [
+        51.5,
         112
       ],
-      "elevation": null,
-      "elevationNote": "Official course page says the current course is on RideWithGPS; 2027 elevation is not published on the site.",
+      "elevation": "Embedded RRXXV routes: short 51.5 mi 2,293 ft \u00b7 long 112.0 mi 4,565 ft",
+      "elevationNote": "From the RideWithGPS routes currently embedded on the official course page. The page heading still says to check out the new course for 2026, and a separate 2027 technical guide is not posted.",
       "courseUrl": "https://www.rougeroubaix.com/the-course",
       "routeMaps": [
         {
           "label": "Official course page",
           "url": "https://www.rougeroubaix.com/the-course"
+        },
+        {
+          "label": "RRXXV short course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49630187"
+        },
+        {
+          "label": "RRXXV long course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49095640?privacy_code=Q2rSpha4b58x2qbVuBHVWCgFueIMFE3p"
         }
       ],
-      "terrain": "Mixed-surface courses through Louisiana and Mississippi."
+      "terrain": "Mixed pavement, gravel, dirt, and possible sand across Louisiana and Mississippi. Homepage describes the long course as 112 miles; registration lists 180 km and 80 km options."
     },
     {
       "id": "valley-of-tears",
@@ -456,15 +465,19 @@
         100
       ],
       "elevation": null,
-      "elevationNote": null,
-      "courseUrl": "https://www.movemint.cc/events/dirty_disco_gravel",
+      "elevationNote": "2027 route descriptions are published. GPS files and elevation gain are not.",
+      "courseUrl": "https://www.bicyclepedaler.com/articles/dirty-disco-gravel-race-pg2288.htm",
       "routeMaps": [
         {
-          "label": "Official event / course page",
+          "label": "Official 2027 route descriptions",
+          "url": "https://www.bicyclepedaler.com/articles/dirty-disco-gravel-race-pg2288.htm"
+        },
+        {
+          "label": "Registration",
           "url": "https://www.movemint.cc/events/dirty_disco_gravel"
         }
       ],
-      "terrain": null
+      "terrain": "South Flint Hills gravel. The 100 starts with climbing west of Cassoday, then technical gravel east of Cassoday. The 50 loops gravel around El Dorado Lake. The 30 is relatively flat Butler County gravel."
     },
     {
       "id": "rgro",
