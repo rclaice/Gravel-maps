@@ -1,0 +1,2309 @@
+{
+  "updated": "2026-12-21",
+  "home": {
+    "name": "Austin, TX",
+    "lat": 30.2672,
+    "lng": -97.7431,
+    "radiusMi": 600
+  },
+  "events": [
+    {
+      "id": "red-rock-roubaix",
+      "name": "Red Rock Roubaix",
+      "start": "2027-01-03",
+      "dateLabel": "Jan 3, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Austin",
+      "st": "TX",
+      "lat": 30.2578,
+      "lng": -97.7272,
+      "mi": 1,
+      "dist": "105 mi (road, gravel and singletrack)",
+      "url": "https://www.bikereg.com/78232",
+      "status": "confirmed",
+      "distancesMi": [
+        105
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78232",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78232"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "basepacking",
+      "name": "Club Spinistry BasePacking Meetup",
+      "start": "2027-01-08",
+      "dateLabel": "Jan 8\u201310, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Purdon",
+      "st": "TX",
+      "lat": 31.9487,
+      "lng": -96.6163,
+      "mi": 134,
+      "dist": "Gravel loops of several distances from basecamp",
+      "url": "https://runsignup.com/Race/TX/Purdon/ClubSpinistryBasePackingMeetup",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/Purdon/ClubSpinistryBasePackingMeetup",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Purdon/ClubSpinistryBasePackingMeetup"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "milano",
+      "name": "Milano Cookie Crusher",
+      "start": "2027-01-09",
+      "dateLabel": "Jan 9, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Milano",
+      "st": "TX",
+      "lat": 30.71064,
+      "lng": -96.86474,
+      "mi": 61,
+      "dist": "16, 34, 47, 61 mi",
+      "url": "https://capitalcityracingtexas.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        16,
+        34,
+        47,
+        61
+      ],
+      "elevation": "16 mi: 825 ft \u00b7 34 mi: 1,577 ft \u00b7 46 mi: 2,193 ft \u00b7 61 mi: 2,659 ft",
+      "elevationNote": "From the organizer\u2019s RideWithGPS routes linked on the official GPS page.",
+      "courseUrl": "https://capitalcityracingtexas.com/milano-cookie-crusher-gps-files-profile-and-cue-sheets/",
+      "routeMaps": [
+        {
+          "label": "16 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/34978404"
+        },
+        {
+          "label": "34 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/39365440"
+        },
+        {
+          "label": "46 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53261518"
+        },
+        {
+          "label": "61 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/39365391"
+        }
+      ],
+      "terrain": "Rolling hills on gravel, tree-canopied roads."
+    },
+    {
+      "id": "rule-399",
+      "name": "Rule of $3.99",
+      "start": "2027-01-09",
+      "dateLabel": "Jan 9, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Bella Vista",
+      "st": "AR",
+      "lat": 36.4678,
+      "lng": -94.26697,
+      "mi": 473,
+      "dist": "Mixed tarmac, gravel and singletrack (sold out)",
+      "url": "https://www.ruleofthree.bike/ruleof399",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": "Routes are sent the week of the event. 2027 maps and elevation are not published.",
+      "courseUrl": "https://www.ruleofthree.bike/ruleof399",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.ruleofthree.bike/ruleof399"
+        }
+      ],
+      "terrain": "Northwest Arkansas tarmac, gravel, and singletrack. Courses are unmarked and self-supported."
+    },
+    {
+      "id": "el-camino-real",
+      "name": "El Camino Re\u00e1l Roubaix",
+      "start": "2027-01-16",
+      "dateLabel": "Jan 16, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Elmendorf",
+      "st": "TX",
+      "lat": 29.2561,
+      "lng": -98.3328,
+      "mi": 78,
+      "dist": "22, 48, 65 mi (about half paved)",
+      "url": "https://www.bikereg.com/78640",
+      "status": "confirmed",
+      "distancesMi": [
+        22,
+        48,
+        65
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78640",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78640"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "chainring",
+      "name": "Texas Chainring Massacre",
+      "start": "2027-01-23",
+      "dateLabel": "Jan 23, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Gainesville",
+      "st": "TX",
+      "lat": 33.62485,
+      "lng": -97.14275,
+      "mi": 235,
+      "dist": "35, 50, 75+ mi",
+      "url": "https://runsignup.com/Race/TX/Gainesville/TexasChainringMassacre2027",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        50,
+        75
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/Gainesville/TexasChainringMassacre2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Gainesville/TexasChainringMassacre2027"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "zimmerhanzel",
+      "name": "Zimmerhanzel Express",
+      "start": "2027-01-24",
+      "dateLabel": "Jan 24, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Flatonia",
+      "st": "TX",
+      "lat": 29.6868,
+      "lng": -97.1071,
+      "mi": 55,
+      "dist": "12, 20, 30, 50, 65 mi",
+      "url": "https://www.bikereg.com/78358",
+      "status": "confirmed",
+      "distancesMi": [
+        12,
+        20,
+        30,
+        50,
+        65
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78358",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78358"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "lit-whizzy",
+      "name": "The Lit Whizzy",
+      "start": "2027-02-06",
+      "dateLabel": "Feb 6, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Harwood",
+      "st": "TX",
+      "lat": 29.66616,
+      "lng": -97.50402,
+      "mi": 44,
+      "dist": "18, 34, 46, 61 mi",
+      "url": "https://capitalcityracingtexas.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        18,
+        34,
+        46,
+        61
+      ],
+      "elevation": "20 mi: 664 ft \u00b7 38 mi: 1,251 ft \u00b7 46 mi: 1,526 ft \u00b7 62 mi: 2,113 ft",
+      "elevationNote": "From the organizer\u2019s RideWithGPS routes. Official site describes a low amount of elevation.",
+      "courseUrl": "https://capitalcityracingtexas.com/1036-2/",
+      "routeMaps": [
+        {
+          "label": "20 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53723042"
+        },
+        {
+          "label": "38 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50716925"
+        },
+        {
+          "label": "46 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53260209"
+        },
+        {
+          "label": "62 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50728238"
+        }
+      ],
+      "terrain": "Friendly gravel and a low amount of elevation, per the organizer."
+    },
+    {
+      "id": "ocelot",
+      "name": "Ocelot Gravel Race",
+      "start": "2027-02-13",
+      "dateLabel": "Feb 13, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Los Fresnos",
+      "st": "TX",
+      "lat": 26.229325,
+      "lng": -97.349262,
+      "mi": 280,
+      "dist": "18, 28, 52 mi gravel races; 18/28 mi rec ride",
+      "url": "https://runsignup.com/Race/TX/LosFresnos/OCELOTGRAVELRACELAGUNAATASCOSANWR",
+      "status": "confirmed",
+      "distancesMi": [
+        18,
+        28,
+        52
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/LosFresnos/OCELOTGRAVELRACELAGUNAATASCOSANWR",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/LosFresnos/OCELOTGRAVELRACELAGUNAATASCOSANWR"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "hc-hundy",
+      "name": "Hill Country Hundy",
+      "start": "2027-02-20",
+      "dateLabel": "Feb 20, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "San Saba",
+      "st": "TX",
+      "lat": 31.19538,
+      "lng": -98.72283,
+      "mi": 87,
+      "dist": "100 mi series route; shorter routes not posted",
+      "url": "https://runsignup.com/Race/TX/SanSaba/HillCountryHundy2027",
+      "status": "confirmed",
+      "distancesMi": [
+        100
+      ],
+      "elevation": null,
+      "elevationNote": "Organizer: rolling terrain, no huge climbs. Final route files go to registered riders the week of the event.",
+      "courseUrl": "https://runsignup.com/Race/TX/SanSaba/HillCountryHundy2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/SanSaba/HillCountryHundy2027"
+        }
+      ],
+      "terrain": "Predominantly unpaved hardpack gravel, twisty and flowy."
+    },
+    {
+      "id": "farmersville",
+      "name": "Farmersville Filthy Fondo",
+      "start": "2027-02-27",
+      "dateLabel": "Feb 27, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Farmersville",
+      "st": "TX",
+      "lat": 33.16322,
+      "lng": -96.36035,
+      "mi": 216,
+      "dist": "40, 55, 70 mi",
+      "url": "https://runsignup.com/Race/TX/Farmersville/FarmersvilleFilthyFondo2027",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        55,
+        70
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/Farmersville/FarmersvilleFilthyFondo2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Farmersville/FarmersvilleFilthyFondo2027"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "rouge-roubaix",
+      "name": "Rouge Roubaix XXV",
+      "start": "2027-02-27",
+      "dateLabel": "Feb 27, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "St. Francisville",
+      "st": "LA",
+      "lat": 30.7807,
+      "lng": -91.3763,
+      "mi": 381,
+      "dist": "Short and long mixed-surface courses (long ~112 mi)",
+      "url": "https://www.rougeroubaix.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        51.5,
+        112
+      ],
+      "elevation": "Embedded RRXXV routes: short 51.5 mi 2,293 ft \u00b7 long 112.0 mi 4,565 ft",
+      "elevationNote": "From the RideWithGPS routes currently embedded on the official course page. The page heading still says to check out the new course for 2026, and a separate 2027 technical guide is not posted.",
+      "courseUrl": "https://www.rougeroubaix.com/the-course",
+      "routeMaps": [
+        {
+          "label": "Official course page",
+          "url": "https://www.rougeroubaix.com/the-course"
+        },
+        {
+          "label": "RRXXV short course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49630187"
+        },
+        {
+          "label": "RRXXV long course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49095640?privacy_code=Q2rSpha4b58x2qbVuBHVWCgFueIMFE3p"
+        }
+      ],
+      "terrain": "Mixed pavement, gravel, dirt, and possible sand across Louisiana and Mississippi. Homepage describes the long course as 112 miles; registration lists 180 km and 80 km options."
+    },
+    {
+      "id": "valley-of-tears",
+      "name": "Valley of Tears Gravel",
+      "start": "2027-03-05",
+      "dateLabel": "Mar 5\u20136, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Turkey",
+      "st": "TX",
+      "lat": 34.39392,
+      "lng": -100.89408,
+      "mi": 339,
+      "dist": "50, 93 mi (short course also listed)",
+      "url": "https://www.valleyoftearsgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        50,
+        93
+      ],
+      "elevation": "2027 short 19.7 mi: 542 ft \u00b7 medium 49.5 mi: 1,648 ft \u00b7 long 93.4 mi: 2,763 ft",
+      "elevationNote": "From the official 2027 RideWithGPS courses linked on valleyoftearsgravel.com/routes.",
+      "courseUrl": "https://www.valleyoftearsgravel.com/routes",
+      "routeMaps": [
+        {
+          "label": "2027 short course",
+          "url": "https://ridewithgps.com/routes/53666855",
+          "year": "2027"
+        },
+        {
+          "label": "2027 medium course",
+          "url": "https://ridewithgps.com/routes/49807691",
+          "year": "2027"
+        },
+        {
+          "label": "2027 long course",
+          "url": "https://ridewithgps.com/routes/53711819",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Panhandle gravel around Turkey, TX."
+    },
+    {
+      "id": "dirty-disco",
+      "name": "Dirty Disco Gravel",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "El Dorado",
+      "st": "KS",
+      "lat": 37.8173,
+      "lng": -96.85374,
+      "mi": 524,
+      "dist": "30, 50, 100 mi",
+      "url": "https://www.movemint.cc/events/dirty_disco_gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": "2027 route descriptions are published. GPS files and elevation gain are not.",
+      "courseUrl": "https://www.bicyclepedaler.com/articles/dirty-disco-gravel-race-pg2288.htm",
+      "routeMaps": [
+        {
+          "label": "Official 2027 route descriptions",
+          "url": "https://www.bicyclepedaler.com/articles/dirty-disco-gravel-race-pg2288.htm"
+        },
+        {
+          "label": "Registration",
+          "url": "https://www.movemint.cc/events/dirty_disco_gravel"
+        }
+      ],
+      "terrain": "South Flint Hills gravel. The 100 starts with climbing west of Cassoday, then technical gravel east of Cassoday. The 50 loops gravel around El Dorado Lake. The 30 is relatively flat Butler County gravel."
+    },
+    {
+      "id": "rgro",
+      "name": "Randonneuring Gravel Rally of the Ozarks",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Mountain Home",
+      "st": "AR",
+      "lat": 36.335341,
+      "lng": -92.384441,
+      "mi": 521,
+      "dist": "One to three ~20 mi gravel routes",
+      "url": "https://runsignup.com/Race/AR/MountainHome/RandonneuringGravelRally",
+      "status": "confirmed",
+      "distancesMi": [
+        20
+      ],
+      "elevation": "2025 examples on the registration page: Yellville 21.2 mi 2,280 ft \u00b7 Rea Valley 20 mi 1,897 ft \u00b7 Gamaliel 23.4 mi 2,088 ft",
+      "elevationNote": "2027 routes are not posted. Figures are the prior-year examples published on the official RunSignup page, with RideWithGPS links for Rea Valley and Gamaliel.",
+      "courseUrl": "https://runsignup.com/Race/AR/MountainHome/RandonneuringGravelRally",
+      "routeMaps": [
+        {
+          "label": "Rea Valley route",
+          "url": "https://ridewithgps.com/routes/49286321"
+        },
+        {
+          "label": "Gamaliel route",
+          "url": "https://ridewithgps.com/routes/49286318"
+        },
+        {
+          "label": "Yellville RideWithGPS trip",
+          "url": "https://ridewithgps.com/trips/234686564"
+        }
+      ],
+      "terrain": "Mostly gravel Ozark loops of about 20 miles."
+    },
+    {
+      "id": "mid-south",
+      "name": "The Mid South",
+      "start": "2027-03-13",
+      "dateLabel": "Mar 13, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Stillwater",
+      "st": "OK",
+      "lat": 36.11563,
+      "lng": -97.05857,
+      "mi": 406,
+      "dist": "12, 58, 100 mi (festival Mar 11\u201314)",
+      "url": "https://www.movemint.cc/events/the_mid_south_2027",
+      "status": "confirmed",
+      "distancesMi": [
+        12,
+        58,
+        100
+      ],
+      "elevation": "2026 routes still posted: 12 mi 466 ft \u00b7 50 mi 3,493 ft \u00b7 100 mi 6,507 ft \u00b7 Pro 100 6,535 ft",
+      "elevationNote": "2027 route files are not posted yet. Figures are from the official 2026 RideWithGPS embeds on midsouthgravel.com.",
+      "courseUrl": "https://www.midsouthgravel.com/routes",
+      "routeMaps": [
+        {
+          "label": "Official routes page",
+          "url": "https://www.midsouthgravel.com/routes"
+        },
+        {
+          "label": "2026 12 mi",
+          "url": "https://ridewithgps.com/routes/53847942",
+          "year": "2026"
+        },
+        {
+          "label": "2026 50 mi",
+          "url": "https://ridewithgps.com/routes/48969775",
+          "year": "2026"
+        },
+        {
+          "label": "2026 100 mi",
+          "url": "https://ridewithgps.com/routes/53941085",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Pro 100",
+          "url": "https://ridewithgps.com/routes/53835093",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Oklahoma red dirt and Cross Timbers rollers. Wet clay can turn to sticky mud."
+    },
+    {
+      "id": "hillsboro",
+      "name": "Hillsboro Hustle",
+      "start": "2027-03-14",
+      "dateLabel": "Mar 14, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Hillsboro",
+      "st": "TX",
+      "lat": 32.01085,
+      "lng": -97.13037,
+      "mi": 126,
+      "dist": "75 mi series route; 40 mi marked route",
+      "url": "https://runsignup.com/Race/TX/Hillsboro/HillsboroHustle2027",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        75
+      ],
+      "elevation": null,
+      "elevationNote": "Organizer: rolling terrain, no huge climbs. Final route files go to registered riders the week of the event.",
+      "courseUrl": "https://runsignup.com/Race/TX/Hillsboro/HillsboroHustle2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Hillsboro/HillsboroHustle2027"
+        }
+      ],
+      "terrain": "Predominantly unpaved hardpack gravel, twisty and flowy."
+    },
+    {
+      "id": "doom",
+      "name": "DOOM (bikepacking ultra)",
+      "start": "2027-03-20",
+      "dateLabel": "Mar 20, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Fayetteville",
+      "st": "AR",
+      "lat": 36.06258,
+      "lng": -94.15743,
+      "mi": 451,
+      "dist": "About 400 mi mixed terrain",
+      "url": "https://www.ozarkgravelcyclists.com/doom",
+      "status": "confirmed",
+      "distancesMi": [
+        400
+      ],
+      "elevation": "2027 draft: Doom 426.5 mi 44,052 ft \u00b7 Buried in Boston 268.9 mi 25,311 ft",
+      "elevationNote": "From the official Doom 2027 RideWithGPS collection embedded on the organizer page. Routes are marked DRAFT.",
+      "courseUrl": "https://www.ozarkgravelcyclists.com/doom",
+      "routeMaps": [
+        {
+          "label": "Doom 2027 RideWithGPS collection",
+          "url": "https://ridewithgps.com/collections/12137317"
+        },
+        {
+          "label": "Doom 2027 DRAFT",
+          "url": "https://ridewithgps.com/routes/57070572",
+          "year": "2027"
+        },
+        {
+          "label": "Buried in Boston DRAFT",
+          "url": "https://ridewithgps.com/routes/57142221",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Ozark bikepacking ultra on mixed terrain."
+    },
+    {
+      "id": "rattlesnake",
+      "name": "Rattlesnake Gravel Grind",
+      "start": "2027-03-20",
+      "dateLabel": "Mar 20, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Sweetwater",
+      "st": "TX",
+      "lat": 32.47095,
+      "lng": -100.40594,
+      "mi": 219,
+      "dist": "15, 30, 50, 70, 100 mi",
+      "url": "https://rattlesnakegravelgrind.bike",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        30,
+        50,
+        70,
+        100
+      ],
+      "elevation": "Official RWGPS: 15 mi 679 ft \u00b7 30 mi 1,512 ft \u00b7 50 mi 2,161 ft \u00b7 72 mi 3,087 ft",
+      "elevationNote": "From the organizer\u2019s RideWithGPS event linked on rattlesnakegravelgrind.bike/routes. A 100 mi option is listed on the event page; its elevation was not on that RWGPS event.",
+      "courseUrl": "https://rattlesnakegravelgrind.bike/routes",
+      "routeMaps": [
+        {
+          "label": "RideWithGPS event routes",
+          "url": "https://ridewithgps.com/events/426360-rattlesnake-2026"
+        },
+        {
+          "label": "15 mi",
+          "url": "https://ridewithgps.com/routes/51887504"
+        },
+        {
+          "label": "30 mi",
+          "url": "https://ridewithgps.com/routes/51887295"
+        },
+        {
+          "label": "50 mi",
+          "url": "https://ridewithgps.com/routes/51887212"
+        },
+        {
+          "label": "2027 72 mi",
+          "url": "https://ridewithgps.com/routes/51886080",
+          "year": "2027"
+        }
+      ],
+      "terrain": "West Texas gravel and mixed gravel/MTB routes around Sweetwater."
+    },
+    {
+      "id": "wire-donkey",
+      "name": "The Wire Donkey",
+      "start": "2027-03-20",
+      "dateLabel": "Mar 20, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Kenney",
+      "st": "TX",
+      "lat": 30.04772,
+      "lng": -96.32691,
+      "mi": 86,
+      "dist": "14, 34, 47, 62 mi",
+      "url": "https://capitalcityracingtexas.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        14,
+        34,
+        47,
+        62
+      ],
+      "elevation": "2026 routes: 14 mi 741 ft \u00b7 34 mi 1,831 ft \u00b7 47 mi 2,392 ft \u00b7 62 mi 3,238 ft. Organizer: Big Donkey just over 3,400 ft.",
+      "elevationNote": "2027 route files are not posted yet. Figures are from the official 2026 RideWithGPS routes and the organizer\u2019s course description.",
+      "courseUrl": "https://capitalcityracingtexas.com/2026-wire-donkey-reroute-courses/",
+      "routeMaps": [
+        {
+          "label": "2026 14 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/42117452",
+          "year": "2026"
+        },
+        {
+          "label": "2026 34 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54652496",
+          "year": "2026"
+        },
+        {
+          "label": "2026 47 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53261338",
+          "year": "2026"
+        },
+        {
+          "label": "2026 62 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54652233",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Rolling hills, heavy gravel. Organizer calls it one tough ride."
+    },
+    {
+      "id": "east-tx-showdown",
+      "name": "East Texas Showdown",
+      "start": "2027-03-26",
+      "dateLabel": "Mar 26\u201328, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Point Blank",
+      "st": "TX",
+      "lat": 30.7457,
+      "lng": -95.2127,
+      "mi": 154,
+      "dist": "400, 273 mi bikepacking; Grav\u00e9l Throwdown 42, 69 mi",
+      "url": "https://texasshowdownseries.com/east-texas-showdown/",
+      "status": "confirmed",
+      "distancesMi": [
+        42,
+        69,
+        273,
+        400
+      ],
+      "elevation": "2027 draft bikepacking: Lowdown 162 mi 5,146 ft \u00b7 Slowdown 273 mi 11,008 ft \u00b7 Showdown 402 mi 17,334 ft",
+      "elevationNote": "From the official East Texas Showdown 2027 RideWithGPS event embedded on the organizer page. Routes are marked DRAFT.",
+      "courseUrl": "https://texasshowdownseries.com/east-texas-showdown/",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://texasshowdownseries.com/east-texas-showdown/"
+        },
+        {
+          "label": "2027 RideWithGPS event",
+          "url": "https://ridewithgps.com/events/503023"
+        },
+        {
+          "label": "Lowdown 2027 DRAFT",
+          "url": "https://ridewithgps.com/routes/57204492",
+          "year": "2027"
+        },
+        {
+          "label": "Slowdown 2027 DRAFT",
+          "url": "https://ridewithgps.com/routes/57204425",
+          "year": "2027"
+        },
+        {
+          "label": "Showdown 2027 DRAFT",
+          "url": "https://ridewithgps.com/routes/53771005",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Self-supported East Texas bikepacking, about 60% unpaved, plus shorter Grav\u00e9l Throwdown options."
+    },
+    {
+      "id": "come-and-grind",
+      "name": "Come And Grind It",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Leesville",
+      "st": "TX",
+      "lat": 29.4069,
+      "lng": -97.745,
+      "mi": 59,
+      "dist": "22, 33, 44, 62 mi",
+      "url": "https://capitalcityracingtexas.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        22,
+        33,
+        44,
+        62
+      ],
+      "elevation": "21 mi: 690 ft \u00b7 33 mi: 924 ft \u00b7 45 mi: 1,275 ft \u00b7 62 mi: 1,679 ft",
+      "elevationNote": "From the organizer\u2019s RideWithGPS routes linked on the official GPS page.",
+      "courseUrl": "https://capitalcityracingtexas.com/come-and-grind-it-profile-and-gpx-tcx-fit-files/",
+      "routeMaps": [
+        {
+          "label": "21 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/31581345"
+        },
+        {
+          "label": "33 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/31753050"
+        },
+        {
+          "label": "45 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53965252"
+        },
+        {
+          "label": "62 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/35162462"
+        }
+      ],
+      "terrain": "Fast and heavy gravel, scenic winding roads, kicker hills into the finish. Short Shot about 5% pavement."
+    },
+    {
+      "id": "gravel-sweetness",
+      "name": "Gravel Sweetness",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Gainesville",
+      "st": "TX",
+      "lat": 33.62485,
+      "lng": -97.14275,
+      "mi": 235,
+      "dist": "35, 63, 80 mi",
+      "url": "https://runsignup.com/Race/TX/Gainesville/GravelSweetness",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        63,
+        80
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/Gainesville/GravelSweetness",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Gainesville/GravelSweetness"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "mine-creek",
+      "name": "Mine Creek Gravel Battle",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Mound City",
+      "st": "KS",
+      "lat": 38.14277,
+      "lng": -94.81274,
+      "mi": 569,
+      "dist": "50, 100 km",
+      "url": "https://www.minecreekgravelbattle.com",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.minecreekgravelbattle.com",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.minecreekgravelbattle.com"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "undead",
+      "name": "The UNDEAD Death Ride",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Madison",
+      "st": "KS",
+      "lat": 38.1356,
+      "lng": -96.1358,
+      "mi": 551,
+      "dist": "35, 70 mi",
+      "url": "https://www.granfondoguide.com/Events/Index/11781/the-undead-death-ride",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        70
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.granfondoguide.com/Events/Index/11781/the-undead-death-ride",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.granfondoguide.com/Events/Index/11781/the-undead-death-ride"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "castell",
+      "name": "Castell Grind",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Castell",
+      "st": "TX",
+      "lat": 30.70113,
+      "lng": -98.95695,
+      "mi": 78,
+      "dist": "31, 45, 62 mi",
+      "url": "https://castellgrind.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        45,
+        62
+      ],
+      "elevation": "31 mi: 966 ft \u00b7 45 mi: 1,417 ft \u00b7 62 mi: 1,953 ft",
+      "elevationNote": "From the official Castell Grind RideWithGPS embeds on castellgrind.com/routes. 2027 courses may be adjusted on race day.",
+      "courseUrl": "https://castellgrind.com/routes",
+      "routeMaps": [
+        {
+          "label": "Half Grind 31 mi",
+          "url": "https://ridewithgps.com/routes/35557496"
+        },
+        {
+          "label": "Three-Quarter Grind 45 mi",
+          "url": "https://ridewithgps.com/routes/35557482"
+        },
+        {
+          "label": "Full Grind 62 mi",
+          "url": "https://ridewithgps.com/routes/35557504"
+        }
+      ],
+      "terrain": "Texas Hill Country gravel, including Keyserville Road and a rugged final stretch. Open course with vehicle traffic."
+    },
+    {
+      "id": "flat-bastard",
+      "name": "Flat Bastard Gravel Grind",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Welsh",
+      "st": "LA",
+      "lat": 30.2369,
+      "lng": -92.8221,
+      "mi": 294,
+      "dist": "37, 65 mi",
+      "url": "https://www.bikesignup.com/Race/LA/Welsh/FlatBastardGravelGrind",
+      "status": "confirmed",
+      "distancesMi": [
+        37,
+        65
+      ],
+      "elevation": null,
+      "elevationNote": "Organizer: forget the mountains, forget the climbing. Course maps page is listed on BikeSignup; elevation totals are not published on the registration page.",
+      "courseUrl": "https://www.bikesignup.com/Race/LA/Welsh/FlatBastardGravelGrind",
+      "routeMaps": [
+        {
+          "label": "Registration / course info",
+          "url": "https://www.bikesignup.com/Race/LA/Welsh/FlatBastardGravelGrind"
+        }
+      ],
+      "terrain": "Flat southwest Louisiana gravel."
+    },
+    {
+      "id": "flint-hills-gravel",
+      "name": "Flint Hills Gravel",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Americus",
+      "st": "KS",
+      "lat": 38.50696,
+      "lng": -96.26194,
+      "mi": 576,
+      "dist": "~20, ~45, 80\u201390, ~120 mi",
+      "url": "https://raceroster.com/events/2027/165044/flint-hills-gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        45,
+        85,
+        120
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://raceroster.com/events/2027/165044/flint-hills-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://raceroster.com/events/2027/165044/flint-hills-gravel"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "hazel-valley",
+      "name": "Hazel Valley Rally",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Lake Fort Smith (Mountainburg)",
+      "st": "AR",
+      "lat": 35.6861,
+      "lng": -94.1205,
+      "mi": 429,
+      "dist": "Three distance options (not posted yet)",
+      "url": "https://www.ruleofthree.bike/hazelvalleyrally",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.ruleofthree.bike/hazelvalleyrally",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.ruleofthree.bike/hazelvalleyrally"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "rattlesnake-rumble",
+      "name": "Rattlesnake Rumble",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "New Augusta",
+      "st": "MS",
+      "lat": 31.2024,
+      "lng": -89.03477,
+      "mi": 521,
+      "dist": "15 mi up to 100 mi (incl. 100K)",
+      "url": "https://rattlesnakerumblems.com",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        62,
+        100
+      ],
+      "elevation": "Organizer: 100 mi approximately 4,500 ft \u00b7 100K approximately 2,800 ft",
+      "elevationNote": "Published on the official Rattlesnake Rumble site, with Garmin course links.",
+      "courseUrl": "https://rattlesnakerumblems.com",
+      "routeMaps": [
+        {
+          "label": "Garmin course 1",
+          "url": "https://connect.garmin.com/modern/course/415548595"
+        },
+        {
+          "label": "Garmin course 2",
+          "url": "https://connect.garmin.com/modern/course/440013454"
+        },
+        {
+          "label": "Garmin course 3",
+          "url": "https://connect.garmin.com/modern/course/414493701"
+        }
+      ],
+      "terrain": "South Mississippi gravel. Organizer notes the climbing despite the latitude."
+    },
+    {
+      "id": "coal-miners",
+      "name": "Coal Miner's Gravel",
+      "start": "2027-04-17",
+      "dateLabel": "Apr 17, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Frontenac",
+      "st": "KS",
+      "lat": 37.454954,
+      "lng": -94.688904,
+      "mi": 527,
+      "dist": "30 to 100 mi",
+      "url": "https://runsignup.com/Race/KS/Frontenac/CoalMinersGravel",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/KS/Frontenac/CoalMinersGravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/KS/Frontenac/CoalMinersGravel"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "doss",
+      "name": "Doss Gravel",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Doss",
+      "st": "TX",
+      "lat": 30.4446,
+      "lng": -99.1306,
+      "mi": 84,
+      "dist": "30, 65, 100 mi",
+      "url": "https://www.dossgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        65,
+        100
+      ],
+      "elevation": "Prior official routes: 34 mi 1,352 ft \u00b7 62 mi 2,872 ft \u00b7 106 mi 5,080 ft",
+      "elevationNote": "From the RideWithGPS event linked on the official Doss course page. 2027 files are not separately posted.",
+      "courseUrl": "https://www.dossgravel.com/trainers",
+      "routeMaps": [
+        {
+          "label": "Official RideWithGPS event",
+          "url": "https://ridewithgps.com/events/376553-doss-gravel"
+        },
+        {
+          "label": "34 mi route",
+          "url": "https://ridewithgps.com/routes/50378522"
+        },
+        {
+          "label": "60 mi route",
+          "url": "https://ridewithgps.com/routes/50378131"
+        },
+        {
+          "label": "105 mi route",
+          "url": "https://ridewithgps.com/routes/50378241"
+        }
+      ],
+      "terrain": "Hill Country backroads, rolling climbs, and long stretches of open gravel."
+    },
+    {
+      "id": "highlands",
+      "name": "Highlands Gravel Classic",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Goshen",
+      "st": "AR",
+      "lat": 36.098278,
+      "lng": -93.984719,
+      "mi": 458,
+      "dist": "54, 68 mi",
+      "url": "https://www.highlandsgravelclassic.com/Race/HighlandsGravelClassic/Page/Race_Info",
+      "status": "confirmed",
+      "distancesMi": [
+        54,
+        68
+      ],
+      "elevation": "2026: Farmlands 53.7 mi 4,341 ft \u00b7 Highlands 67.6 mi 5,603 ft",
+      "elevationNote": "Organizer says 2027 courses are TBA but very similar to 2026. Figures are from the official 2026 RideWithGPS routes linked on the courses page.",
+      "courseUrl": "https://www.highlandsgravelclassic.com/Race/HighlandsGravelClassic/Page/Courses",
+      "routeMaps": [
+        {
+          "label": "2026 Farmlands",
+          "url": "https://ridewithgps.com/routes/46072539",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Highlands",
+          "url": "https://ridewithgps.com/routes/46070187",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Northwest Arkansas gravel around Goshen."
+    },
+    {
+      "id": "open-range",
+      "name": "Open Range Gravel Race",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Pratt",
+      "st": "KS",
+      "lat": 37.62806,
+      "lng": -98.74853,
+      "mi": 512,
+      "dist": "~31, ~68, ~128 mi (50K, 100K+, 200K)",
+      "url": "https://www.openrangegravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        68,
+        128
+      ],
+      "elevation": "Official RWGPS: 50ish 1,382 ft \u00b7 100K+ 1,731 ft \u00b7 200K 4,341 ft. Homepage: almost 5,000 ft on the 200K.",
+      "elevationNote": "From the official RideWithGPS event linked on openrangegravel.com/route. 2027 200K tour routes are also posted on that event.",
+      "courseUrl": "https://www.openrangegravel.com/route",
+      "routeMaps": [
+        {
+          "label": "Official RideWithGPS event",
+          "url": "https://ridewithgps.com/events/469790-2026-open-range"
+        },
+        {
+          "label": "2026 50ish",
+          "url": "https://ridewithgps.com/routes/54343887",
+          "year": "2026"
+        },
+        {
+          "label": "2026 100K+",
+          "url": "https://ridewithgps.com/routes/54702311",
+          "year": "2026"
+        },
+        {
+          "label": "2026 200K",
+          "url": "https://ridewithgps.com/routes/54449509",
+          "year": "2026"
+        },
+        {
+          "label": "2027 200K tour",
+          "url": "https://ridewithgps.com/routes/57747221",
+          "year": "2027"
+        }
+      ],
+      "terrain": "Open-range ranch roads in Kansas. Organizer: Kansas is not flat."
+    },
+    {
+      "id": "cowabunga",
+      "name": "COWabunga! Gravel",
+      "start": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Salem",
+      "st": "AR",
+      "lat": 36.37111,
+      "lng": -91.82709,
+      "mi": 542,
+      "dist": "17, 30, 50 mi",
+      "url": "https://www.syllamoevents.com/cowabunga",
+      "status": "confirmed",
+      "distancesMi": [
+        17,
+        30,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": "Organizer describes short punchy hills averaging about 100 ft of gain per mile. Total gain is not published.",
+      "courseUrl": "https://www.syllamoevents.com/cowabunga",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.syllamoevents.com/cowabunga"
+        }
+      ],
+      "terrain": "North Central Arkansas farmland gravel, steep hills, and some gnar. Almost no pavement."
+    },
+    {
+      "id": "la-grind",
+      "name": "La Grind Gravel Stage Race",
+      "start": "2027-05-01",
+      "dateLabel": "May 1\u20132, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Emporia",
+      "st": "KS",
+      "lat": 38.40401,
+      "lng": -96.18162,
+      "mi": 569,
+      "dist": "Two-day stages: 50/65 and 30/30",
+      "url": "https://www.ridelagrind.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        50,
+        65
+      ],
+      "elevation": "2026: Sat 30 mi 885 ft \u00b7 Sat 50 mi 1,967 ft \u00b7 Sat 100 mi 4,875 ft \u00b7 Sun 30 mi 1,050 ft \u00b7 Sun 65 mi 2,359 ft",
+      "elevationNote": "From the official 2026 RideWithGPS routes linked on ridelagrind.com/course. 2027 files are not posted yet.",
+      "courseUrl": "https://www.ridelagrind.com/course",
+      "routeMaps": [
+        {
+          "label": "2026 Sat 30",
+          "url": "https://ridewithgps.com/routes/54492079",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Sat 50",
+          "url": "https://ridewithgps.com/routes/50476120",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Sat 100",
+          "url": "https://ridewithgps.com/routes/54479352",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Sun 30",
+          "url": "https://ridewithgps.com/routes/54454006",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Sun 65",
+          "url": "https://ridewithgps.com/routes/54658041",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Flint Hills gravel around Emporia."
+    },
+    {
+      "id": "double-barrel",
+      "name": "Double Barrel Gravel Ride",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Bentonville",
+      "st": "AR",
+      "lat": 36.37286,
+      "lng": -94.20879,
+      "mi": 469,
+      "dist": "15, 31, 71 mi",
+      "url": "https://www.bikereg.com/78662",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        31,
+        71
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78662",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78662"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "femmes",
+      "name": "Femmes Gravel Century",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Bentonville",
+      "st": "AR",
+      "lat": 36.37286,
+      "lng": -94.20879,
+      "mi": 469,
+      "dist": "100 mi",
+      "url": "https://www.femmesgravel.com/event-details/2027-femmes-gravel-century",
+      "status": "confirmed",
+      "distancesMi": [
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.femmesgravel.com/event-details/2027-femmes-gravel-century",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.femmesgravel.com/event-details/2027-femmes-gravel-century"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "gonzo",
+      "name": "The Gonzo Graveler",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Gonzales",
+      "st": "TX",
+      "lat": 29.50687,
+      "lng": -97.44963,
+      "mi": 55,
+      "dist": "22, 39, 49, 62 mi",
+      "url": "https://capitalcityracingtexas.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        22,
+        39,
+        49,
+        62
+      ],
+      "elevation": "22 mi: 764 ft \u00b7 39 mi: 937 ft \u00b7 49 mi: 1,831 ft \u00b7 62 mi: 2,478 ft",
+      "elevationNote": "From the organizer\u2019s RideWithGPS routes linked on the official GPS page.",
+      "courseUrl": "https://capitalcityracingtexas.com/989-2/",
+      "routeMaps": [
+        {
+          "label": "22 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/37928582"
+        },
+        {
+          "label": "39 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/36977952"
+        },
+        {
+          "label": "49 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53261591"
+        },
+        {
+          "label": "62 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/41268996"
+        }
+      ],
+      "terrain": "Quiet countryside, gentle rolling hills, and tree canopies."
+    },
+    {
+      "id": "rule-of-three",
+      "name": "Rule of Three",
+      "start": "2027-05-15",
+      "dateLabel": "May 15, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Bentonville",
+      "st": "AR",
+      "lat": 36.37286,
+      "lng": -94.20879,
+      "mi": 469,
+      "dist": "35, 60, 115 mi (weekend May 14\u201315)",
+      "url": "https://www.ruleofthree.bike/",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        60,
+        115
+      ],
+      "elevation": "2026: 35 mi 2,227 ft \u00b7 60 mi 4,622 ft \u00b7 115 mi 9,119 ft",
+      "elevationNote": "Organizer changes the route every year. Figures are from the 2026 RideWithGPS routes linked in the official Rider Bible. 2027 routes are not posted yet.",
+      "courseUrl": "https://www.ruleofthree.bike/thecourse",
+      "routeMaps": [
+        {
+          "label": "Official course page",
+          "url": "https://www.ruleofthree.bike/thecourse"
+        },
+        {
+          "label": "2026 35 mi",
+          "url": "https://ridewithgps.com/routes/54260044",
+          "year": "2026"
+        },
+        {
+          "label": "2026 60 mi",
+          "url": "https://ridewithgps.com/routes/54864493",
+          "year": "2026"
+        },
+        {
+          "label": "2026 115 mi",
+          "url": "https://ridewithgps.com/routes/54863345",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Tarmac, gravel, and singletrack in Northwest Arkansas. Last 14 miles of the long course are singletrack."
+    },
+    {
+      "id": "gravel-locos",
+      "name": "Gravel Locos",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Hico",
+      "st": "TX",
+      "lat": 31.9814,
+      "lng": -98.0309,
+      "mi": 120,
+      "dist": "GL30, GL60, GL100, GL150",
+      "url": "https://raceroster.com/events/2027/166389/gravel-locos-hico",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        60,
+        100,
+        150
+      ],
+      "elevation": "2025 official routes: GL30 1,145 ft \u00b7 GL60 3,338 ft \u00b7 GL110 5,335 ft",
+      "elevationNote": "2027 routes are not published. Figures are from the official 2025 RideWithGPS event. The live Hico course page currently returns not found.",
+      "courseUrl": "https://www.gravellocos.bike/",
+      "routeMaps": [
+        {
+          "label": "Organizer site",
+          "url": "https://www.gravellocos.bike/"
+        },
+        {
+          "label": "2025 RideWithGPS event",
+          "url": "https://ridewithgps.com/events/338270-gravel-locos-2025",
+          "year": "2025"
+        },
+        {
+          "label": "2025 GL30",
+          "url": "https://ridewithgps.com/routes/48977118",
+          "year": "2025"
+        },
+        {
+          "label": "2025 GL60",
+          "url": "https://ridewithgps.com/routes/48976930",
+          "year": "2025"
+        },
+        {
+          "label": "2025 GL110",
+          "url": "https://ridewithgps.com/routes/48976863",
+          "year": "2025"
+        }
+      ],
+      "terrain": "Open, unmarked Hill Country course with water crossings and flood backup routes."
+    },
+    {
+      "id": "nordic-tex",
+      "name": "Nordic-Tex Heat Waves",
+      "start": "2027-05-29",
+      "dateLabel": "May 29, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Gainesville",
+      "st": "TX",
+      "lat": 33.62485,
+      "lng": -97.14275,
+      "mi": 235,
+      "dist": "62 mi (100 km) wave start",
+      "url": "https://runsignup.com/Race/TX/Gainesville/NordicTexHeatWavesTexasGravelSeries",
+      "status": "confirmed",
+      "distancesMi": [
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/Gainesville/NordicTexHeatWavesTexasGravelSeries",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Gainesville/NordicTexHeatWavesTexasGravelSeries"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "skirmish",
+      "name": "The Skirmish",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Jonesboro",
+      "st": "AR",
+      "lat": 35.840053,
+      "lng": -90.704865,
+      "mi": 560,
+      "dist": "24, 43, 63, 100 mi",
+      "url": "https://runsignup.com/Race/AR/Jonesboro/TheSkirmish",
+      "status": "confirmed",
+      "distancesMi": [
+        24,
+        43,
+        63,
+        100
+      ],
+      "elevation": "24 mi: 700 ft \u00b7 43 mi: 1,349 ft \u00b7 66 mi: 1,906 ft \u00b7 106 mi: 2,872 ft",
+      "elevationNote": "Published on the official 2027 Skirmish courses page. The organizer says the 2027 RideWithGPS event will be posted in early 2027; the linked route files are the maps currently published for those courses.",
+      "courseUrl": "https://skirmishjonesboro.com/events/",
+      "routeMaps": [
+        {
+          "label": "Official courses page",
+          "url": "https://skirmishjonesboro.com/events/"
+        },
+        {
+          "label": "24 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49466157"
+        },
+        {
+          "label": "43 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49457297"
+        },
+        {
+          "label": "63 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49459988"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49459899"
+        }
+      ],
+      "terrain": "Crowley's Ridge gravel, then Delta farmland. Official unpaved share: 15% on the 24, 66% on the 43, 75% on the 63 and 100."
+    },
+    {
+      "id": "unbound",
+      "name": "UNBOUND Gravel",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Emporia",
+      "st": "KS",
+      "lat": 38.40401,
+      "lng": -96.18162,
+      "mi": 569,
+      "dist": "25, 50, 100, 200, 350 mi XL (weekend Jun 3\u20136)",
+      "url": "https://www.unboundgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        50,
+        100,
+        200,
+        350
+      ],
+      "elevation": "Linked route files: 25 mi 680 ft \u00b7 50 mi 1,503 ft \u00b7 100 mi 4,091 ft \u00b7 200 mi 8,345 ft \u00b7 XL 13,986 ft",
+      "elevationNote": "The official routes page is still headed 2026 Routes. Gain figures are from the RideWithGPS files linked there. Some of those files are titled 2027, but the organizer page has not switched the routes heading to 2027.",
+      "courseUrl": "https://www.unboundgravel.com/routes/",
+      "routeMaps": [
+        {
+          "label": "Official routes page",
+          "url": "https://www.unboundgravel.com/routes/"
+        },
+        {
+          "label": "25 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/54540728?privacy_code=9PvftIuAdoo2G6t7n04sbVJiIDsiVrAZ",
+          "year": "2026"
+        },
+        {
+          "label": "50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54563134?privacy_code=ylzj5MMW6ez5jK9f1Q8uc1fu8AiUdZaw"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54576515?privacy_code=4Jb40gg0gqOte6tmSmtQZdxyj9HSr60N"
+        },
+        {
+          "label": "200 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/53997969?privacy_code=kwzfLITSyz2zUchCQjJybcTPb3GWmvrT",
+          "year": "2026"
+        },
+        {
+          "label": "XL RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/53483351?privacy_code=LZmfAWVqhqjC6ORfmvZrblUzzL967tTY",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Unmarked Flint Hills gravel loops from Emporia. GPS navigation required."
+    },
+    {
+      "id": "riverfest",
+      "name": "Riverfest Gravel Grinder",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Wichita",
+      "st": "KS",
+      "lat": 37.69224,
+      "lng": -97.33754,
+      "mi": 514,
+      "dist": "20 mi ride, 40 mi race",
+      "url": "https://wichitariverfest.com/event/riverfest-gravel-grinder",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        40
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://wichitariverfest.com/event/riverfest-gravel-grinder",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://wichitariverfest.com/event/riverfest-gravel-grinder"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "hell-north-tx",
+      "name": "Hell of the North Texas",
+      "start": "2027-07-18",
+      "dateLabel": "Jul 18, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Paris",
+      "st": "TX",
+      "lat": 33.6618,
+      "lng": -95.55551,
+      "mi": 267,
+      "dist": "30, 45, 75, 110 mi",
+      "url": "https://runsignup.com/Race/TX/Paris/HellOfTheNorthTexas2027",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        45,
+        75,
+        110
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/TX/Paris/HellOfTheNorthTexas2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/TX/Paris/HellOfTheNorthTexas2027"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "grava-del-fuego",
+      "name": "Grava del Fuego (Hotter'N Hell gravel)",
+      "start": "2027-08-28",
+      "dateLabel": "Aug 28, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Wichita Falls",
+      "st": "TX",
+      "lat": 33.90046,
+      "lng": -98.50208,
+      "mi": 255,
+      "dist": "27, 42 mi",
+      "url": "https://www.bikereg.com/78198",
+      "status": "confirmed",
+      "distancesMi": [
+        27,
+        42
+      ],
+      "elevation": "2025 linked routes: Party Loop 27 mi 486 ft \u00b7 Sasquatch 42 mi 826 ft",
+      "elevationNote": "From the RideWithGPS routes linked on the official Hotter'N Hell maps page. Those files are titled 2025. 2027-specific gravel maps are not separately published.",
+      "courseUrl": "https://hh100.org/maps/",
+      "routeMaps": [
+        {
+          "label": "Official maps page",
+          "url": "https://hh100.org/maps/"
+        },
+        {
+          "label": "Party Loop RideWithGPS (2025)",
+          "url": "https://ridewithgps.com/routes/43371228",
+          "year": "2025"
+        },
+        {
+          "label": "Sasquatch RideWithGPS (2025)",
+          "url": "https://ridewithgps.com/routes/43371106",
+          "year": "2025"
+        },
+        {
+          "label": "Party Loop Strava",
+          "url": "https://www.strava.com/activities/9500471925",
+          "year": "2025"
+        },
+        {
+          "label": "Sasquatch Strava",
+          "url": "https://www.strava.com/activities/9640630648",
+          "year": "2025"
+        }
+      ],
+      "terrain": "Gravel grinder routes on Hotter'N Hell weekend around Wichita Falls."
+    },
+    {
+      "id": "bad-road",
+      "name": "99 Miles of Bad Road",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Hardy",
+      "st": "AR",
+      "lat": 36.3159,
+      "lng": -91.48264,
+      "mi": 552,
+      "dist": "56, 99, 199 mi",
+      "url": "https://www.bikereg.com/badroad",
+      "status": "confirmed",
+      "distancesMi": [
+        56,
+        99,
+        199
+      ],
+      "elevation": "Odd-year routes: 56 mi 4,014 ft \u00b7 99 mi 6,417 ft \u00b7 199 mi 12,543 ft",
+      "elevationNote": "From the official RideWithGPS embeds on the 99 Miles of Bad Road course page. 2027 is an odd year, which the organizer runs counter-clockwise.",
+      "courseUrl": "https://99mobr.weebly.com/course-info.html",
+      "routeMaps": [
+        {
+          "label": "Official course page",
+          "url": "https://99mobr.weebly.com/course-info.html"
+        },
+        {
+          "label": "56 mi odd-year RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57233832"
+        },
+        {
+          "label": "99 mi odd-year RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50104355"
+        },
+        {
+          "label": "199 mi odd-year RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49963009"
+        }
+      ],
+      "terrain": "Mostly unpaved Ozark roads: mud, dirt, gravel, clay, limestone, and creek rock."
+    },
+    {
+      "id": "cotton-patch",
+      "name": "Cotton Patch Challenge Gravel Grinder",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Greenville",
+      "st": "TX",
+      "lat": 33.13845,
+      "lng": -96.11081,
+      "mi": 220,
+      "dist": "Gravel 31, 42, 57 mi (plus road routes)",
+      "url": "https://cottonpatchchallenge.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        42,
+        57
+      ],
+      "elevation": "31 mi: 850 ft \u00b7 42 mi: 1,214 ft \u00b7 57 mi: 1,605 ft",
+      "elevationNote": "From the official RideWithGPS routes linked on the Cotton Patch gravel page.",
+      "courseUrl": "https://cottonpatchchallenge.com/gravel-grinder",
+      "routeMaps": [
+        {
+          "label": "31 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/43998815"
+        },
+        {
+          "label": "42 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/43998816"
+        },
+        {
+          "label": "57 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/43998863"
+        }
+      ],
+      "terrain": "Gravel and hard-packed county roads through the Sabine River bottom, with one sandy stretch."
+    },
+    {
+      "id": "bonham",
+      "name": "Autumn in Bonham",
+      "start": "2027-10-02",
+      "dateLabel": "Oct 2, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Bonham",
+      "st": "TX",
+      "lat": 33.57753,
+      "lng": -96.1786,
+      "mi": 246,
+      "dist": "Gravel 47, 67 mi (plus road routes)",
+      "url": "https://www.bikereg.com/78212",
+      "status": "confirmed",
+      "distancesMi": [
+        47,
+        67
+      ],
+      "elevation": "2026 47 mi gravel: 1,170 ft. 67 mi gravel elevation is not publicly readable.",
+      "elevationNote": "The official site still lists the 2026 ride and links both gravel routes. The 47-mile RideWithGPS file is public; the 67-mile file currently returns not found. 2027 routes are not posted.",
+      "courseUrl": "https://autumninbonham.com/",
+      "routeMaps": [
+        {
+          "label": "Official event site",
+          "url": "https://autumninbonham.com/"
+        },
+        {
+          "label": "2026 47 mi gravel RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55133687",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Fannin County backroads gravel rallies."
+    },
+    {
+      "id": "big-sugar",
+      "name": "Big Sugar Gravel",
+      "start": "2027-10-16",
+      "dateLabel": "Oct 16, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Bentonville",
+      "st": "AR",
+      "lat": 36.37286,
+      "lng": -94.20879,
+      "mi": 469,
+      "dist": "25, 50, 100 mi",
+      "url": "https://www.bigsugarclassic.com/gravel/",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        50,
+        100
+      ],
+      "elevation": "Organizer: 25 mi ~1,500 ft \u00b7 50 mi ~3,500 ft \u00b7 100 mi ~6,400 ft. Linked routes: 31 mi 1,450 ft \u00b7 58 mi 3,386 ft \u00b7 102 mi 6,385 ft.",
+      "elevationNote": "Elevation is published on the official gravel page. Course maps are marked coming soon; RideWithGPS and Garmin links on that page are the current official files.",
+      "courseUrl": "https://www.bigsugarclassic.com/gravel/",
+      "routeMaps": [
+        {
+          "label": "Official gravel page",
+          "url": "https://www.bigsugarclassic.com/gravel/"
+        },
+        {
+          "label": "25 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50025801?privacy_code=58D2LsxuCKjOW0ksk1DFQNGmxB5bm8ea"
+        },
+        {
+          "label": "50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57187383?privacy_code=DH1NyKZXjORDbvyEHSuEB8surIUPVSu5"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55885093?privacy_code=Uokga432OWEBTCsXL3F9eYnhU2buyEu2"
+        },
+        {
+          "label": "25 mi Garmin",
+          "url": "https://connect.garmin.com/app/course/515493011"
+        },
+        {
+          "label": "50 mi Garmin",
+          "url": "https://connect.garmin.com/app/course/515492871"
+        },
+        {
+          "label": "100 mi Garmin",
+          "url": "https://connect.garmin.com/app/course/515492766"
+        }
+      ],
+      "terrain": "Chunky Ozark gravel, rarely maintained roads, some pavement, water crossings."
+    },
+    {
+      "id": "pumpkin-holler",
+      "name": "Pumpkin Holler Gravel Smasher",
+      "start": "2027-10-17",
+      "dateLabel": "Oct 17, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Tahlequah",
+      "st": "OK",
+      "lat": 35.9154,
+      "lng": -94.97,
+      "mi": 422,
+      "dist": "30, 60, 70 mi",
+      "url": "https://ph100.run/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        60,
+        70
+      ],
+      "elevation": "30 mi: 1,656 ft \u00b7 60 mi: 3,224 ft \u00b7 70 mi: 4,114 ft",
+      "elevationNote": "From the official RideWithGPS gravel routes linked on ph100.run/course. Organizer says an updated interactive map will be provided.",
+      "courseUrl": "https://ph100.run/course",
+      "routeMaps": [
+        {
+          "label": "30 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/31322889"
+        },
+        {
+          "label": "60 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/31322908"
+        },
+        {
+          "label": "70 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/31322920"
+        }
+      ],
+      "terrain": "Ozark climbing around Tahlequah / Cookson."
+    },
+    {
+      "id": "cooler-n-hell",
+      "name": "Cooler'N Hell Gravel",
+      "start": "2027-10-23",
+      "dateLabel": "Oct 23, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Wichita Falls",
+      "st": "TX",
+      "lat": 33.90046,
+      "lng": -98.50208,
+      "mi": 255,
+      "dist": "27, 50, 100 mi",
+      "url": "https://www.coolernhellgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        27,
+        50,
+        100
+      ],
+      "elevation": "2026: 27 mi 494 ft \u00b7 50 mi 1,094 ft \u00b7 100 mi 2,209 ft",
+      "elevationNote": "From the official 2026 RideWithGPS routes linked on coolernhellgravel.com/routes. 2027 files are not posted yet.",
+      "courseUrl": "https://www.coolernhellgravel.com/routes",
+      "routeMaps": [
+        {
+          "label": "RideWithGPS event",
+          "url": "https://ridewithgps.com/events/502933-cooler-n-hell-gravel"
+        },
+        {
+          "label": "27 mi",
+          "url": "https://ridewithgps.com/routes/57351293",
+          "year": "2026"
+        },
+        {
+          "label": "50 mi",
+          "url": "https://ridewithgps.com/routes/57350911",
+          "year": "2026"
+        },
+        {
+          "label": "100 mi",
+          "url": "https://ridewithgps.com/routes/57351063",
+          "year": "2026"
+        }
+      ],
+      "terrain": "North Texas gravel around Wichita Falls. 100-mile route listed as 77% gravel."
+    },
+    {
+      "id": "chinkapin",
+      "name": "Chinkapin Hollow Gravel Grinder",
+      "start": "2027-11-06",
+      "dateLabel": "Nov 6, 2027",
+      "month": 11,
+      "season": "Fall",
+      "city": "Prairie Grove",
+      "st": "AR",
+      "lat": 35.9774,
+      "lng": -94.3137,
+      "mi": 442,
+      "dist": "24, 40, 63, 96 mi",
+      "url": "https://www.bikesignup.com/Race/AR/Fayetteville/ChinkapinHollowGravelGrinder",
+      "status": "confirmed",
+      "distancesMi": [
+        24,
+        40,
+        63,
+        96
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/AR/Fayetteville/ChinkapinHollowGravelGrinder",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/AR/Fayetteville/ChinkapinHollowGravelGrinder"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "butterfield",
+      "name": "Butterfield Buster",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late February)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Whitesboro",
+      "st": "TX",
+      "lat": 33.6558,
+      "lng": -96.9069,
+      "mi": 239,
+      "dist": "35, 50, 75, ~110 mi",
+      "url": "https://www.texascyclist.com/texas-gravel-rides-and-races/",
+      "status": "tba",
+      "distancesMi": [
+        35,
+        50,
+        75,
+        110
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.texascyclist.com/texas-gravel-rides-and-races/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.texascyclist.com/texas-gravel-rides-and-races/"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "central-showdown",
+      "name": "Central Texas Showdown",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late October)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Castell",
+      "st": "TX",
+      "lat": 30.70113,
+      "lng": -98.95695,
+      "mi": 78,
+      "dist": "Bikepacking routes plus Grav\u00e9l Throwdown ~32, ~61 mi",
+      "url": "https://texasshowdownseries.com/central-texas-showdown/",
+      "status": "tba",
+      "distancesMi": [
+        32,
+        61
+      ],
+      "elevation": "2026: Super Lowdown 88 mi 3,897 ft \u00b7 Lowdown 173 mi 7,780 ft \u00b7 Slowdown 302 mi 14,688 ft \u00b7 Showdown 509 mi 24,259 ft. Throwdown 32 mi 1,314 ft \u00b7 61 mi 2,567 ft.",
+      "elevationNote": "2027 date is TBA. Figures are from the official 2026 RideWithGPS events embedded on the organizer page.",
+      "courseUrl": "https://texasshowdownseries.com/central-texas-showdown/",
+      "routeMaps": [
+        {
+          "label": "2026 bikepacking RideWithGPS event",
+          "url": "https://ridewithgps.com/events/477377"
+        },
+        {
+          "label": "2026 Grav\u00e9l Throwdown RideWithGPS event",
+          "url": "https://ridewithgps.com/events/477679"
+        }
+      ],
+      "terrain": "Hill Country bikepacking plus shorter gravel throwdown routes around Castell."
+    },
+    {
+      "id": "chisholm",
+      "name": "Chisholm Gravel Roundup",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late March)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Saint Jo",
+      "st": "TX",
+      "lat": 33.6948,
+      "lng": -97.5225,
+      "mi": 237,
+      "dist": "45, 65, 100 mi",
+      "url": "https://www.texascyclist.com/texas-gravel-rides-and-races/",
+      "status": "tba",
+      "distancesMi": [
+        45,
+        65,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.texascyclist.com/texas-gravel-rides-and-races/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.texascyclist.com/texas-gravel-rides-and-races/"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "growler",
+      "name": "Oklahoma Gravel Growler",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late January)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Shawnee",
+      "st": "OK",
+      "lat": 35.32729,
+      "lng": -96.9253,
+      "mi": 353,
+      "dist": "24, 40, 85 mi",
+      "url": "https://www.granfondoguide.com/Events/Index/12517/oklahoma-gravel-growler",
+      "status": "tba",
+      "distancesMi": [
+        24,
+        40,
+        85
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.granfondoguide.com/Events/Index/12517/oklahoma-gravel-growler",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.granfondoguide.com/Events/Index/12517/oklahoma-gravel-growler"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "red-river-riot",
+      "name": "Red River Riot",
+      "start": "",
+      "dateLabel": "2027 TBA (typically mid May)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Muenster",
+      "st": "TX",
+      "lat": 33.6515,
+      "lng": -97.3763,
+      "mi": 235,
+      "dist": "45 mi untimed; 100 km, 100 mi timed",
+      "url": "https://www.granfondoguide.com/Events/Index/4321/red-river-riot",
+      "status": "tba",
+      "distancesMi": [
+        45,
+        62,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.granfondoguide.com/Events/Index/4321/red-river-riot",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.granfondoguide.com/Events/Index/4321/red-river-riot"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "three-step",
+      "name": "The Texas Three Step",
+      "start": "",
+      "dateLabel": "2027 TBA (typically early November)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Leakey",
+      "st": "TX",
+      "lat": 29.7265,
+      "lng": -99.7624,
+      "mi": 126,
+      "dist": "35, 50 mi",
+      "url": "https://capitalcityracingtexas.com/",
+      "status": "tba",
+      "distancesMi": [
+        35,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": "Official GPS files are published; elevation gain is not listed on the organizer page.",
+      "courseUrl": "https://capitalcityracingtexas.com/texas-three-step-gps-files-and-maps/",
+      "routeMaps": [
+        {
+          "label": "35 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57623575"
+        },
+        {
+          "label": "50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53082143"
+        }
+      ],
+      "terrain": "Private ranch trails, singletrack, chipseal, and challenging gravel around the Frio River Valley. 40 mm+ tires recommended."
+    },
+    {
+      "id": "west-showdown",
+      "name": "West Texas Showdown",
+      "start": "",
+      "dateLabel": "2027 TBA (typically early December)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Terlingua",
+      "st": "TX",
+      "lat": 29.3216,
+      "lng": -103.616,
+      "mi": 358,
+      "dist": "~85, ~293, ~390 mi",
+      "url": "https://texasshowdownseries.com/west-texas-showdown/",
+      "status": "tba",
+      "distancesMi": [
+        85,
+        293,
+        390
+      ],
+      "elevation": "2026: Lowdown 83 mi 5,709 ft \u00b7 Slowdown 295 mi 15,698 ft \u00b7 Showdown 384 mi 23,198 ft",
+      "elevationNote": "2027 date is TBA. Figures are from the official 2026 RideWithGPS event embedded on the organizer page. Draft 2027 files may still change.",
+      "courseUrl": "https://texasshowdownseries.com/west-texas-showdown/",
+      "routeMaps": [
+        {
+          "label": "2026 RideWithGPS event",
+          "url": "https://ridewithgps.com/events/485168"
+        },
+        {
+          "label": "2026 Lowdown",
+          "url": "https://ridewithgps.com/routes/57278261",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Slowdown",
+          "url": "https://ridewithgps.com/routes/55457116",
+          "year": "2026"
+        },
+        {
+          "label": "2026 Showdown",
+          "url": "https://ridewithgps.com/routes/57278389",
+          "year": "2026"
+        }
+      ],
+      "terrain": "Big Bend desert, gravel park roads, sand, and singletrack. Organizer notes very challenging sections."
+    }
+  ]
+}
