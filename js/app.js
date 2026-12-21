@@ -18,6 +18,11 @@
     TBA: "#7a746c",
   };
 
+  const REGION_BOUNDS = [
+    [25.84, -109.06],
+    [41.0, -88.1],
+  ];
+
   const BASEMAPS = {
     voyager: {
       url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
@@ -276,10 +281,16 @@
       selectedId = null;
       closeDrawer();
     }
-    if (fit && list.length) {
-      const bounds = L.latLngBounds(list.map(function (event) { return [event.lat, event.lng]; }));
-      bounds.extend([home.lat, home.lng]);
-      map.fitBounds(bounds.pad(0.16), { maxZoom: 7 });
+    if (fit) {
+      const f = currentFilters();
+      const showingRegion = !f.q && f.season === "all" && f.month === "all" && f.state === "all" &&
+        f.radius === "all" && f.length === "all";
+      if (showingRegion) {
+        map.fitBounds(REGION_BOUNDS, { padding: [8, 8] });
+      } else if (list.length) {
+        const bounds = L.latLngBounds(list.map(function (event) { return [event.lat, event.lng]; }));
+        map.fitBounds(bounds.pad(0.18), { maxZoom: 8, padding: [36, 36] });
+      }
     }
   }
 
@@ -297,7 +308,7 @@
   }
 
   function initMap() {
-    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([34.2, -99.4], 5);
+    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([33.6, -98.6], 6);
     setBasemap("voyager");
     L.circle([home.lat, home.lng], {
       radius: home.radiusMi * 1609.344,
@@ -327,9 +338,7 @@
   }
 
   function bindUi() {
-    ["input", "change"].forEach(function (type) {
-      els.search.addEventListener(type, function () { refresh(false); });
-    });
+    els.search.addEventListener("input", function () { refresh(false); });
     [els.season, els.month, els.state, els.radius, els.length, els.tba].forEach(function (el) {
       el.addEventListener("change", function () { refresh(true); });
     });
@@ -341,6 +350,10 @@
     });
     document.querySelectorAll(".basemap button").forEach(function (btn) {
       btn.addEventListener("click", function () { setBasemap(btn.dataset.base); });
+    });
+    window.addEventListener("resize", function () {
+      map.invalidateSize();
+      refresh(true);
     });
   }
 
@@ -361,6 +374,7 @@
       });
       initMap();
       bindUi();
+      map.invalidateSize();
       refresh(true);
     })
     .catch(function (error) {
