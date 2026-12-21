@@ -1488,16 +1488,36 @@
         100,
         150
       ],
-      "elevation": null,
-      "elevationNote": "2027 routes are not published. Last official Hico page still shows 2025 routes.",
+      "elevation": "2025 official routes: GL30 1,145 ft \u00b7 GL60 3,338 ft \u00b7 GL110 5,335 ft",
+      "elevationNote": "2027 routes are not published. Figures are from the official 2025 RideWithGPS event. The live Hico course page currently returns not found.",
       "courseUrl": "https://www.gravellocos.bike/",
       "routeMaps": [
         {
           "label": "Organizer site",
           "url": "https://www.gravellocos.bike/"
+        },
+        {
+          "label": "2025 RideWithGPS event",
+          "url": "https://ridewithgps.com/events/338270-gravel-locos-2025",
+          "year": "2025"
+        },
+        {
+          "label": "2025 GL30",
+          "url": "https://ridewithgps.com/routes/48977118",
+          "year": "2025"
+        },
+        {
+          "label": "2025 GL60",
+          "url": "https://ridewithgps.com/routes/48976930",
+          "year": "2025"
+        },
+        {
+          "label": "2025 GL110",
+          "url": "https://ridewithgps.com/routes/48976863",
+          "year": "2025"
         }
       ],
-      "terrain": "Texas Hill Country gravel with water crossings."
+      "terrain": "Open, unmarked Hill Country course with water crossings and flood backup routes."
     },
     {
       "id": "nordic-tex",
@@ -1549,16 +1569,32 @@
         63,
         100
       ],
-      "elevation": null,
-      "elevationNote": null,
-      "courseUrl": "https://runsignup.com/Race/AR/Jonesboro/TheSkirmish",
+      "elevation": "24 mi: 700 ft \u00b7 43 mi: 1,349 ft \u00b7 66 mi: 1,906 ft \u00b7 106 mi: 2,872 ft",
+      "elevationNote": "Published on the official 2027 Skirmish courses page. The organizer says the 2027 RideWithGPS event will be posted in early 2027; the linked route files are the maps currently published for those courses.",
+      "courseUrl": "https://skirmishjonesboro.com/events/",
       "routeMaps": [
         {
-          "label": "Official event / course page",
-          "url": "https://runsignup.com/Race/AR/Jonesboro/TheSkirmish"
+          "label": "Official courses page",
+          "url": "https://skirmishjonesboro.com/events/"
+        },
+        {
+          "label": "24 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49466157"
+        },
+        {
+          "label": "43 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49457297"
+        },
+        {
+          "label": "63 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49459988"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49459899"
         }
       ],
-      "terrain": null
+      "terrain": "Crowley's Ridge gravel, then Delta farmland. Official unpaved share: 15% on the 24, 66% on the 43, 75% on the 63 and 100."
     },
     {
       "id": "unbound",
@@ -1582,8 +1618,8 @@
         200,
         350
       ],
-      "elevation": "Official routes page: 25 mi 680 ft (2026) \u00b7 50 mi 1,503 ft (2027) \u00b7 100 mi 4,091 ft (2027) \u00b7 200 mi 8,345 ft (2026) \u00b7 XL 13,986 ft (2026)",
-      "elevationNote": "From the official RideWithGPS routes linked on unboundgravel.com/routes. Some 2027 files are posted; others are still the 2026 routes.",
+      "elevation": "Linked route files: 25 mi 680 ft \u00b7 50 mi 1,503 ft \u00b7 100 mi 4,091 ft \u00b7 200 mi 8,345 ft \u00b7 XL 13,986 ft",
+      "elevationNote": "The official routes page is still headed 2026 Routes. Gain figures are from the RideWithGPS files linked there. Some of those files are titled 2027, but the organizer page has not switched the routes heading to 2027.",
       "courseUrl": "https://www.unboundgravel.com/routes/",
       "routeMaps": [
         {
@@ -1596,14 +1632,12 @@
           "year": "2026"
         },
         {
-          "label": "50 mi RideWithGPS (2027)",
-          "url": "https://ridewithgps.com/routes/54563134?privacy_code=ylzj5MMW6ez5jK9f1Q8uc1fu8AiUdZaw",
-          "year": "2027"
+          "label": "50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54563134?privacy_code=ylzj5MMW6ez5jK9f1Q8uc1fu8AiUdZaw"
         },
         {
-          "label": "100 mi RideWithGPS (2027)",
-          "url": "https://ridewithgps.com/routes/54576515?privacy_code=4Jb40gg0gqOte6tmSmtQZdxyj9HSr60N",
-          "year": "2027"
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54576515?privacy_code=4Jb40gg0gqOte6tmSmtQZdxyj9HSr60N"
         },
         {
           "label": "200 mi RideWithGPS (2026)",
@@ -1699,16 +1733,36 @@
         27,
         42
       ],
-      "elevation": null,
-      "elevationNote": null,
-      "courseUrl": "https://www.bikereg.com/78198",
+      "elevation": "2025 linked routes: Party Loop 27 mi 486 ft \u00b7 Sasquatch 42 mi 826 ft",
+      "elevationNote": "From the RideWithGPS routes linked on the official Hotter'N Hell maps page. Those files are titled 2025. 2027-specific gravel maps are not separately published.",
+      "courseUrl": "https://hh100.org/maps/",
       "routeMaps": [
         {
-          "label": "Official event / course page",
-          "url": "https://www.bikereg.com/78198"
+          "label": "Official maps page",
+          "url": "https://hh100.org/maps/"
+        },
+        {
+          "label": "Party Loop RideWithGPS (2025)",
+          "url": "https://ridewithgps.com/routes/43371228",
+          "year": "2025"
+        },
+        {
+          "label": "Sasquatch RideWithGPS (2025)",
+          "url": "https://ridewithgps.com/routes/43371106",
+          "year": "2025"
+        },
+        {
+          "label": "Party Loop Strava",
+          "url": "https://www.strava.com/activities/9500471925",
+          "year": "2025"
+        },
+        {
+          "label": "Sasquatch Strava",
+          "url": "https://www.strava.com/activities/9640630648",
+          "year": "2025"
         }
       ],
-      "terrain": null
+      "terrain": "Gravel grinder routes on Hotter'N Hell weekend around Wichita Falls."
     },
     {
       "id": "bad-road",
@@ -1730,16 +1784,28 @@
         99,
         199
       ],
-      "elevation": null,
-      "elevationNote": null,
-      "courseUrl": "https://www.bikereg.com/badroad",
+      "elevation": "Odd-year routes: 56 mi 4,014 ft \u00b7 99 mi 6,417 ft \u00b7 199 mi 12,543 ft",
+      "elevationNote": "From the official RideWithGPS embeds on the 99 Miles of Bad Road course page. 2027 is an odd year, which the organizer runs counter-clockwise.",
+      "courseUrl": "https://99mobr.weebly.com/course-info.html",
       "routeMaps": [
         {
-          "label": "Official event / course page",
-          "url": "https://www.bikereg.com/badroad"
+          "label": "Official course page",
+          "url": "https://99mobr.weebly.com/course-info.html"
+        },
+        {
+          "label": "56 mi odd-year RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57233832"
+        },
+        {
+          "label": "99 mi odd-year RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50104355"
+        },
+        {
+          "label": "199 mi odd-year RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49963009"
         }
       ],
-      "terrain": null
+      "terrain": "Mostly unpaved Ozark roads: mud, dirt, gravel, clay, limestone, and creek rock."
     },
     {
       "id": "cotton-patch",
@@ -1799,16 +1865,21 @@
         47,
         67
       ],
-      "elevation": null,
-      "elevationNote": null,
-      "courseUrl": "https://www.bikereg.com/78212",
+      "elevation": "2026 47 mi gravel: 1,170 ft. 67 mi gravel elevation is not publicly readable.",
+      "elevationNote": "The official site still lists the 2026 ride and links both gravel routes. The 47-mile RideWithGPS file is public; the 67-mile file currently returns not found. 2027 routes are not posted.",
+      "courseUrl": "https://autumninbonham.com/",
       "routeMaps": [
         {
-          "label": "Official event / course page",
-          "url": "https://www.bikereg.com/78212"
+          "label": "Official event site",
+          "url": "https://autumninbonham.com/"
+        },
+        {
+          "label": "2026 47 mi gravel RideWithGPS",
+          "url": "https://ridewithgps.com/routes/55133687",
+          "year": "2026"
         }
       ],
-      "terrain": null
+      "terrain": "Fannin County backroads gravel rallies."
     },
     {
       "id": "big-sugar",
