@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>2027 Gravel Map · Texas, Oklahoma, New Mexico &amp; Colorado</title>
-  <meta name="description" content="Interactive map of confirmed 2027 gravel rides and races across Texas, Oklahoma, New Mexico, Colorado, and surrounding states.">
+  <title>2027 U.S. Gravel Map · All 48 Contiguous States</title>
+  <meta name="description" content="Confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Elevation and route maps appear only when the organizer has published them.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2324382c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e8c27a'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,16 +12,16 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=48states">
 </head>
 <body>
   <div class="app">
     <header class="topbar">
       <div class="brand">
-        <p class="eyebrow">Regional gravel calendar</p>
-        <h1>2027 rides &amp; races</h1>
+        <p class="eyebrow">All 48 contiguous states</p>
+        <h1>2027 U.S. gravel map</h1>
       </div>
-      <p class="lede">Confirmed events across Texas, Oklahoma, New Mexico, Colorado, and surrounding states. Austin is home base, with a 600-mile reference ring. Elevation and route maps appear only when the organizer has published them.</p>
+      <p class="lede">Confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Elevation and route maps appear only when the organizer has published them.</p>
     </header>
 
     <div class="workspace">
@@ -69,6 +69,7 @@
               From Austin
               <select id="radius">
                 <option value="all" selected>All</option>
+                <option value="1200">≤ 1,200 mi</option>
                 <option value="600">≤ 600 mi</option>
                 <option value="300">≤ 300 mi</option>
                 <option value="150">≤ 150 mi</option>
@@ -126,6 +127,6 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=48states"></script>
 </body>
 </html>

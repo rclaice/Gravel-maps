@@ -1,13 +1,53 @@
 (function () {
   const STATE_NAMES = {
-    TX: "Texas",
-    OK: "Oklahoma",
+    AL: "Alabama",
+    AZ: "Arizona",
     AR: "Arkansas",
-    LA: "Louisiana",
-    KS: "Kansas",
-    MS: "Mississippi",
-    NM: "New Mexico",
+    CA: "California",
     CO: "Colorado",
+    CT: "Connecticut",
+    DE: "Delaware",
+    FL: "Florida",
+    GA: "Georgia",
+    ID: "Idaho",
+    IL: "Illinois",
+    IN: "Indiana",
+    IA: "Iowa",
+    KS: "Kansas",
+    KY: "Kentucky",
+    LA: "Louisiana",
+    ME: "Maine",
+    MD: "Maryland",
+    MA: "Massachusetts",
+    MI: "Michigan",
+    MN: "Minnesota",
+    MS: "Mississippi",
+    MO: "Missouri",
+    MT: "Montana",
+    NE: "Nebraska",
+    NV: "Nevada",
+    NH: "New Hampshire",
+    NJ: "New Jersey",
+    NM: "New Mexico",
+    NY: "New York",
+    NC: "North Carolina",
+    ND: "North Dakota",
+    OH: "Ohio",
+    OK: "Oklahoma",
+    OR: "Oregon",
+    PA: "Pennsylvania",
+    RI: "Rhode Island",
+    SC: "South Carolina",
+    SD: "South Dakota",
+    TN: "Tennessee",
+    TX: "Texas",
+    UT: "Utah",
+    VT: "Vermont",
+    VA: "Virginia",
+    WA: "Washington",
+    WV: "West Virginia",
+    WI: "Wisconsin",
+    WY: "Wyoming",
   };
 
   const SEASON_COLORS = {
@@ -19,8 +59,8 @@
   };
 
   const REGION_BOUNDS = [
-    [25.84, -109.06],
-    [41.0, -88.1],
+    [24.5, -125.0],
+    [49.5, -66.5],
   ];
 
   const BASEMAPS = {
@@ -308,7 +348,7 @@
   }
 
   function initMap() {
-    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([33.6, -98.6], 6);
+    map = L.map("map", { zoomControl: true, scrollWheelZoom: true }).setView([37.0, -95.75], 4);
     setBasemap("voyager");
     L.circle([home.lat, home.lng], {
       radius: home.radiusMi * 1609.344,
@@ -357,7 +397,7 @@
     });
   }
 
-  fetch("data/events.json")
+  fetch("data/events.json?v=48states")
     .then(function (response) {
       if (!response.ok) throw new Error("Could not load events.json");
       return response.json();
@@ -365,7 +405,9 @@
     .then(function (payload) {
       home = payload.home || home;
       events = payload.events || [];
-      const states = Array.from(new Set(events.map(function (event) { return event.st; }))).sort();
+      const states = Array.from(new Set(events.map(function (event) { return event.st; }))).sort(function (a, b) {
+        return (STATE_NAMES[a] || a).localeCompare(STATE_NAMES[b] || b);
+      });
       states.forEach(function (st) {
         const option = document.createElement("option");
         option.value = st;

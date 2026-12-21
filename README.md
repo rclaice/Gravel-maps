@@ -1,6 +1,6 @@
 # Gravel maps
 
-Interactive map of 2027 gravel rides and races across Texas, Oklahoma, New Mexico, Colorado, and surrounding states (Arkansas, Kansas, Louisiana, and Mississippi).
+Interactive map of confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Elevation and route maps appear only when the organizer has published them.
 
 **Live site:** [https://rclaice.github.io/Gravel-maps/](https://rclaice.github.io/Gravel-maps/)
 
@@ -42,11 +42,11 @@ Each event needs:
 
 Do not invent elevation numbers or route-map URLs. If an organizer has not published them, leave `elevation` as `null` and link the official event or course page. The map will show **Not yet published**.
 
-The homepage marker is Austin (`30.2672, -97.7431`) with a 600-mile radius ring as a reference from home base. The distance filter defaults to **All**, so events beyond 600 miles in Colorado and western New Mexico stay visible until you narrow the range.
+The homepage marker is Austin (`30.2672, -97.7431`) with a 600-mile radius ring as a reference from home base. The distance filter defaults to **All**, with ranges for ≤ 1,200 mi, ≤ 600 mi, ≤ 300 mi, and ≤ 150 mi, so events across the country stay visible until you narrow the range.
 
 ## Data notes
 
-- 86 events have confirmed 2027 dates. Twenty-one recurring events are TBA and stay hidden until **Show TBA events** is on.
-- Coverage includes Texas, Oklahoma, New Mexico, Colorado, Arkansas, Kansas, Louisiana, and Mississippi.
+- 196 events have confirmed 2027 dates. Thirty-three recurring events are TBA and stay hidden until **Show TBA events** is on (229 events total).
+- Coverage includes all 48 contiguous U.S. states. Alaska and Hawaii are not included.
 - Dates, cities, coordinates, distances from Austin, and official URLs come from the verified 2027 dataset checked on Dec 21, 2026.
-- Elevation and route maps were added only from official event pages or organizer-linked RideWithGPS / Garmin courses. Prior-year figures are labeled with that year.
+- Elevation and route maps were added only from official event pages or organizer-linked RideWithGPS / Garmin courses. Prior-year figures are labeled with that year. Elevation and route maps appear only when the organizer has published them.
