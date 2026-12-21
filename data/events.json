@@ -4062,6 +4062,3587 @@
         }
       ],
       "terrain": "West Routt County gravel including the steep Hayden Cog road climb."
+    },
+    {
+      "id": "grasshopper-low-gap",
+      "name": "Grasshopper Adventure Series: Low Gap",
+      "start": "2027-01-31",
+      "dateLabel": "Jan 31, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Ukiah",
+      "st": "CA",
+      "lat": 39.1502,
+      "lng": -123.2078,
+      "mi": 1564,
+      "dist": "42, 64 mi",
+      "url": "https://grasshopperadventureseries.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        42,
+        64
+      ],
+      "elevation": "64 mi: 6,725 ft (long course)",
+      "elevationNote": "Published on official Grasshopper / Gravel Calendar 2027 listing.",
+      "courseUrl": "https://grasshopperadventureseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://grasshopperadventureseries.com/"
+        }
+      ],
+      "terrain": "Mendocino Redwood Company dirt roads and mixed Northern California gravel."
+    },
+    {
+      "id": "rock-cobbler",
+      "name": "The Rock Cobbler",
+      "start": "2027-02-06",
+      "dateLabel": "Feb 6, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Bakersfield",
+      "st": "CA",
+      "lat": 35.3733,
+      "lng": -119.0187,
+      "mi": 1282,
+      "dist": "~45, ~80, ~115 mi",
+      "url": "https://www.rockcobbler.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        45,
+        80,
+        115
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rockcobbler.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rockcobbler.com/"
+        }
+      ],
+      "terrain": "Mixed-surface Kern County ranch roads, dirt hills, and singletrack."
+    },
+    {
+      "id": "sea-otter-gravel",
+      "name": "Life Time Sea Otter Classic Gravel",
+      "start": "2027-04-15",
+      "dateLabel": "Apr 15\u201316, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Monterey",
+      "st": "CA",
+      "lat": 36.5844,
+      "lng": -121.7534,
+      "mi": 1447,
+      "dist": "15, 30, 60, 90 mi",
+      "url": "https://www.seaotterclassic.com/gravel/",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        30,
+        60,
+        90
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.seaotterclassic.com/gravel/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.seaotterclassic.com/gravel/"
+        }
+      ],
+      "terrain": "Fort Ord National Monument gravel roads, climbs, and non-technical flowing singletrack."
+    },
+    {
+      "id": "whiskey-tango-fondo",
+      "name": "Whiskey Tango Fondo",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24\u201325, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Lone Pine",
+      "st": "CA",
+      "lat": 36.606,
+      "lng": -118.0629,
+      "mi": 1248,
+      "dist": "Multi-distance frontier fondo",
+      "url": "https://www.whiskeytangofondo.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.whiskeytangofondo.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.whiskeytangofondo.com/"
+        }
+      ],
+      "terrain": "Alabama Hills desert gravel and Sierra foothills near Movie Road and Whitney Portal."
+    },
+    {
+      "id": "bwr-california",
+      "name": "Belgian Waffle Ride California",
+      "start": "2027-05-01",
+      "dateLabel": "May 1\u20132, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "San Marcos",
+      "st": "CA",
+      "lat": 33.1434,
+      "lng": -117.1661,
+      "mi": 1157,
+      "dist": "30, 64, 107 mi (Wanna, Wafer, Waffle)",
+      "url": "https://www.belgianwaffleride.bike/pages/belgian-waffle-ride-ca",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        64,
+        107
+      ],
+      "elevation": "107 mi: 7,367 ft (2026/2027 listing)",
+      "elevationNote": "From Monuments of Cycling / Gravel Calendar 2027 course listing.",
+      "courseUrl": "https://www.belgianwaffleride.bike/pages/belgian-waffle-ride-ca",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.belgianwaffleride.bike/pages/belgian-waffle-ride-ca"
+        }
+      ],
+      "terrain": "North San Diego County paved climbs mixed with sandy and rocky Unroad sectors."
+    },
+    {
+      "id": "lost-and-found-ca",
+      "name": "Lost and Found Gravel Festival",
+      "start": "2027-06-19",
+      "dateLabel": "Jun 19, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Portola",
+      "st": "CA",
+      "lat": 39.8105,
+      "lng": -120.4691,
+      "mi": 1439,
+      "dist": "35, 65, 100 mi (three distances)",
+      "url": "https://lostandfoundbikeride.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        65,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://lostandfoundbikeride.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://lostandfoundbikeride.com/"
+        }
+      ],
+      "terrain": "High Sierra Crest dirt roads, forest gravel, and pavement in the Lost Sierra."
+    },
+    {
+      "id": "truckee-tahoe-gravel",
+      "name": "Truckee Tahoe Gravel",
+      "start": "2027-06-26",
+      "dateLabel": "Jun 26, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Truckee",
+      "st": "CA",
+      "lat": 39.328,
+      "lng": -120.1833,
+      "mi": 1413,
+      "dist": "Short, medium, long Sierra gravel routes",
+      "url": "https://www.truckeegravel.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.truckeegravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.truckeegravel.com/"
+        }
+      ],
+      "terrain": "High-elevation Tahoe National Forest gravel roads starting at Riverview Sports Park."
+    },
+    {
+      "id": "mammoth-tuff",
+      "name": "Mammoth TUFF",
+      "start": "",
+      "dateLabel": "2027 TBA (typically mid-September)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Mammoth Lakes",
+      "st": "CA",
+      "lat": 37.6485,
+      "lng": -118.9721,
+      "mi": 1315,
+      "dist": "45, 70, 100 mi",
+      "url": "https://www.mammothtuff.com/",
+      "status": "tba",
+      "distancesMi": [
+        45,
+        70,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.mammothtuff.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.mammothtuff.com/"
+        }
+      ],
+      "terrain": "Eastern Sierra volcanic dirt roads and high-altitude gravel."
+    },
+    {
+      "id": "real-west-gravel",
+      "name": "Real West Gravel",
+      "start": "2027-03-14",
+      "dateLabel": "Mar 14, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Pendleton",
+      "st": "OR",
+      "lat": 45.6721,
+      "lng": -118.7886,
+      "mi": 1555,
+      "dist": "47, 67 mi",
+      "url": "https://www.mudslingerevents.com/real-west-gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        47,
+        67
+      ],
+      "elevation": "47 mi: ~2,820 ft \u00b7 67 mi: ~4,020 ft (~60 ft/mi)",
+      "elevationNote": "Organizer lists an average of 60 ft of climbing per mile on official page.",
+      "courseUrl": "https://www.mudslingerevents.com/real-west-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.mudslingerevents.com/real-west-gravel"
+        }
+      ],
+      "terrain": "Rolling Eastern Oregon ranch and farm gravel roads."
+    },
+    {
+      "id": "sasquatch-duro",
+      "name": "Sasquatch Duro",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Carlton",
+      "st": "OR",
+      "lat": 45.2943,
+      "lng": -123.1773,
+      "mi": 1722,
+      "dist": "Short & long Willamette gravel courses",
+      "url": "https://www.mudslingerevents.com/sasquatch-duro",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.mudslingerevents.com/sasquatch-duro",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.mudslingerevents.com/sasquatch-duro"
+        }
+      ],
+      "terrain": "Upper Willamette Valley vineyards, forest roads, and rugged dirt paths."
+    },
+    {
+      "id": "oregon-coast-gravel-epic",
+      "name": "Oregon Coast Gravel Epic",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Waldport",
+      "st": "OR",
+      "lat": 44.4268,
+      "lng": -124.0687,
+      "mi": 1733,
+      "dist": "37, 60 mi",
+      "url": "https://www.mudslingerevents.com/oregon-coast-gravel-epic",
+      "status": "confirmed",
+      "distancesMi": [
+        37,
+        60
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.mudslingerevents.com/oregon-coast-gravel-epic",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.mudslingerevents.com/oregon-coast-gravel-epic"
+        },
+        {
+          "label": "RideWithGPS Event Page",
+          "url": "https://ridewithgps.com/events/98897-oregon-coast-gravel-epic"
+        }
+      ],
+      "terrain": "Siuslaw National Forest coastal logging gravel roads."
+    },
+    {
+      "id": "gorge-gravel-grinder",
+      "name": "Gorge Gravel Grinder",
+      "start": "2027-05-02",
+      "dateLabel": "May 2, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Dufur",
+      "st": "OR",
+      "lat": 45.4535,
+      "lng": -121.1292,
+      "mi": 1641,
+      "dist": "45\u2013100 mi (3 routes)",
+      "url": "https://www.oregongravelgrinder.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        45,
+        70,
+        100
+      ],
+      "elevation": "45\u2013100 mi: 3,500\u20138,300 ft",
+      "elevationNote": "Published on official Oregon Gravel Grinder Series 2027 page.",
+      "courseUrl": "https://www.oregongravelgrinder.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.oregongravelgrinder.com/"
+        }
+      ],
+      "terrain": "Smooth Cascade foothill farm roads, oak woodlands, and Mount Hood National Forest gravel."
+    },
+    {
+      "id": "cascade-gravel-grinder",
+      "name": "Cascade Gravel Grinder",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Sisters",
+      "st": "OR",
+      "lat": 44.2909,
+      "lng": -121.5492,
+      "mi": 1618,
+      "dist": "44\u201394 mi (3 routes)",
+      "url": "https://www.oregongravelgrinder.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        44,
+        70,
+        94
+      ],
+      "elevation": "44\u201394 mi: 3,500\u20138,600 ft",
+      "elevationNote": "Published on official Oregon Gravel Grinder Series 2027 page.",
+      "courseUrl": "https://www.oregongravelgrinder.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.oregongravelgrinder.com/"
+        }
+      ],
+      "terrain": "Central Oregon alpine forest roads and high-desert gravel."
+    },
+    {
+      "id": "oregon-trail-gravel-grinder",
+      "name": "Oregon Trail Gravel Grinder",
+      "start": "2027-07-07",
+      "dateLabel": "Jul 7\u201311, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Bend",
+      "st": "OR",
+      "lat": 44.0582,
+      "lng": -121.3153,
+      "mi": 1600,
+      "dist": "5-day stage race (~350 mi total)",
+      "url": "https://www.oregontrailgravelgrinder.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        350
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.oregontrailgravelgrinder.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.oregontrailgravelgrinder.com/"
+        }
+      ],
+      "terrain": "5-day backcountry Cascade mountain gravel stage race with nightly camps."
+    },
+    {
+      "id": "gran-fondo-ephrata",
+      "name": "Gran Fondo Ephrata",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10\u201311, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Ephrata",
+      "st": "WA",
+      "lat": 47.3176,
+      "lng": -119.5536,
+      "mi": 1653,
+      "dist": "40\u201350 mi Medio, 70\u201390 mi Grande",
+      "url": "https://www.rideviciouscycle.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        45,
+        80
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rideviciouscycle.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rideviciouscycle.com/"
+        }
+      ],
+      "terrain": "Central Washington scablands and high-desert gravel roads (Washington Gravel Fondo Series)."
+    },
+    {
+      "id": "cascadia-super-gravel",
+      "name": "Cascadia Super Gravel",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Olympia",
+      "st": "WA",
+      "lat": 47.0379,
+      "lng": -122.9007,
+      "mi": 1771,
+      "dist": "Multi-distance Capitol Forest gravel",
+      "url": "https://www.racecascadia.com/cascadia-super-gravel",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.racecascadia.com/cascadia-super-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.racecascadia.com/cascadia-super-gravel"
+        }
+      ],
+      "terrain": "Steep, rugged Pacific Northwest logging gravel in Capitol State Forest."
+    },
+    {
+      "id": "gran-fondo-leavenworth",
+      "name": "Gran Fondo Leavenworth",
+      "start": "2027-05-23",
+      "dateLabel": "May 23, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Leavenworth",
+      "st": "WA",
+      "lat": 47.5962,
+      "lng": -120.6615,
+      "mi": 1705,
+      "dist": "40\u201350 mi Medio, 70\u201390 mi Grande",
+      "url": "https://www.rideviciouscycle.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        45,
+        80
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rideviciouscycle.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rideviciouscycle.com/"
+        }
+      ],
+      "terrain": "Eastern Cascade mountain gravel roads (Washington Gravel Fondo Series)."
+    },
+    {
+      "id": "leavenworth-bike-fest",
+      "name": "Leavenworth Bike Fest",
+      "start": "2027-06-18",
+      "dateLabel": "Jun 18\u201320, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Leavenworth",
+      "st": "WA",
+      "lat": 47.5962,
+      "lng": -120.6615,
+      "mi": 1705,
+      "dist": "Multi-distance gravel festival",
+      "url": "https://www.leavenworthbikefest.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.leavenworthbikefest.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.leavenworthbikefest.com/"
+        }
+      ],
+      "terrain": "Wenatchee Valley and Cascade foothill gravel climbs."
+    },
+    {
+      "id": "twisp-river-rambler",
+      "name": "Twisp River Rambler",
+      "start": "2027-09-25",
+      "dateLabel": "Sep 25, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Twisp",
+      "st": "WA",
+      "lat": 48.366,
+      "lng": -120.1215,
+      "mi": 1718,
+      "dist": "40\u201350 mi Medio, 70\u201390 mi Grande",
+      "url": "https://www.rideviciouscycle.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        45,
+        80
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rideviciouscycle.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rideviciouscycle.com/"
+        }
+      ],
+      "terrain": "Methow Valley mountain gravel roads (Washington Gravel Fondo Series finale)."
+    },
+    {
+      "id": "chafe-150-gravel",
+      "name": "CHAFE 150 Gran Fondo & Gravel",
+      "start": "2027-06-19",
+      "dateLabel": "Jun 19, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Sandpoint",
+      "st": "ID",
+      "lat": 48.2766,
+      "lng": -116.5535,
+      "mi": 1591,
+      "dist": "Gravel routes & 25\u2013150 mi road/gravel",
+      "url": "https://www.chafe150.org/",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        80,
+        150
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/Events/ID/Sandpoint/Chafe150",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.chafe150.org/"
+        },
+        {
+          "label": "BikeSignup 2027 Registration",
+          "url": "https://www.bikesignup.com/Race/Events/ID/Sandpoint/Chafe150"
+        }
+      ],
+      "terrain": "Cabinet Mountains and Lake Pend Oreille valley gravel and backroads."
+    },
+    {
+      "id": "the-big-lost",
+      "name": "The Big Lost (formerly Rebecca's Private Idaho)",
+      "start": "2027-09-08",
+      "dateLabel": "Sep 8\u201311, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Sun Valley",
+      "st": "ID",
+      "lat": 43.6971,
+      "lng": -114.3517,
+      "mi": 1300,
+      "dist": "19\u2013118 mi Main Event; 35 & 50 mi stages",
+      "url": "https://www.biglostidaho.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        19,
+        35,
+        50,
+        118
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.biglostidaho.com/dispatches/save-the-date-2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.biglostidaho.com/dispatches/save-the-date-2027"
+        }
+      ],
+      "terrain": "High-altitude Sun Valley and Ketchum backcountry gravel, doubletrack, and Dollarhide Summit climb."
+    },
+    {
+      "id": "ruby-roubaix",
+      "name": "Ruby Roubaix Gravel Fondo",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late June)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Lamoille",
+      "st": "NV",
+      "lat": 40.7285,
+      "lng": -115.4756,
+      "mi": 1228,
+      "dist": "22, 38, 62, 120.5 mi",
+      "url": "https://www.rubyroubaix.com/",
+      "status": "tba",
+      "distancesMi": [
+        22,
+        38,
+        62,
+        121
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rubyroubaix.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rubyroubaix.com/"
+        }
+      ],
+      "terrain": "Rural Northern Nevada gravel and pavement beneath the Ruby Mountains."
+    },
+    {
+      "id": "tour-de-schell",
+      "name": "Tour de Schell",
+      "start": "",
+      "dateLabel": "2027 TBA (typically summer)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Ely",
+      "st": "NV",
+      "lat": 39.2474,
+      "lng": -114.8886,
+      "mi": 1151,
+      "dist": "High-mountain gravel routes",
+      "url": "https://elynevada.net/tour-de-schell/",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://elynevada.net/tour-de-schell/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://elynevada.net/tour-de-schell/"
+        }
+      ],
+      "terrain": "High-mountain Schell Creek Range backcountry gravel in White Pine County."
+    },
+    {
+      "id": "rez-gravel",
+      "name": "Rez Gravel",
+      "start": "2027-01-09",
+      "dateLabel": "Jan 9\u201310, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Sacaton",
+      "st": "AZ",
+      "lat": 33.0764,
+      "lng": -111.7393,
+      "mi": 845,
+      "dist": "25, 60 mi",
+      "url": "https://rezgravel.com/rez-gravel-2027/",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        60
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://rezgravel.com/rez-gravel-2027/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://rezgravel.com/rez-gravel-2027/"
+        }
+      ],
+      "terrain": "Gila River Indian Community desert gravel weekend benefit ride."
+    },
+    {
+      "id": "bwr-arizona",
+      "name": "Belgian Waffle Ride Arizona",
+      "start": "2027-03-05",
+      "dateLabel": "Mar 5\u20136, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Fountain Hills",
+      "st": "AZ",
+      "lat": 33.6117,
+      "lng": -111.7174,
+      "mi": 851,
+      "dist": "42, 67, 101 mi (Wanna, Wafer, Waffle)",
+      "url": "https://www.belgianwaffleride.bike/blogs/news/reg-opens-soon-for-the-2027-bwr-series",
+      "status": "confirmed",
+      "distancesMi": [
+        42,
+        67,
+        101
+      ],
+      "elevation": "101 mi: 6,770 ft",
+      "elevationNote": "From Monuments of Cycling / Gravel Calendar 2027 course listing.",
+      "courseUrl": "https://www.belgianwaffleride.bike/blogs/news/reg-opens-soon-for-the-2027-bwr-series",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.belgianwaffleride.bike/blogs/news/reg-opens-soon-for-the-2027-bwr-series"
+        }
+      ],
+      "terrain": "Sonoran Desert sandy washes, twisting trails, and open gravel."
+    },
+    {
+      "id": "ruta-del-jefe",
+      "name": "Ruta del Jefe",
+      "start": "2027-04-01",
+      "dateLabel": "Apr 1\u20134, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Patagonia",
+      "st": "AZ",
+      "lat": 31.5395,
+      "lng": -110.7562,
+      "mi": 776,
+      "dist": "Multi-day Sky Islands gravel rides",
+      "url": "https://www.rutadeljefe.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rutadeljefe.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rutadeljefe.com/"
+        }
+      ],
+      "terrain": "Southern Arizona Sky Islands borderlands dirt roads and gravel festival."
+    },
+    {
+      "id": "chino-grinder",
+      "name": "Chino Grinder",
+      "start": "2027-10-16",
+      "dateLabel": "Oct 16, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Chino Valley",
+      "st": "AZ",
+      "lat": 34.7575,
+      "lng": -112.4538,
+      "mi": 910,
+      "dist": "Multi-distance up to 100+ mi (75\u201395% unpaved)",
+      "url": "https://shendocatracing.com/chino-grinder/",
+      "status": "confirmed",
+      "distancesMi": [
+        45,
+        65,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://shendocatracing.com/chino-grinder/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://shendocatracing.com/chino-grinder/"
+        }
+      ],
+      "terrain": "75\u201395% unpaved high-desert gravel roads in Prescott National Forest."
+    },
+    {
+      "id": "spirit-world-100",
+      "name": "The Spirit World 100",
+      "start": "2027-11-04",
+      "dateLabel": "Nov 4\u20137, 2027",
+      "month": 11,
+      "season": "Fall",
+      "city": "Patagonia",
+      "st": "AZ",
+      "lat": 31.5395,
+      "lng": -110.7562,
+      "mi": 776,
+      "dist": "30, 58, 80, 100 mi",
+      "url": "https://www.thespiritworld100.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        58,
+        80,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.thespiritworld100.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.thespiritworld100.com/"
+        }
+      ],
+      "terrain": "Iconic Patagonia borderlands high-desert gravel road network."
+    },
+    {
+      "id": "borderlands-gravel",
+      "name": "BorderLands Gravel",
+      "start": "2027-11-13",
+      "dateLabel": "Nov 13, 2027",
+      "month": 11,
+      "season": "Fall",
+      "city": "Douglas",
+      "st": "AZ",
+      "lat": 31.3445,
+      "lng": -109.5453,
+      "mi": 704,
+      "dist": "UCI Gravel World Series qualifier courses",
+      "url": "https://www.borderlandsgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.borderlandsgravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.borderlandsgravel.com/"
+        }
+      ],
+      "terrain": "Rugged Cochise County borderlands gravel (2028 UCI Gravel World Championships qualifier)."
+    },
+    {
+      "id": "salty-lizard-ut",
+      "name": "Salty Lizard Gravel Race",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Wendover",
+      "st": "UT",
+      "lat": 40.7372,
+      "lng": -114.0375,
+      "mi": 1164,
+      "dist": "Multi-distance Utah Gravel Series",
+      "url": "https://utahgravelseries.com/saltylizard",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://utahgravelseries.com/saltylizard",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://utahgravelseries.com/saltylizard"
+        }
+      ],
+      "terrain": "West Desert hardpack gravel and salt-flat basin roads."
+    },
+    {
+      "id": "wild-horse-ut",
+      "name": "Wild Horse Gravel Race",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Delle",
+      "st": "UT",
+      "lat": 40.7666,
+      "lng": -112.7805,
+      "mi": 1111,
+      "dist": "Multi-distance Utah Gravel Series",
+      "url": "https://utahgravelseries.com/wildhorse",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://utahgravelseries.com/wildhorse",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://utahgravelseries.com/wildhorse"
+        }
+      ],
+      "terrain": "Remote Tooele County desert gravel roads."
+    },
+    {
+      "id": "bwr-utah",
+      "name": "Belgian Waffle Ride Utah",
+      "start": "2027-05-14",
+      "dateLabel": "May 14\u201315, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Cedar City",
+      "st": "UT",
+      "lat": 37.6775,
+      "lng": -113.0619,
+      "mi": 1014,
+      "dist": "Wanna, Wafer, Waffle distances",
+      "url": "https://www.belgianwaffleride.bike/pages/utah",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.belgianwaffleride.bike/pages/utah",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.belgianwaffleride.bike/pages/utah"
+        }
+      ],
+      "terrain": "Long high-desert gravel sectors and riding at altitude in Southern Utah."
+    },
+    {
+      "id": "dirty-dino-ut",
+      "name": "Dirty Dino Gravel Race",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Vernal",
+      "st": "UT",
+      "lat": 40.4555,
+      "lng": -109.5287,
+      "mi": 966,
+      "dist": "Multi-distance Utah Gravel Series",
+      "url": "https://utahgravelseries.com/dirtydino",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://utahgravelseries.com/dirtydino",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://utahgravelseries.com/dirtydino"
+        }
+      ],
+      "terrain": "Uinta Basin red-dirt and canyon backcountry gravel."
+    },
+    {
+      "id": "wasatch-all-road-ut",
+      "name": "Wasatch All-Road Gravel Race",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Heber City",
+      "st": "UT",
+      "lat": 40.507,
+      "lng": -111.4133,
+      "mi": 1043,
+      "dist": "Multi-distance Utah Gravel Series",
+      "url": "https://utahgravelseries.com/wasatchallroad",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://utahgravelseries.com/wasatchallroad",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://utahgravelseries.com/wasatchallroad"
+        }
+      ],
+      "terrain": "High-elevation Wasatch Back mountain gravel and forest roads."
+    },
+    {
+      "id": "dead-swede-wy",
+      "name": "The Dead Swede",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Sheridan",
+      "st": "WY",
+      "lat": 44.7972,
+      "lng": -106.9562,
+      "mi": 1122,
+      "dist": "20, 40, 60, 100 mi",
+      "url": "https://www.thedeadswede.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        40,
+        60,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.thedeadswede.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.thedeadswede.com/"
+        }
+      ],
+      "terrain": "Bighorn Mountain foothills gravel, rolling ranch roads, and the Bekton Hill Climb."
+    },
+    {
+      "id": "mane-event-wy",
+      "name": "The Mane Event Gravel Grinder",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Sheridan",
+      "st": "WY",
+      "lat": 44.7972,
+      "lng": -106.9562,
+      "mi": 1122,
+      "dist": "Multi-distance fall gravel courses",
+      "url": "https://www.maneeventgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.maneeventgravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.maneeventgravel.com/"
+        }
+      ],
+      "terrain": "Sheridan County autumn foothills gravel."
+    },
+    {
+      "id": "dusty-bandita-mt",
+      "name": "The Dusty Bandita",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Ovando",
+      "st": "MT",
+      "lat": 47.0191,
+      "lng": -113.1337,
+      "mi": 1419,
+      "dist": "All-women+ Western Montana mountain gravel",
+      "url": "https://www.thedustybandita.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.thedustybandita.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.thedustybandita.com/"
+        }
+      ],
+      "terrain": "Blackfoot Valley mountain gravel roads and climbs in Western Montana."
+    },
+    {
+      "id": "tour-de-farms-mt",
+      "name": "Tour de Farms",
+      "start": "2027-06-13",
+      "dateLabel": "Jun 13, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Hamilton",
+      "st": "MT",
+      "lat": 46.2469,
+      "lng": -114.1603,
+      "mi": 1413,
+      "dist": "35 mi",
+      "url": "https://www.theoharacommons.org/tourdefarms",
+      "status": "confirmed",
+      "distancesMi": [
+        35
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelcalendar.com/events/2027-tour-de-farms",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelcalendar.com/events/2027-tour-de-farms"
+        }
+      ],
+      "terrain": "Bitterroot Valley farm and gravel roads."
+    },
+    {
+      "id": "bwr-montana",
+      "name": "Belgian Waffle Ride Montana",
+      "start": "2027-09-17",
+      "dateLabel": "Sep 17\u201318, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Bozeman",
+      "st": "MT",
+      "lat": 45.677,
+      "lng": -111.0429,
+      "mi": 1284,
+      "dist": "Wanna, Wafer, Waffle distances",
+      "url": "https://www.belgianwaffleride.bike/pages/belgian-waffle-ride-montana-1",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.belgianwaffleride.bike/pages/belgian-waffle-ride-montana-1",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.belgianwaffleride.bike/pages/belgian-waffle-ride-montana-1"
+        }
+      ],
+      "terrain": "Broad Gallatin valleys, rolling ranchlands, gravel climbs, and backcountry terrain."
+    },
+    {
+      "id": "badlands-gravel-battle-nd",
+      "name": "Badlands Gravel Battle",
+      "start": "2027-05-29",
+      "dateLabel": "May 29, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Medora",
+      "st": "ND",
+      "lat": 46.9139,
+      "lng": -103.5244,
+      "mi": 1191,
+      "dist": "Multi-distance Badlands gravel",
+      "url": "https://www.bikesignup.com/Race/ND/Medora/BadlandsGravelBattle",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/ND/Medora/BadlandsGravelBattle",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/ND/Medora/BadlandsGravelBattle"
+        }
+      ],
+      "terrain": "Wide-open North Dakota Badlands red scoria gravel roads."
+    },
+    {
+      "id": "lyons-heart-nd",
+      "name": "Lyons-Heart Gravel Classic",
+      "start": "2027-08-28",
+      "dateLabel": "Aug 28, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Mandan",
+      "st": "ND",
+      "lat": 46.8267,
+      "lng": -100.8896,
+      "mi": 1156,
+      "dist": "35, 65, 100 mi",
+      "url": "https://www.bikesignup.com/Race/ND/Mandan/LyonsHeartGravelClassic",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        65,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/ND/Mandan/LyonsHeartGravelClassic",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/ND/Mandan/LyonsHeartGravelClassic"
+        }
+      ],
+      "terrain": "Northern Great Plains gravel roads starting at USDA Research Laboratory."
+    },
+    {
+      "id": "pine-island-gravel-sd",
+      "name": "Pine Island Gravel Odyssey (Gold Rush Gravel Grinder)",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Spearfish",
+      "st": "SD",
+      "lat": 44.4908,
+      "lng": -103.8594,
+      "mi": 1038,
+      "dist": "Multi-distance Black Hills gravel",
+      "url": "https://www.pineislandgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.pineislandgravel.com/registration",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.pineislandgravel.com/registration"
+        }
+      ],
+      "terrain": "Black Hills National Forest gravel roads and climbs around Spearfish."
+    },
+    {
+      "id": "louisville-classic-ne",
+      "name": "Louisville Classic Gravel Grinder",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Louisville",
+      "st": "NE",
+      "lat": 40.9983,
+      "lng": -96.1614,
+      "mi": 747,
+      "dist": "50K (~31 mi), 100K (~62 mi)",
+      "url": "https://www.louisvillegravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.louisvillegravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.louisvillegravel.com/"
+        }
+      ],
+      "terrain": "Eastern Nebraska rolling farm gravel roads."
+    },
+    {
+      "id": "robidoux-rendezvous-ne",
+      "name": "Robidoux Rendezvous",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Gering",
+      "st": "NE",
+      "lat": 41.8258,
+      "lng": -103.6605,
+      "mi": 864,
+      "dist": "Multi-distance Western Nebraska gravel",
+      "url": "https://www.robidouxrendezvous.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.robidouxrendezvous.com/",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.robidouxrendezvous.com/"
+        },
+        {
+          "label": "2027 RideWithGPS Event",
+          "url": "https://ridewithgps.com/events/514379-robidoux-rendezvous-2027"
+        }
+      ],
+      "terrain": "Scotts Bluff / Wildcat Hills gravel roads (home of 2023\u20132024 USAC Gravel Nationals)."
+    },
+    {
+      "id": "gravel-worlds-ne",
+      "name": "Lauf Gravel Worlds",
+      "start": "2027-08-25",
+      "dateLabel": "Aug 25\u201329, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Lincoln",
+      "st": "NE",
+      "lat": 40.8136,
+      "lng": -96.7026,
+      "mi": 731,
+      "dist": "75, 150, 300 mi (plus run/tri)",
+      "url": "https://www.gravelworlds.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        75,
+        150,
+        300
+      ],
+      "elevation": "150 mi: 10,000+ ft",
+      "elevationNote": "Published on official Gravel Worlds 2027 race lineup page.",
+      "courseUrl": "https://www.gravelworlds.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelworlds.com/"
+        }
+      ],
+      "terrain": "Relentless rolling rural farmland gravel hills of Southeastern Nebraska."
+    },
+    {
+      "id": "iowa-wind-and-rock",
+      "name": "Iowa Wind and Rock",
+      "start": "2027-04-17",
+      "dateLabel": "Apr 17\u201318, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Winterset",
+      "st": "IA",
+      "lat": 41.3308,
+      "lng": -94.0138,
+      "mi": 792,
+      "dist": "340 mi self-supported ultra",
+      "url": "https://iowawindandrock.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        340
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowawindandrock.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowawindandrock.com/"
+        }
+      ],
+      "terrain": "Iconic free self-supported Madison County gravel ultra in the TransIowa tradition."
+    },
+    {
+      "id": "kalona-horseshoe-ia",
+      "name": "Kalona Horseshoe",
+      "start": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Kalona",
+      "st": "IA",
+      "lat": 41.4847,
+      "lng": -91.7138,
+      "mi": 845,
+      "dist": "Iowa Gravel Series #1",
+      "url": "https://iowagravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowagravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowagravelseries.com/"
+        }
+      ],
+      "terrain": "Rolling Eastern Iowa farmland and Amish-country gravel."
+    },
+    {
+      "id": "indy-50-ia",
+      "name": "INDY 50 Gravel Rally",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Independence",
+      "st": "IA",
+      "lat": 42.4686,
+      "lng": -91.8955,
+      "mi": 903,
+      "dist": "Iowa Gravel Series #2",
+      "url": "https://iowagravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowagravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowagravelseries.com/"
+        }
+      ],
+      "terrain": "Buchanan County rural gravel roads."
+    },
+    {
+      "id": "toppling-goliath-ia",
+      "name": "Toppling Goliath Gravel Grinder",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Decorah",
+      "st": "IA",
+      "lat": 43.3033,
+      "lng": -91.7857,
+      "mi": 958,
+      "dist": "Iowa Gravel Series #3",
+      "url": "https://iowagravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowagravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowagravelseries.com/"
+        }
+      ],
+      "terrain": "Steep Driftless Area limestone bluffs and valley gravel."
+    },
+    {
+      "id": "albia-holy-cow-ia",
+      "name": "Albia Holy Cow",
+      "start": "2027-07-17",
+      "dateLabel": "Jul 17, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Albia",
+      "st": "IA",
+      "lat": 41.0289,
+      "lng": -92.8057,
+      "mi": 793,
+      "dist": "Iowa Gravel Series #4",
+      "url": "https://iowagravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowagravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowagravelseries.com/"
+        }
+      ],
+      "terrain": "Southern Iowa rolling gravel hills."
+    },
+    {
+      "id": "outland-gravel-ia",
+      "name": "Outland Gravel",
+      "start": "2027-08-14",
+      "dateLabel": "Aug 14, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Maquoketa",
+      "st": "IA",
+      "lat": 42.0689,
+      "lng": -90.6657,
+      "mi": 905,
+      "dist": "Iowa Gravel Series #5",
+      "url": "https://iowagravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowagravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowagravelseries.com/"
+        }
+      ],
+      "terrain": "Jackson County rugged Driftless gravel."
+    },
+    {
+      "id": "core4-ia",
+      "name": "CORE4",
+      "start": "2027-08-20",
+      "dateLabel": "Aug 20\u201321, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Iowa City",
+      "st": "IA",
+      "lat": 41.6611,
+      "lng": -91.5302,
+      "mi": 860,
+      "dist": "Multi-distance gravel (The Traka World Series)",
+      "url": "https://www.core4.bike/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.core4.bike/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.core4.bike/"
+        }
+      ],
+      "terrain": "Eastern Iowa B-roads, rollers, and gravel (part of The Traka World Series in 2027)."
+    },
+    {
+      "id": "fairfield-harvest-rush-ia",
+      "name": "Fairfield Harvest Rush",
+      "start": "2027-10-02",
+      "dateLabel": "Oct 2, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Fairfield",
+      "st": "IA",
+      "lat": 41.0086,
+      "lng": -91.9627,
+      "mi": 810,
+      "dist": "Iowa Gravel Series #6",
+      "url": "https://iowagravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://iowagravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://iowagravelseries.com/"
+        }
+      ],
+      "terrain": "Southeast Iowa autumn gravel roads."
+    },
+    {
+      "id": "le-grand-du-nord-mn",
+      "name": "Le Grand du Nord Gravel Cycling Classic",
+      "start": "2027-05-29",
+      "dateLabel": "May 29, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Grand Marais",
+      "st": "MN",
+      "lat": 47.7505,
+      "lng": -90.3343,
+      "mi": 1270,
+      "dist": "26, 54, 108 mi",
+      "url": "https://www.heckofthenorth.com/cadence/2026/11/6/heck-of-the-north-productions-events-calendar-2027",
+      "status": "confirmed",
+      "distancesMi": [
+        26,
+        54,
+        108
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.heckofthenorth.com/cadence/2026/11/6/heck-of-the-north-productions-events-calendar-2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.heckofthenorth.com/cadence/2026/11/6/heck-of-the-north-productions-events-calendar-2027"
+        }
+      ],
+      "terrain": "Sawtooth Mountains and Superior National Forest backcountry gravel above Lake Superior."
+    },
+    {
+      "id": "heck-of-the-north-mn",
+      "name": "The Heck of the North Gravel Cycling Classic",
+      "start": "2027-09-25",
+      "dateLabel": "Sep 25, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Two Harbors",
+      "st": "MN",
+      "lat": 47.0227,
+      "lng": -91.671,
+      "mi": 1202,
+      "dist": "20, 50, 100 mi",
+      "url": "https://www.heckofthenorth.com/cadence/2026/11/6/heck-of-the-north-productions-events-calendar-2027",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.heckofthenorth.com/cadence/2026/11/6/heck-of-the-north-productions-events-calendar-2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.heckofthenorth.com/cadence/2026/11/6/heck-of-the-north-productions-events-calendar-2027"
+        }
+      ],
+      "terrain": "Iconic North Shore forest gravel, doubletrack, and fall foliage."
+    },
+    {
+      "id": "filthy-50-mn",
+      "name": "Filthy 50",
+      "start": "",
+      "dateLabel": "2027 TBA (typically early October)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Lanesboro",
+      "st": "MN",
+      "lat": 43.7208,
+      "lng": -91.9768,
+      "mi": 982,
+      "dist": "50 mi",
+      "url": "https://www.filthy50.com/",
+      "status": "tba",
+      "distancesMi": [
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.filthy50.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.filthy50.com/"
+        }
+      ],
+      "terrain": "Southeastern Minnesota Driftless Area gravel and minimum-maintenance roads."
+    },
+    {
+      "id": "hungry-bear-wi",
+      "name": "Hungry Bear Gravel",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Cable",
+      "st": "WI",
+      "lat": 46.2088,
+      "lng": -91.2927,
+      "mi": 1155,
+      "dist": "35, 60, 100 mi",
+      "url": "https://hungrybeargravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        60,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://hungrybeargravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://hungrybeargravel.com/"
+        }
+      ],
+      "terrain": "Remote Chequamegon-Nicolet National Forest Northwoods gravel."
+    },
+    {
+      "id": "gordon-pine-barrens-wi",
+      "name": "Gordon Pines Barrens 50",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Gordon",
+      "st": "WI",
+      "lat": 46.2491,
+      "lng": -91.7977,
+      "mi": 1150,
+      "dist": "53.75 mi",
+      "url": "https://www.cambatrails.org/events/gordon-pines-barrens-50",
+      "status": "confirmed",
+      "distancesMi": [
+        54
+      ],
+      "elevation": "53.75 mi: 2,500 ft",
+      "elevationNote": "Published on official CAMBA event page.",
+      "courseUrl": "https://www.cambatrails.org/events/gordon-pines-barrens-50",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.cambatrails.org/events/gordon-pines-barrens-50"
+        }
+      ],
+      "terrain": "Quiet Douglas County pine barrens gravel avoiding state and county highways."
+    },
+    {
+      "id": "red-granite-grinder-wi",
+      "name": "Red Granite Grinder",
+      "start": "",
+      "dateLabel": "2027 TBA (typically mid-October)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Athens",
+      "st": "WI",
+      "lat": 45.0333,
+      "lng": -90.0771,
+      "mi": 1102,
+      "dist": "20, 50, 100, 150 mi",
+      "url": "https://www.redgranitegrinder.com/",
+      "status": "tba",
+      "distancesMi": [
+        20,
+        50,
+        100,
+        150
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.redgranitegrinder.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.redgranitegrinder.com/"
+        }
+      ],
+      "terrain": "Central Wisconsin crushed red granite gravel roads."
+    },
+    {
+      "id": "melting-mann-mi",
+      "name": "Melting Mann Gravel Race",
+      "start": "2027-03-20",
+      "dateLabel": "Mar 20, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Vandalia",
+      "st": "MI",
+      "lat": 41.9167,
+      "lng": -85.915,
+      "mi": 1039,
+      "dist": "24, 39, 58 mi",
+      "url": "https://meltingmann.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        24,
+        39,
+        58
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://meltingmann.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://meltingmann.com/"
+        }
+      ],
+      "terrain": "Early-spring Southwest Michigan rolling gravel and sand roads."
+    },
+    {
+      "id": "barry-roubaix-mi",
+      "name": "Barry-Roubaix",
+      "start": "2027-04-17",
+      "dateLabel": "Apr 17, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Hastings",
+      "st": "MI",
+      "lat": 42.6459,
+      "lng": -85.2908,
+      "mi": 1098,
+      "dist": "18, 36, 62, 100 mi",
+      "url": "https://barry-roubaix.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        18,
+        36,
+        62,
+        100
+      ],
+      "elevation": "18 mi: ~1,200 ft (full distances published on course page)",
+      "elevationNote": "18 mi ascent stated on official Barry-Roubaix homepage.",
+      "courseUrl": "https://barry-roubaix.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://barry-roubaix.com/"
+        }
+      ],
+      "terrain": "80% rolling Barry County gravel roads, rough two-track, rocks, sand, and mud."
+    },
+    {
+      "id": "mi-coast-to-coast",
+      "name": "Michigan Coast to Coast Gravel Grinder",
+      "start": "2027-06-26",
+      "dateLabel": "Jun 26, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Au Gres",
+      "st": "MI",
+      "lat": 44.0489,
+      "lng": -83.6947,
+      "mi": 1223,
+      "dist": "204 mi (Lake Huron to Lake Michigan)",
+      "url": "https://micoasttocoast.com/204-mile-race/204-race-details/",
+      "status": "confirmed",
+      "distancesMi": [
+        204
+      ],
+      "elevation": "204 mi: ~6,500 ft",
+      "elevationNote": "Published on official 204 Mile Race Details page.",
+      "courseUrl": "https://micoasttocoast.com/204-mile-race/204-race-details/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://micoasttocoast.com/204-mile-race/204-race-details/"
+        }
+      ],
+      "terrain": "85% gravel roads, forest two-tracks, snowmobile trails, and gravel-friendly singletrack."
+    },
+    {
+      "id": "fast-fitty-mi",
+      "name": "Fast Fitty Gravel Road Race",
+      "start": "2027-08-21",
+      "dateLabel": "Aug 21, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Charlotte",
+      "st": "MI",
+      "lat": 42.5636,
+      "lng": -84.8358,
+      "mi": 1109,
+      "dist": "36, 54 mi (3 distances)",
+      "url": "https://www.jointhefightmi.org/fastfitty",
+      "status": "confirmed",
+      "distancesMi": [
+        36,
+        54
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.jointhefightmi.org/fastfitty",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.jointhefightmi.org/fastfitty"
+        }
+      ],
+      "terrain": "85% unpaved Eaton and Barry County gravel roads with long grinding climbs."
+    },
+    {
+      "id": "rough-road-100-il",
+      "name": "Rough Road 100",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Morris",
+      "st": "IL",
+      "lat": 41.3573,
+      "lng": -88.4212,
+      "mi": 926,
+      "dist": "64K (~40 mi), 100K (~62 mi)",
+      "url": "https://www.roughroad100.com/info",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.roughroad100.com/info",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.roughroad100.com/info"
+        }
+      ],
+      "terrain": "Grundy County early-spring gravel roads and windy Illinois farmland."
+    },
+    {
+      "id": "seeds-and-stones-il",
+      "name": "Seeds & Stones Roubaix",
+      "start": "2027-05-02",
+      "dateLabel": "May 2, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Waterman",
+      "st": "IL",
+      "lat": 41.7692,
+      "lng": -88.7734,
+      "mi": 938,
+      "dist": "Choose-your-distance farmland gravel",
+      "url": "https://www.bikesignup.com/Race/IL/Waterman/SeedsStonesRoubaix",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/IL/Waterman/SeedsStonesRoubaix",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/IL/Waterman/SeedsStonesRoubaix"
+        }
+      ],
+      "terrain": "Flat and lightly rolling DeKalb County country gravel finishing on a cinder track."
+    },
+    {
+      "id": "lead-ore-gravel-il",
+      "name": "Lead Ore Gravel",
+      "start": "2027-07-10",
+      "dateLabel": "Jul 10, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Galena",
+      "st": "IL",
+      "lat": 42.4167,
+      "lng": -90.429,
+      "mi": 932,
+      "dist": "Driftless Illinois gravel courses",
+      "url": "https://www.leadoregravel.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.leadoregravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.leadoregravel.com/"
+        }
+      ],
+      "terrain": "Steep, relentless Driftless Area gravel climbs starting at Chestnut Mountain Resort."
+    },
+    {
+      "id": "frozen-chain-in",
+      "name": "Frozen Chain Gravel Classic",
+      "start": "2027-03-13",
+      "dateLabel": "Mar 13, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Madison",
+      "st": "IN",
+      "lat": 38.7359,
+      "lng": -85.38,
+      "mi": 914,
+      "dist": "32, 61 mi",
+      "url": "https://crewable.run/races/tour-de-french",
+      "status": "confirmed",
+      "distancesMi": [
+        32,
+        61
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://crewable.run/races/tour-de-french",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://crewable.run/races/tour-de-french"
+        }
+      ],
+      "terrain": "Southern Indiana Ohio River hills gravel."
+    },
+    {
+      "id": "dust-bowl-100-in",
+      "name": "Dust Bowl 100 presented by Zipp",
+      "start": "2027-07-24",
+      "dateLabel": "Jul 24, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Eminence",
+      "st": "IN",
+      "lat": 39.5206,
+      "lng": -86.6431,
+      "mi": 896,
+      "dist": "44, 63, 100 mi",
+      "url": "https://www.dustbowl100.com/Race/IN/Eminence/2021Dustbowl100",
+      "status": "confirmed",
+      "distancesMi": [
+        44,
+        63,
+        100
+      ],
+      "elevation": "44 mi: 1,300 ft \u00b7 63 mi: 1,800 ft \u00b7 100 mi: 3,500 ft",
+      "elevationNote": "Published per distance on official BikeSignup 2027 registration page.",
+      "courseUrl": "https://www.dustbowl100.com/Race/IN/Eminence/2021Dustbowl100",
+      "routeMaps": [
+        {
+          "label": "Official event & registration page",
+          "url": "https://www.dustbowl100.com/Race/IN/Eminence/2021Dustbowl100"
+        },
+        {
+          "label": "2027 RideWithGPS Event",
+          "url": "https://ridewithgps.com/events/514706-2027-dust-bowl-100-presented-by-zipp"
+        }
+      ],
+      "terrain": "Indiana farmland gravel, historic bridges, and two off-road adventure sections."
+    },
+    {
+      "id": "gravel-grovel-in",
+      "name": "Gravel Grovel",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late November)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Norman",
+      "st": "IN",
+      "lat": 38.9478,
+      "lng": -86.2633,
+      "mi": 885,
+      "dist": "30, 42 mi, 100K (~62 mi)",
+      "url": "https://www.bikesignup.com/Race/IN/Norman/gravelgrovel",
+      "status": "tba",
+      "distancesMi": [
+        30,
+        42,
+        62
+      ],
+      "elevation": "100K: ~4,300 ft (2026)",
+      "elevationNote": "2026 course elevation from official BikeSignup page.",
+      "courseUrl": "https://www.bikesignup.com/Race/IN/Norman/gravelgrovel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/IN/Norman/gravelgrovel"
+        }
+      ],
+      "terrain": "Hoosier National Forest / Charles C. Deam Wilderness gravel and trail."
+    },
+    {
+      "id": "black-fork-oh",
+      "name": "Black Fork Gravel Grinder",
+      "start": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Glenmont",
+      "st": "OH",
+      "lat": 40.5201,
+      "lng": -82.0968,
+      "mi": 1128,
+      "dist": "23 mi + 2 longer routes (3 options)",
+      "url": "https://www.blackforkgravelgrinder.com/registration",
+      "status": "confirmed",
+      "distancesMi": [
+        23
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.blackforkgravelgrinder.com/registration",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.blackforkgravelgrinder.com/registration"
+        }
+      ],
+      "terrain": "Mohican Wilderness hilly backcountry gravel roads."
+    },
+    {
+      "id": "funk-bottoms-oh",
+      "name": "Funk Bottoms Gravel",
+      "start": "2027-06-19",
+      "dateLabel": "Jun 19, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Glenmont",
+      "st": "OH",
+      "lat": 40.5201,
+      "lng": -82.0968,
+      "mi": 1128,
+      "dist": "100K (~62 mi), 200K (~124 mi)",
+      "url": "https://www.ohiogravelgrinders.com/event-listings/2027/6/19/funk-bottoms-gravel-100k200k",
+      "status": "confirmed",
+      "distancesMi": [
+        62,
+        124
+      ],
+      "elevation": "100K: 7,000+ ft \u00b7 200K: 14,000+ ft",
+      "elevationNote": "Organizer states over 7,000 ft of vertical climbing per 100K lap.",
+      "courseUrl": "https://www.ohiogravelgrinders.com/event-listings/2027/6/19/funk-bottoms-gravel-100k200k",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.ohiogravelgrinders.com/event-listings/2027/6/19/funk-bottoms-gravel-100k200k"
+        }
+      ],
+      "terrain": "Brutal Holmes/Ashland County steep backcountry gravel climbs."
+    },
+    {
+      "id": "red-eagle-oh",
+      "name": "Red Eagle Gravel Grinder",
+      "start": "",
+      "dateLabel": "2027 TBA (typically mid-May)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Geneva",
+      "st": "OH",
+      "lat": 41.8051,
+      "lng": -80.9481,
+      "mi": 1227,
+      "dist": "Multi-distance Ashtabula County gravel",
+      "url": "https://stevengcancerfoundation.org/red-eagle-gravel-grinder/",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://stevengcancerfoundation.org/red-eagle-gravel-grinder/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://stevengcancerfoundation.org/red-eagle-gravel-grinder/"
+        }
+      ],
+      "terrain": "Northeast Ohio covered-bridge country gravel."
+    },
+    {
+      "id": "missouri-outlaw-mo",
+      "name": "The Missouri OUTLAW Gravel Race",
+      "start": "2027-04-17",
+      "dateLabel": "Apr 17, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Ste. Genevieve",
+      "st": "MO",
+      "lat": 37.9814,
+      "lng": -90.0418,
+      "mi": 691,
+      "dist": "Multi-distance gravel race",
+      "url": "https://www.bikesignup.com/Race/Events/MO/StGenevieve/TheMissouriOUTLAWGravelRace",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/Events/MO/StGenevieve/TheMissouriOUTLAWGravelRace",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/Events/MO/StGenevieve/TheMissouriOUTLAWGravelRace"
+        }
+      ],
+      "terrain": "Fast rolling Eastern Missouri gravel transitioning into hilly terrain."
+    },
+    {
+      "id": "muleskinner-mo",
+      "name": "Muleskinner Gravel Classic",
+      "start": "2027-05-08",
+      "dateLabel": "May 8, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Lone Jack",
+      "st": "MO",
+      "lat": 38.8703,
+      "lng": -94.1702,
+      "mi": 628,
+      "dist": "Grassroots Kansas City area gravel",
+      "url": "https://www.gravelcalendar.com/events/muleskinner-gravel-classic-1780328156874x198826911635079170",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelcalendar.com/events/muleskinner-gravel-classic-1780328156874x198826911635079170",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelcalendar.com/events/muleskinner-gravel-classic-1780328156874x198826911635079170"
+        }
+      ],
+      "terrain": "Challenging rural Jackson/Cass County gravel roads."
+    },
+    {
+      "id": "equalizer-mo",
+      "name": "The EQUALIZER Gravel Race",
+      "start": "2027-10-23",
+      "dateLabel": "Oct 23, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Marthasville",
+      "st": "MO",
+      "lat": 38.6281,
+      "lng": -91.0574,
+      "mi": 691,
+      "dist": "49 mi (MO Gravel State Championship)",
+      "url": "https://www.bikesignup.com/Race/MO/Marthasville/Equalizer",
+      "status": "confirmed",
+      "distancesMi": [
+        49
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/MO/Marthasville/Equalizer",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/MO/Marthasville/Equalizer"
+        }
+      ],
+      "terrain": "Missouri River valley and Katy Trail region gravel roads."
+    },
+    {
+      "id": "dirty-deluxe-al",
+      "name": "Dirty Deluxe Dirt Road Century",
+      "start": "2027-05-21",
+      "dateLabel": "May 21\u201322, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Opelika",
+      "st": "AL",
+      "lat": 32.6454,
+      "lng": -85.3783,
+      "mi": 747,
+      "dist": "Multi-distance up to 100 mi",
+      "url": "https://www.dirtroadcentury.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.dirtroadcentury.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.dirtroadcentury.com/"
+        }
+      ],
+      "terrain": "East Alabama red-dirt roads and rolling countryside starting in downtown Opelika."
+    },
+    {
+      "id": "homegrown-gravel-ga",
+      "name": "Homegrown Gravel Adventure",
+      "start": "2027-02-27",
+      "dateLabel": "Feb 27, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Franklin",
+      "st": "GA",
+      "lat": 33.2776,
+      "lng": -85.098,
+      "mi": 771,
+      "dist": "20, 40, 62, 100 mi",
+      "url": "https://homegrowngravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        40,
+        62,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://homegrowngravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://homegrowngravel.com/"
+        }
+      ],
+      "terrain": "50% Georgia / 50% Alabama grassroots Southern red-clay and gravel backroads."
+    },
+    {
+      "id": "southern-cross-ga",
+      "name": "Southern Cross",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Dahlonega",
+      "st": "GA",
+      "lat": 34.5326,
+      "lng": -83.9849,
+      "mi": 854,
+      "dist": "30, 50 mi",
+      "url": "https://www.mountaingoatadventures.com/southernx",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        50
+      ],
+      "elevation": "50 mi: ~5,500 ft (2026)",
+      "elevationNote": "Organizer notes ~5,500 ft elevation gain for the ~50 mi course.",
+      "courseUrl": "https://www.mountaingoatadventures.com/southernx",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.mountaingoatadventures.com/southernx"
+        }
+      ],
+      "terrain": "Mountainous Chattahoochee National Forest gravel with two sustained climbs."
+    },
+    {
+      "id": "orange-blossom-fl",
+      "name": "Orange Blossom Gravel",
+      "start": "2027-01-23",
+      "dateLabel": "Jan 23, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Avon Park",
+      "st": "FL",
+      "lat": 27.5959,
+      "lng": -81.5062,
+      "mi": 998,
+      "dist": "35, 60, 100 mi (+ 5 mi family)",
+      "url": "https://www.orangeblossomgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        60,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.orangeblossomgravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.orangeblossomgravel.com/"
+        }
+      ],
+      "terrain": "Central Florida clay roads, gravel, and orange-grove backroads."
+    },
+    {
+      "id": "scratch-ankle-fl",
+      "name": "Scratch Ankle Gravel",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Milton",
+      "st": "FL",
+      "lat": 30.6324,
+      "lng": -87.0397,
+      "mi": 638,
+      "dist": "30, 60, 100, 200 mi",
+      "url": "https://www.scratchanklegravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        60,
+        100,
+        200
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.scratchanklegravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.scratchanklegravel.com/"
+        }
+      ],
+      "terrain": "Blackwater River State Forest sand-clay and gravel roads."
+    },
+    {
+      "id": "sumter-forest-sc",
+      "name": "Gravel Battle of Sumter Forest",
+      "start": "2027-03-13",
+      "dateLabel": "Mar 13, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Union",
+      "st": "SC",
+      "lat": 34.7154,
+      "lng": -81.6234,
+      "mi": 987,
+      "dist": "Southeast Gravel Series #1",
+      "url": "https://www.southeastgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.southeastgravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.southeastgravel.com/"
+        }
+      ],
+      "terrain": "Sumter National Forest fast, rolling Piedmont gravel."
+    },
+    {
+      "id": "race-to-valhalla-sc",
+      "name": "The Race to Valhalla",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Walhalla",
+      "st": "SC",
+      "lat": 34.7648,
+      "lng": -83.064,
+      "mi": 909,
+      "dist": "Southeast Gravel Series #2",
+      "url": "https://www.southeastgravel.com/race-to-valhalla",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.southeastgravel.com/race-to-valhalla",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.southeastgravel.com/race-to-valhalla"
+        }
+      ],
+      "terrain": "Blue Ridge Escarpment foothill gravel roads starting in downtown Walhalla."
+    },
+    {
+      "id": "swamp-fox-sc",
+      "name": "Swamp Fox Gravel Fondo",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late March)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Huger",
+      "st": "SC",
+      "lat": 33.0913,
+      "lng": -79.8095,
+      "mi": 1071,
+      "dist": "27, 50, 100 mi",
+      "url": "https://www.mtpleasantvelo.org/swampfoxgravelfondo",
+      "status": "tba",
+      "distancesMi": [
+        27,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.mtpleasantvelo.org/swampfoxgravelfondo",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.mtpleasantvelo.org/swampfoxgravelfondo"
+        }
+      ],
+      "terrain": "Fast, flat Francis Marion National Forest gravel outside Charleston."
+    },
+    {
+      "id": "croatan-buck-fifty-nc",
+      "name": "Croatan Buck Fifty",
+      "start": "2027-03-13",
+      "dateLabel": "Mar 13, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Cedar Point",
+      "st": "NC",
+      "lat": 34.6821,
+      "lng": -77.0819,
+      "mi": 1240,
+      "dist": "20, 50, 100, 150 mi",
+      "url": "https://croatanbuckfifty.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        50,
+        100,
+        150
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://croatanbuckfifty.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://croatanbuckfifty.com/"
+        }
+      ],
+      "terrain": "Flat, fast coastal plain gravel through Croatan National Forest."
+    },
+    {
+      "id": "bootlegger-85-nc",
+      "name": "Bootlegger 85",
+      "start": "2027-04-17",
+      "dateLabel": "Apr 17, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Lenoir",
+      "st": "NC",
+      "lat": 35.914,
+      "lng": -81.539,
+      "mi": 1014,
+      "dist": "58, 85 mi",
+      "url": "https://www.pisgahproductions.com/events/bootlegger-100/",
+      "status": "confirmed",
+      "distancesMi": [
+        58,
+        85
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.pisgahproductions.com/events/bootlegger-100/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.pisgahproductions.com/events/bootlegger-100/"
+        }
+      ],
+      "terrain": "Rugged Grandfather Ranger District / Wilson Creek Gorge mountain gravel in Pisgah National Forest."
+    },
+    {
+      "id": "hot-springs-gauntlet-nc",
+      "name": "Hot Springs Gravel Gauntlet",
+      "start": "2027-05-15",
+      "dateLabel": "May 15, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Hot Springs",
+      "st": "NC",
+      "lat": 35.8934,
+      "lng": -82.8293,
+      "mi": 946,
+      "dist": "Southeast Gravel Series #3",
+      "url": "https://www.southeastgravel.com/hot-springs-gravel-gauntlet",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.southeastgravel.com/hot-springs-gravel-gauntlet",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.southeastgravel.com/hot-springs-gravel-gauntlet"
+        }
+      ],
+      "terrain": "Appalachian mountain gravel climbs in Pisgah National Forest."
+    },
+    {
+      "id": "pisgah-monster-cross-nc",
+      "name": "Pisgah Monster-Cross Challenge",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Pisgah Forest",
+      "st": "NC",
+      "lat": 35.2634,
+      "lng": -82.7051,
+      "mi": 938,
+      "dist": "27, 69 mi",
+      "url": "https://www.pisgahproductions.com/events/pisgah-monster-cross-challenge/",
+      "status": "confirmed",
+      "distancesMi": [
+        27,
+        69
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.pisgahproductions.com/events/pisgah-monster-cross-challenge/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.pisgahproductions.com/events/pisgah-monster-cross-challenge/"
+        }
+      ],
+      "terrain": "Western NC's longest-running gravel race with steep Pisgah climbs and fast descents."
+    },
+    {
+      "id": "waucheesi-tn",
+      "name": "The Waucheesi Bike Race",
+      "start": "2027-03-21",
+      "dateLabel": "Mar 21, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Tellico Plains",
+      "st": "TN",
+      "lat": 35.3629,
+      "lng": -84.2941,
+      "mi": 856,
+      "dist": "38, 63, 88 mi",
+      "url": "https://www.rapidexpeditions.com/waucheesi-bike-race.html",
+      "status": "confirmed",
+      "distancesMi": [
+        38,
+        63,
+        88
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.rapidexpeditions.com/waucheesi-bike-race.html",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.rapidexpeditions.com/waucheesi-bike-race.html"
+        }
+      ],
+      "terrain": "Cherohala Skyway, Cherokee and Nantahala National Forest mountain gravel."
+    },
+    {
+      "id": "reliance-tn",
+      "name": "RELIANCE Tennessee Gravel",
+      "start": "2027-04-23",
+      "dateLabel": "Apr 23\u201325, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Reliance",
+      "st": "TN",
+      "lat": 35.1973,
+      "lng": -84.4966,
+      "mi": 841,
+      "dist": "28, 46, 70 mi races (+ 13\u201326 mi rides)",
+      "url": "https://www.tennesseegravel.com/reliance",
+      "status": "confirmed",
+      "distancesMi": [
+        28,
+        46,
+        70
+      ],
+      "elevation": "28 mi: 3,700 ft \u00b7 46 mi: 5,600 ft \u00b7 70 mi: 8,100 ft",
+      "elevationNote": "Published per distance on official Tennessee Gravel RELIANCE page.",
+      "courseUrl": "https://www.tennesseegravel.com/reliance",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.tennesseegravel.com/reliance"
+        }
+      ],
+      "terrain": "Steep, rugged Cherokee National Forest gravel east of Chattanooga."
+    },
+    {
+      "id": "tour-de-french-ky",
+      "name": "Tour de French",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3\u20134, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Frenchburg",
+      "st": "KY",
+      "lat": 37.9515,
+      "lng": -83.6227,
+      "mi": 965,
+      "dist": "28, 32, 56, 65, 84, 100 mi",
+      "url": "https://crewable.run/races/tour-de-french",
+      "status": "confirmed",
+      "distancesMi": [
+        28,
+        32,
+        56,
+        65,
+        84,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://crewable.run/races/tour-de-french",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://crewable.run/races/tour-de-french"
+        }
+      ],
+      "terrain": "Daniel Boone National Forest / Red River Gorge region gravel roads."
+    },
+    {
+      "id": "ky-gravel-championship",
+      "name": "Kentucky Gravel Championship Ride",
+      "start": "",
+      "dateLabel": "2027 TBA",
+      "month": 0,
+      "season": "TBA",
+      "city": "Gray Hawk",
+      "st": "KY",
+      "lat": 37.3951,
+      "lng": -83.9463,
+      "mi": 931,
+      "dist": "Multi-distance Daniel Boone NF gravel",
+      "url": "https://www.bikereg.com/42369",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/42369",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/42369"
+        }
+      ],
+      "terrain": "Jackson County / Daniel Boone National Forest gravel backroads."
+    },
+    {
+      "id": "monster-cross-va",
+      "name": "Monster Cross",
+      "start": "2027-02-21",
+      "dateLabel": "Feb 21, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Chesterfield",
+      "st": "VA",
+      "lat": 37.3771,
+      "lng": -77.505,
+      "mi": 1258,
+      "dist": "25, 50 mi",
+      "url": "https://runsignup.com/Race/Events/VA/Chesterfield/MonsterCross",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/Events/VA/Chesterfield/MonsterCross",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/Events/VA/Chesterfield/MonsterCross"
+        }
+      ],
+      "terrain": "Pocahontas State Park fast fire roads, gravel, and flowing trails."
+    },
+    {
+      "id": "appalachian-journey-va",
+      "name": "The Appalachian Journey",
+      "start": "2027-04-03",
+      "dateLabel": "Apr 3, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Floyd",
+      "st": "VA",
+      "lat": 36.9112,
+      "lng": -80.3201,
+      "mi": 1101,
+      "dist": "Multi-distance Blue Ridge gravel",
+      "url": "https://www.theappalachianjourney.com/journey-26-1",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.theappalachianjourney.com/journey-26-1",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.theappalachianjourney.com/journey-26-1"
+        }
+      ],
+      "terrain": "Blue Ridge Plateau rolling gravel roads and Appalachian climbs."
+    },
+    {
+      "id": "dirty-kitten-va",
+      "name": "Dirty Kitten Gralley Cat",
+      "start": "2027-04-24",
+      "dateLabel": "Apr 24, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Rapidan",
+      "st": "VA",
+      "lat": 38.3137,
+      "lng": -78.0672,
+      "mi": 1250,
+      "dist": "Choose-your-own-adventure gravel alleycat",
+      "url": "https://www.dirtykittengravel.com/gralleycat",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.dirtykittengravel.com/gralleycat",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.dirtykittengravel.com/gralleycat"
+        }
+      ],
+      "terrain": "Virginia Piedmont farm gravel checkpoint adventure starting at Locust Hill Farm."
+    },
+    {
+      "id": "rollin-coal-wv",
+      "name": "Rollin Coal",
+      "start": "2027-05-15",
+      "dateLabel": "May 15, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Shinnston",
+      "st": "WV",
+      "lat": 39.3937,
+      "lng": -80.3009,
+      "mi": 1170,
+      "dist": "WV Gravel Series #1",
+      "url": "https://www.wvgravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.wvgravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.wvgravelseries.com/"
+        }
+      ],
+      "terrain": "North-central West Virginia mountain gravel."
+    },
+    {
+      "id": "tygart-valley-wv",
+      "name": "Tygart Valley Gravel Flyer",
+      "start": "2027-06-19",
+      "dateLabel": "Jun 19, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Philippi",
+      "st": "WV",
+      "lat": 39.1526,
+      "lng": -80.0401,
+      "mi": 1175,
+      "dist": "WV Gravel Series #2",
+      "url": "https://www.wvgravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.wvgravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.wvgravelseries.com/"
+        }
+      ],
+      "terrain": "Barbour County valley and ridge gravel."
+    },
+    {
+      "id": "revolutionary-rampage-wv",
+      "name": "Revolutionary Rampage",
+      "start": "2027-07-03",
+      "dateLabel": "Jul 3, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Morgantown",
+      "st": "WV",
+      "lat": 39.6295,
+      "lng": -79.9559,
+      "mi": 1194,
+      "dist": "WV Gravel Series #3",
+      "url": "https://www.wvgravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.wvgravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.wvgravelseries.com/"
+        }
+      ],
+      "terrain": "Monongalia County Appalachian gravel hills."
+    },
+    {
+      "id": "grusk-wv",
+      "name": "Gravel Ride Up Spruce Knob (GRUSK)",
+      "start": "2027-07-15",
+      "dateLabel": "Jul 15\u201318, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Circleville",
+      "st": "WV",
+      "lat": 38.6729,
+      "lng": -79.4892,
+      "mi": 1188,
+      "dist": "Multi-distance Spruce Knob gravel & bikepacking",
+      "url": "https://www.mountainrides.net/grusk",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.mountainrides.net/grusk",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.mountainrides.net/grusk"
+        }
+      ],
+      "terrain": "High-mountain Monongahela National Forest gravel climbing West Virginia's highest peak."
+    },
+    {
+      "id": "lost-river-classic-wv",
+      "name": "Lost River Classic",
+      "start": "2027-08-21",
+      "dateLabel": "Aug 21, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Mathias",
+      "st": "WV",
+      "lat": 38.8754,
+      "lng": -78.8678,
+      "mi": 1224,
+      "dist": "WV Gravel Series #4",
+      "url": "https://www.wvgravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.wvgravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.wvgravelseries.com/"
+        }
+      ],
+      "terrain": "Hardy County / George Washington National Forest gravel."
+    },
+    {
+      "id": "high-ground-gravel-wv",
+      "name": "High Ground Gravel",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Terra Alta",
+      "st": "WV",
+      "lat": 39.4454,
+      "lng": -79.5462,
+      "mi": 1207,
+      "dist": "WV Gravel Series #5",
+      "url": "https://www.wvgravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.wvgravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.wvgravelseries.com/"
+        }
+      ],
+      "terrain": "Preston County high-plateau gravel."
+    },
+    {
+      "id": "woodlys-gravel-wv",
+      "name": "Woodly's Great Gravel Adventure",
+      "start": "2027-10-02",
+      "dateLabel": "Oct 2, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Elkins",
+      "st": "WV",
+      "lat": 38.9259,
+      "lng": -79.8467,
+      "mi": 1177,
+      "dist": "WV Gravel Series #6",
+      "url": "https://www.wvgravelseries.com/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.wvgravelseries.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.wvgravelseries.com/"
+        }
+      ],
+      "terrain": "Randolph County autumn mountain gravel."
+    },
+    {
+      "id": "scratch-n-denton-md",
+      "name": "C3 Scratch N Denton Gravel Grinder",
+      "start": "2027-08-28",
+      "dateLabel": "Aug 28, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Denton",
+      "st": "MD",
+      "lat": 38.8846,
+      "lng": -75.8272,
+      "mi": 1377,
+      "dist": "Up to 53.9 mi (13 gravel segments)",
+      "url": "https://www.ridec3.org/events/scratch-n-denton-gravel-grinder",
+      "status": "confirmed",
+      "distancesMi": [
+        54
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/MD/Denton/CScratchNDenton",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://www.ridec3.org/events/scratch-n-denton-gravel-grinder"
+        },
+        {
+          "label": "BikeSignup 2027 Registration",
+          "url": "https://www.bikesignup.com/Race/MD/Denton/CScratchNDenton"
+        }
+      ],
+      "terrain": "Caroline County Eastern Shore gravel and hardpack farm tracks (23.7 mi unpaved)."
+    },
+    {
+      "id": "tour-de-preston-de",
+      "name": "Preston's March Tour De Preston (Gravel Course)",
+      "start": "",
+      "dateLabel": "2027 TBA (typically October)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Delaware City",
+      "st": "DE",
+      "lat": 39.5779,
+      "lng": -75.5888,
+      "mi": 1405,
+      "dist": "36 mi gravel course (+ road options)",
+      "url": "https://www.bikesignup.com/Race/DE/DelawareCity/PrestonsMarchTourDePreston",
+      "status": "tba",
+      "distancesMi": [
+        36
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/DE/DelawareCity/PrestonsMarchTourDePreston",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/DE/DelawareCity/PrestonsMarchTourDePreston"
+        }
+      ],
+      "terrain": "C&D Canal and Northern Delaware flat gravel and trail course."
+    },
+    {
+      "id": "trough-creek-pa",
+      "name": "Trough Creek Gravel Grinder",
+      "start": "2027-04-18",
+      "dateLabel": "Apr 18, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "James Creek",
+      "st": "PA",
+      "lat": 40.3484,
+      "lng": -78.1517,
+      "mi": 1301,
+      "dist": "Multi-distance Raystown Lake gravel",
+      "url": "https://www.trans-sylvaniaproductions.com/tcgg",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.trans-sylvaniaproductions.com/tcgg",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.trans-sylvaniaproductions.com/tcgg"
+        }
+      ],
+      "terrain": "Huntingdon County / Rothrock & Trough Creek State Forest gravel climbs."
+    },
+    {
+      "id": "trans-epic-gravel-pa",
+      "name": "Trans Epic Gravel Grinder",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Spring Mills",
+      "st": "PA",
+      "lat": 40.8559,
+      "lng": -77.5678,
+      "mi": 1344,
+      "dist": "Multi-distance Central PA gravel",
+      "url": "https://www.trans-sylvaniaproductions.com/tegg",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.trans-sylvaniaproductions.com/tegg",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.trans-sylvaniaproductions.com/tegg"
+        }
+      ],
+      "terrain": "Bald Eagle and Rothrock State Forest rugged mountain gravel."
+    },
+    {
+      "id": "unpaved-pa",
+      "name": "unPAved of the Susquehanna River Valley",
+      "start": "2027-10-09",
+      "dateLabel": "Oct 9\u201310, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Lewisburg",
+      "st": "PA",
+      "lat": 40.9645,
+      "lng": -76.8844,
+      "mi": 1380,
+      "dist": "30, 55, 90, 120 mi",
+      "url": "https://unpavedpennsylvania.com/unpaved-of-the-susquehanna-river-valley-2/",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        55,
+        90,
+        120
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://unpavedpennsylvania.com/unpaved-of-the-susquehanna-river-valley-2/",
+      "routeMaps": [
+        {
+          "label": "Official event page",
+          "url": "https://unpavedpennsylvania.com/unpaved-of-the-susquehanna-river-valley-2/"
+        },
+        {
+          "label": "RideWithGPS Event Page",
+          "url": "https://ridewithgps.com/events/146881-unpaved-of-the-susquehanna-river-valley"
+        }
+      ],
+      "terrain": "Central Pennsylvania Bald Eagle State Forest gravel and farm country during peak foliage."
+    },
+    {
+      "id": "south-jersey-gravel-nj",
+      "name": "South Jersey Gravel Grinder",
+      "start": "2027-04-11",
+      "dateLabel": "Apr 11, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Milmay",
+      "st": "NJ",
+      "lat": 39.4237,
+      "lng": -74.8449,
+      "mi": 1439,
+      "dist": "Short & Long Pine Barrens gravel",
+      "url": "https://www.bikesignup.com/Race/Events/NJ/Milmay/SouthJerseyGravelGrinder",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikesignup.com/Race/Events/NJ/Milmay/SouthJerseyGravelGrinder",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikesignup.com/Race/Events/NJ/Milmay/SouthJerseyGravelGrinder"
+        }
+      ],
+      "terrain": "Fast, sandy South Jersey Pine Barrens gravel and forest roads."
+    },
+    {
+      "id": "hell-of-hunterdon-nj",
+      "name": "Hell of Hunterdon",
+      "start": "",
+      "dateLabel": "2027 TBA (typically late March)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Lambertville",
+      "st": "NJ",
+      "lat": 40.3659,
+      "lng": -74.9429,
+      "mi": 1456,
+      "dist": "~80 mi mixed-surface spring classic",
+      "url": "https://www.bikereg.com/74798",
+      "status": "tba",
+      "distancesMi": [
+        80
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/74798",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/74798"
+        }
+      ],
+      "terrain": "Hunterdon County steep hills, unpaved farm roads, and spring classic terrain."
+    },
+    {
+      "id": "farmers-daughter-ny",
+      "name": "Farmer's Daughter Gravel Grinder",
+      "start": "2027-05-16",
+      "dateLabel": "May 16, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Chatham",
+      "st": "NY",
+      "lat": 42.3643,
+      "lng": -73.5948,
+      "mi": 1574,
+      "dist": "43, 63 mi",
+      "url": "https://www.gravelcalendar.com/events/farmer-s-daughter-gravel-grinder",
+      "status": "confirmed",
+      "distancesMi": [
+        43,
+        63
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelcalendar.com/events/farmer-s-daughter-gravel-grinder",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelcalendar.com/events/farmer-s-daughter-gravel-grinder"
+        }
+      ],
+      "terrain": "Columbia County Hudson Valley dirt roads, farm lanes, and punchy climbs."
+    },
+    {
+      "id": "tour-of-battenkill-ny",
+      "name": "Tour of the Battenkill",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Cambridge",
+      "st": "NY",
+      "lat": 43.0281,
+      "lng": -73.3812,
+      "mi": 1604,
+      "dist": "7, 23, 45, 61 mi",
+      "url": "https://www.gravelcalendar.com/events/battenkill",
+      "status": "confirmed",
+      "distancesMi": [
+        7,
+        23,
+        45,
+        61
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelcalendar.com/events/battenkill",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelcalendar.com/events/battenkill"
+        }
+      ],
+      "terrain": "Iconic Washington County covered bridges, steep climbs, and hardpack dirt sectors."
+    },
+    {
+      "id": "north-winds-ny",
+      "name": "North Winds Gravel Classic",
+      "start": "2027-07-10",
+      "dateLabel": "Jul 10, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Copenhagen",
+      "st": "NY",
+      "lat": 43.8937,
+      "lng": -75.6724,
+      "mi": 1530,
+      "dist": "17, 38, 66 mi",
+      "url": "https://www.gravelcalendar.com/events/north-winds-gravel-classic",
+      "status": "confirmed",
+      "distancesMi": [
+        17,
+        38,
+        66
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelcalendar.com/events/north-winds-gravel-classic",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelcalendar.com/events/north-winds-gravel-classic"
+        }
+      ],
+      "terrain": "Fast, rolling Tug Hill Plateau dirt roads in Northern New York."
+    },
+    {
+      "id": "macedonia-gravel-ct",
+      "name": "Macedonia Gravel",
+      "start": "2027-08-08",
+      "dateLabel": "Aug 8, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "New Milford",
+      "st": "CT",
+      "lat": 41.577,
+      "lng": -73.4085,
+      "mi": 1562,
+      "dist": "Up to 85 mi (3 routes)",
+      "url": "https://rsgadventures.com/event/macedonia-gravel-2/",
+      "status": "confirmed",
+      "distancesMi": [
+        85
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://rsgadventures.com/event/macedonia-gravel-2/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://rsgadventures.com/event/macedonia-gravel-2/"
+        }
+      ],
+      "terrain": "Northwest Connecticut riverside and forest gravel inside Macedonia Brook State Park."
+    },
+    {
+      "id": "sloppy-jons-ri",
+      "name": "Sloppy Jon's",
+      "start": "2027-09-05",
+      "dateLabel": "Sep 5, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Foster",
+      "st": "RI",
+      "lat": 41.8534,
+      "lng": -71.7584,
+      "mi": 1648,
+      "dist": "Multi-distance Rhode Island gravel",
+      "url": "https://www.bikereg.com/77834",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://itsjustahill.com/",
+      "routeMaps": [
+        {
+          "label": "It's Just A Hill Collective",
+          "url": "https://itsjustahill.com/"
+        },
+        {
+          "label": "BikeReg 2027 Registration",
+          "url": "https://www.bikereg.com/77834"
+        }
+      ],
+      "terrain": "Western Rhode Island woodland dirt roads, Class IV lanes, and rolling hills."
+    },
+    {
+      "id": "d2r2-ma",
+      "name": "D2R2 \u2013 Deerfield Dirt-Road Randonn\u00e9e",
+      "start": "2027-08-28",
+      "dateLabel": "Aug 28, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Greenfield",
+      "st": "MA",
+      "lat": 42.5879,
+      "lng": -72.5995,
+      "mi": 1627,
+      "dist": "100K, 115K, 160K, 180K (~62\u2013112 mi)",
+      "url": "https://franklinlandtrust.org/d2r2/",
+      "status": "confirmed",
+      "distancesMi": [
+        62,
+        71,
+        100,
+        112
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://franklinlandtrust.org/d2r2/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://franklinlandtrust.org/d2r2/"
+        }
+      ],
+      "terrain": "The original 2005 gravel grinder across traffic-free Franklin County hilltown dirt roads."
+    },
+    {
+      "id": "pmc-unpaved-ma",
+      "name": "PMC Unpaved",
+      "start": "2027-09-25",
+      "dateLabel": "Sep 25, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Lenox",
+      "st": "MA",
+      "lat": 42.3565,
+      "lng": -73.2854,
+      "mi": 1589,
+      "dist": "20, 30, 50 mi",
+      "url": "https://www.unpaved.org/",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        30,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.unpaved.org/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.unpaved.org/"
+        }
+      ],
+      "terrain": "Scenic Berkshire Mountains gravel backroads benefiting Dana-Farber Cancer Institute."
+    },
+    {
+      "id": "crazy-8-vt",
+      "name": "Crazy 8 Gravel Hundo",
+      "start": "2027-05-23",
+      "dateLabel": "May 23, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Ripton",
+      "st": "VT",
+      "lat": 43.9684,
+      "lng": -73.0359,
+      "mi": 1648,
+      "dist": "108 mi gravel (+ 150 mi road)",
+      "url": "https://www.endurancesociety.org/crazy-eight",
+      "status": "confirmed",
+      "distancesMi": [
+        108
+      ],
+      "elevation": "108 mi gravel: 14,500 ft",
+      "elevationNote": "Published on official Endurance Society 2027 Crazy 8 page.",
+      "courseUrl": "https://www.endurancesociety.org/crazy-eight",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.endurancesociety.org/crazy-eight"
+        }
+      ],
+      "terrain": "80% unpaved Green Mountain steep climbs and technical descents."
+    },
+    {
+      "id": "the-ranger-vt",
+      "name": "The Ranger",
+      "start": "2027-06-05",
+      "dateLabel": "Jun 5, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Tunbridge",
+      "st": "VT",
+      "lat": 43.8909,
+      "lng": -72.4926,
+      "mi": 1669,
+      "dist": "18, 42, 65 mi (+ 5 mi family)",
+      "url": "https://www.therangervt.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        18,
+        42,
+        65
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.therangervt.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.therangervt.com/"
+        }
+      ],
+      "terrain": "Central Vermont gravel-enduro dirt roads, Class IV connectors, and community campout."
+    },
+    {
+      "id": "vermont-overland-vt",
+      "name": "Vermont Overland",
+      "start": "2027-08-21",
+      "dateLabel": "Aug 21, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "West Windsor",
+      "st": "VT",
+      "lat": 43.4712,
+      "lng": -72.5176,
+      "mi": 1656,
+      "dist": "55 mi (~7,000 ft climbing)",
+      "url": "https://www.vermontoverland.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        55
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.vermontoverland.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.vermontoverland.com/"
+        }
+      ],
+      "terrain": "Iconic Ascutney-region Vermont dirt roads and rugged Class IV pav\u00e9 sectors."
+    },
+    {
+      "id": "pavement-ends-nh",
+      "name": "Pavement Ends Gravel Bike Race",
+      "start": "2027-04-17",
+      "dateLabel": "Apr 17, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Henniker",
+      "st": "NH",
+      "lat": 43.1801,
+      "lng": -71.8217,
+      "mi": 1679,
+      "dist": "Multi-distance Pats Peak gravel",
+      "url": "https://www.patspeak.com/event/pavement-ends-gravel-bike-race/",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78148",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78148"
+        }
+      ],
+      "terrain": "New Hampshire Class VI unmaintained roads and hills starting at Pats Peak."
+    },
+    {
+      "id": "dirty-pizza-nh",
+      "name": "The Dirty Pizza",
+      "start": "2027-09-05",
+      "dateLabel": "Sep 5, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Alstead",
+      "st": "NH",
+      "lat": 43.1498,
+      "lng": -72.3609,
+      "mi": 1654,
+      "dist": "28, 42, 55, 70 mi",
+      "url": "https://www.gravelcalendar.com/events/the-dirty-pizza-2027",
+      "status": "confirmed",
+      "distancesMi": [
+        28,
+        42,
+        55,
+        70
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelcalendar.com/events/the-dirty-pizza-2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelcalendar.com/events/the-dirty-pizza-2027"
+        }
+      ],
+      "terrain": "Quiet rolling Monadnock-region gravel, leg-busting climbs, and Class VI old town roads."
+    },
+    {
+      "id": "trek-across-maine-gravel-me",
+      "name": "2nd Annual Trek Across Maine Gravel",
+      "start": "2027-06-20",
+      "dateLabel": "Jun 20, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "New Gloucester",
+      "st": "ME",
+      "lat": 43.9631,
+      "lng": -70.2823,
+      "mi": 1772,
+      "dist": "25, 50 mi",
+      "url": "https://www.bikereg.com/76987",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://crewable.run/races/trek-across-maine-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://crewable.run/races/trek-across-maine-gravel"
+        }
+      ],
+      "terrain": "Pineland Farms and Southern Maine rolling gravel roads."
+    },
+    {
+      "id": "crown-of-maine-me",
+      "name": "Crown of Maine Gravel",
+      "start": "",
+      "dateLabel": "2027 TBA (typically summer)",
+      "month": 0,
+      "season": "TBA",
+      "city": "Presque Isle",
+      "st": "ME",
+      "lat": 46.6812,
+      "lng": -68.0159,
+      "mi": 1949,
+      "dist": "Multi-distance Aroostook gravel",
+      "url": "https://crownofmainegravel.com/register",
+      "status": "tba",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://crownofmainegravel.com/register",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://crownofmainegravel.com/register"
+        }
+      ],
+      "terrain": "Bangor & Aroostook Trail and remote Northern Maine Aroostook County gravel."
     }
   ]
 }
