@@ -154,16 +154,27 @@
         48,
         65
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2027 routes: 48 mi 1,370 ft \u00b7 65 mi 1,901 ft. Short route linked from registration is labeled 2026 Route: 23.5 mi 622 ft.",
+      "elevationNote": "From the RideWithGPS courses linked on the 2027 BikeReg page. The short-route file description says 2026 Route.",
       "courseUrl": "https://www.bikereg.com/78640",
       "routeMaps": [
         {
-          "label": "Official event / course page",
-          "url": "https://www.bikereg.com/78640"
+          "label": "2027 65 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57974262",
+          "year": "2027"
+        },
+        {
+          "label": "2027 48 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57974327?privacy_code=fWFCgQoz5goYKuXK7P3eLEutCLumEWTJ",
+          "year": "2027"
+        },
+        {
+          "label": "Short route RideWithGPS (file labeled 2026)",
+          "url": "https://ridewithgps.com/routes/58110957",
+          "year": "2026"
         }
       ],
-      "terrain": null
+      "terrain": "Gravel, dirt, sand, rough chip-seal, and pavement. About 50% paved, with rolling hills around the San Antonio River. Gravel bikes with 35\u201350 mm tires recommended."
     },
     {
       "id": "chainring",
@@ -218,13 +229,29 @@
         50,
         65
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "12 mi: 420 ft \u00b7 20 mi: 699 ft \u00b7 30 mi: 1,069 ft \u00b7 50 mi: 1,712 ft \u00b7 65 mi: 2,251 ft",
+      "elevationNote": "From the 2027 RideWithGPS routes linked on the official BikeReg Maps section.",
       "courseUrl": "https://www.bikereg.com/78358",
       "routeMaps": [
         {
-          "label": "Official event / course page",
-          "url": "https://www.bikereg.com/78358"
+          "label": "12 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57835835"
+        },
+        {
+          "label": "20 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57835836"
+        },
+        {
+          "label": "30 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57835837"
+        },
+        {
+          "label": "50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57835834"
+        },
+        {
+          "label": "65 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57835833"
         }
       ],
       "terrain": null
