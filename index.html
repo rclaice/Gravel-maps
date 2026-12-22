@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2027 U.S. Gravel Map · All 48 Contiguous States</title>
-  <meta name="description" content="Confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Elevation and route maps appear only when the organizer has published them.">
+  <meta name="description" content="Confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Verified GPS route overlays appear when a public track is available.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2324382c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e8c27a'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-  <link rel="stylesheet" href="css/styles.css?v=48states">
+  <link rel="stylesheet" href="css/styles.css?v=routes1">
 </head>
 <body>
   <div class="app">
@@ -21,7 +21,7 @@
         <p class="eyebrow">All 48 contiguous states</p>
         <h1>2027 U.S. gravel map</h1>
       </div>
-      <p class="lede">Confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Elevation and route maps appear only when the organizer has published them.</p>
+      <p class="lede">Confirmed 2027 gravel rides and races across all 48 contiguous U.S. states. Austin is home base, with a 600-mile reference ring. Click a ride to zoom to a 50-mile view; verified GPS tracks overlay when a public route is available.</p>
     </header>
 
     <div class="workspace">
@@ -109,7 +109,10 @@
           <span><i class="swatch tba"></i>TBA</span>
           <span><i class="swatch home"></i>Austin</span>
           <span><i class="swatch ring"></i>600 mi from Austin</span>
+          <span><i class="swatch ride-ring"></i>50 mi from ride</span>
+          <span><i class="swatch route"></i>GPS route</span>
         </div>
+        <button type="button" id="reset-map" class="map-reset">Full U.S. view</button>
         <div class="basemap" role="group" aria-label="Basemap">
           <button type="button" data-base="voyager" class="active">Street</button>
           <button type="button" data-base="positron">Light</button>
@@ -127,6 +130,6 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="js/app.js?v=48states"></script>
+  <script src="js/app.js?v=routes1"></script>
 </body>
 </html>

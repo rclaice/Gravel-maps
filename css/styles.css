@@ -75,6 +75,8 @@ h1 {
   min-height: 0;
   border-right: 1px solid var(--line);
   background: var(--paper);
+  position: relative;
+  z-index: 1150;
 }
 
 .filters {
@@ -178,6 +180,13 @@ h1 {
 
 .event-card .meta { color: var(--muted); font-size: 0.9rem; }
 
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
 .badge {
   display: inline-flex;
   align-items: center;
@@ -196,17 +205,30 @@ h1 {
 .badge.Fall { background: var(--fall); }
 .badge.TBA { background: var(--tba); }
 .badge.confirmed { background: var(--forest); }
+.badge.gps {
+  background: #1c241c;
+  color: #e8c27a;
+}
 
 .map-pane { position: relative; min-height: 0; }
 #map { height: 100%; width: 100%; background: #d9e0d4; }
 
-.legend, .basemap {
+.legend, .basemap, .map-reset {
   position: absolute;
   z-index: 500;
   background: rgba(255, 253, 248, 0.94);
   border: 1px solid var(--line);
   border-radius: 12px;
   box-shadow: var(--shadow);
+}
+
+.map-reset {
+  top: 14px;
+  left: 54px;
+  padding: 8px 12px;
+  color: var(--forest);
+  font: inherit;
+  cursor: pointer;
 }
 
 .legend {
@@ -240,6 +262,21 @@ h1 {
   box-shadow: none;
   width: 12px;
   height: 12px;
+}
+.swatch.ride-ring {
+  background: transparent;
+  border: 1.5px dashed #b5522a;
+  box-shadow: none;
+  width: 12px;
+  height: 12px;
+}
+.swatch.route {
+  width: 16px;
+  height: 4px;
+  border-radius: 999px;
+  background: #d7263d;
+  border: 0;
+  box-shadow: 0 0 0 1.5px #fffdf8, 0 0 0 2.5px rgba(28, 36, 28, 0.18);
 }
 
 .basemap {
@@ -276,6 +313,14 @@ h1 {
   background: var(--forest);
   border: 3px solid #e8c27a;
   box-shadow: 0 1px 6px rgba(0,0,0,0.3);
+}
+.start-marker {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fffdf8;
+  border: 3px solid #1c241c;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.35);
 }
 
 .leaflet-tooltip.event-tip {
@@ -342,9 +387,80 @@ h1 {
 }
 .detail-grid dd { margin: 4px 0 0; line-height: 1.45; }
 .route-links { display: flex; flex-wrap: wrap; gap: 8px; }
-.route-links a, .primary-link {
+.route-links a, .primary-link, .course-source a {
   color: var(--forest);
 }
+
+.course-routes {
+  margin: 14px 0 4px;
+  padding: 12px 0 4px;
+  border-top: 1px solid var(--line);
+}
+.course-routes h3 {
+  margin: 0 0 8px;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 560;
+}
+.course-source { margin: 0 0 10px; }
+.course-route-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.course-route {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+.course-route-toggle {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 8px;
+  align-items: start;
+  cursor: pointer;
+}
+.course-route-toggle input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+}
+.course-route-toggle strong {
+  display: block;
+  font-size: 0.95rem;
+}
+.course-route-toggle .meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.route-swatch {
+  width: 14px;
+  height: 14px;
+  margin-top: 3px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.16);
+}
+.fit-route {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--forest);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fit-route:hover { border-color: var(--forest); }
 .note { color: var(--muted); font-size: 0.92rem; }
 .unpublished { color: var(--muted); font-style: italic; }
 
@@ -369,4 +485,17 @@ h1 {
   .sidebar { border-right: 0; border-top: 1px solid var(--line); }
   .event-list { max-height: none; }
   .legend { left: 8px; bottom: 8px; right: 8px; }
+  .map-reset { top: 10px; left: 48px; padding: 7px 10px; font-size: 0.86rem; }
+  .course-route { grid-template-columns: 1fr; }
+  .drawer {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: min(50vh, 480px);
+    border-radius: 18px 18px 0 0;
+    padding-bottom: 28px;
+  }
+  .drawer-backdrop {
+    background: rgba(28, 36, 28, 0.16);
+  }
 }
