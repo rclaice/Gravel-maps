@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2027-01-01",
   "home": {
     "name": "Austin, TX",
     "lat": 30.2672,
@@ -482,8 +482,8 @@
     {
       "id": "rgro",
       "name": "Randonneuring Gravel Rally of the Ozarks",
-      "start": "2027-03-06",
-      "dateLabel": "Mar 6, 2027",
+      "start": "2027-03-13",
+      "dateLabel": "Mar 13, 2027",
       "month": 3,
       "season": "Spring",
       "city": "Mountain Home",
@@ -903,7 +903,7 @@
       "lng": -96.1358,
       "mi": 551,
       "dist": "35, 70 mi",
-      "url": "https://www.granfondoguide.com/Events/Index/11781/the-undead-death-ride",
+      "url": "https://www.discovergravel.com/undead.html",
       "status": "confirmed",
       "distancesMi": [
         35,
@@ -911,11 +911,11 @@
       ],
       "elevation": null,
       "elevationNote": null,
-      "courseUrl": "https://www.granfondoguide.com/Events/Index/11781/the-undead-death-ride",
+      "courseUrl": "https://www.discovergravel.com/undead.html",
       "routeMaps": [
         {
           "label": "Official event / course page",
-          "url": "https://www.granfondoguide.com/Events/Index/11781/the-undead-death-ride"
+          "url": "https://www.discovergravel.com/undead.html"
         }
       ],
       "terrain": null
@@ -978,13 +978,21 @@
         37,
         65
       ],
-      "elevation": null,
+      "elevation": "37 mi: 199 ft \u00b7 65 mi: 363 ft",
       "elevationNote": "Organizer: forget the mountains, forget the climbing. Course maps page is listed on BikeSignup; elevation totals are not published on the registration page.",
-      "courseUrl": "https://www.bikesignup.com/Race/LA/Welsh/FlatBastardGravelGrind",
+      "courseUrl": "https://www.bikesignup.com/Race/FlatBastardGravelGrind/Page/Course-Maps",
       "routeMaps": [
         {
           "label": "Registration / course info",
           "url": "https://www.bikesignup.com/Race/LA/Welsh/FlatBastardGravelGrind"
+        },
+        {
+          "label": "37 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57936108"
+        },
+        {
+          "label": "65 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57936157"
         }
       ],
       "terrain": "Flat southwest Louisiana gravel."
@@ -2055,13 +2063,29 @@
         63,
         96
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2026 courses: CHGG 24 (23.4 mi): 1,060 ft \u00b7 CHGG 40 (48 mi): 2,486 ft \u00b7 CHGG 64 (68 mi): 3,414 ft \u00b7 CHGG 96 (93 mi): 4,766 ft",
+      "elevationNote": "Published by the organizer at https://www.bikesignup.com/Race/ChinkapinHollowGravelGrinder/Page-1",
       "courseUrl": "https://www.bikesignup.com/Race/AR/Fayetteville/ChinkapinHollowGravelGrinder",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.bikesignup.com/Race/AR/Fayetteville/ChinkapinHollowGravelGrinder"
+        },
+        {
+          "label": "2026 CHGG 24 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57744433"
+        },
+        {
+          "label": "2026 CHGG 40 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57744371"
+        },
+        {
+          "label": "2026 CHGG 64 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57744113"
+        },
+        {
+          "label": "2026 CHGG 96 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57744257"
         }
       ],
       "terrain": null
@@ -2458,6 +2482,10 @@
         {
           "label": "Official event / course page",
           "url": "https://wheelbrothers.com/rock-island-ride/"
+        },
+        {
+          "label": "2026 Rock Island Ride RideWithGPS collection",
+          "url": "https://ridewithgps.com/collections/9937806?privacy_code=qnWjhnbu0wQjWmFmAW76hJ40TTUGPFQo"
         }
       ],
       "terrain": "Charity ride from downtown Chickasha with one gravel route."
@@ -2481,13 +2509,21 @@
         30,
         62
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2026 preliminary routes: 30 mi: 1,840 ft \u00b7 62 mi: 4,145 ft",
+      "elevationNote": "2026 preliminary routes linked from the official event page.",
       "courseUrl": "https://www.tahlequahtrails.org/event-details/illinois-river-ramble-2026",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.tahlequahtrails.org/event-details/illinois-river-ramble-2026"
+        },
+        {
+          "label": "2026 Illinois River Ramble 30 mile RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49076070"
+        },
+        {
+          "label": "2026 Illinois River Ramble 62 mile RideWithGPS",
+          "url": "https://ridewithgps.com/routes/48305643"
         }
       ],
       "terrain": "Gravel backroads of Cherokee and Adair counties; 62 mi route has a lot of climbing and chunky roads."
@@ -3580,8 +3616,8 @@
       "distancesMi": [
         37
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "37 mi: 2,500 ft",
+      "elevationNote": "Published by the organizer at https://www.bikesignup.com/Race/CO/Gunnison/birdtobird",
       "courseUrl": "https://www.bikesignup.com/Race/Events/CO/Gunnison/birdtobird",
       "routeMaps": [
         {
@@ -4028,6 +4064,14 @@
         {
           "label": "Official event / course page",
           "url": "http://coloradogravelgrinderchampionship.com/"
+        },
+        {
+          "label": "Official Pony Xpress course page",
+          "url": "http://coloradogravelgrinderchampionship.com/pony-xpress/course"
+        },
+        {
+          "label": "Pony Xpress 50K/30 mile Strava",
+          "url": "https://www.strava.com/routes/3345113227709759564"
         }
       ],
       "terrain": "Remote southern Colorado gravel near Trinidad."
@@ -4089,6 +4133,14 @@
         {
           "label": "Official event / course page",
           "url": "https://grasshopperadventureseries.com/"
+        },
+        {
+          "label": "Long Course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53729982"
+        },
+        {
+          "label": "Short Course RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/53730047"
         }
       ],
       "terrain": "Mendocino Redwood Company dirt roads and mixed Northern California gravel."
@@ -4113,8 +4165,8 @@
         80,
         115
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Pebbler ~40\u201350 mi: 3,000\u20135,000 ft \u00b7 Cobbler ~80 mi: 7,500\u20138,700 ft \u00b7 Boulder up to 115 mi: up to 12,000 ft",
+      "elevationNote": "Published by the organizer at https://www.movemint.cc/events/bmc_rock_cobbler_14",
       "courseUrl": "https://www.rockcobbler.com/",
       "routeMaps": [
         {
@@ -4152,6 +4204,18 @@
         {
           "label": "Official event / course page",
           "url": "https://www.seaotterclassic.com/gravel/"
+        },
+        {
+          "label": "Sea Otter course map 1 RideWithGPS",
+          "url": "https://ridewithgps.com/embeds?type=route&id=57522383&sampleGraph=true&privacyCode=ZvEzyoxsEHjxgTGPKeTnyHswIk5u3v0n"
+        },
+        {
+          "label": "Sea Otter course map 2 RideWithGPS",
+          "url": "https://ridewithgps.com/embeds?type=route&id=57522242&sampleGraph=true&privacyCode=CoqYKz7JNLb4RtuktINvq3NG5tEtbIu1"
+        },
+        {
+          "label": "Sea Otter course map 3 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57873218"
         }
       ],
       "terrain": "Fort Ord National Monument gravel roads, climbs, and non-technical flowing singletrack."
@@ -4172,13 +4236,25 @@
       "url": "https://www.whiskeytangofondo.com/",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Up to 11,750+ ft",
+      "elevationNote": "Published by the organizer at https://www.whiskeytangofondo.com/",
       "courseUrl": "https://www.whiskeytangofondo.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.whiskeytangofondo.com/"
+        },
+        {
+          "label": "WTF 100 Strava",
+          "url": "https://www.strava.com/routes/3269675685775549856"
+        },
+        {
+          "label": "WTF 70 Strava",
+          "url": "https://www.strava.com/routes/3026195050662289930"
+        },
+        {
+          "label": "WTF 50 Strava",
+          "url": "https://www.strava.com/routes/3081792249831170128"
         }
       ],
       "terrain": "Alabama Hills desert gravel and Sierra foothills near Movie Road and Whitney Portal."
@@ -4292,13 +4368,17 @@
         70,
         100
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2025 courses: short ~41.4 mi: ~2,150 ft \u00b7 medium ~67.5 mi: ~3,500 ft \u00b7 long ~89 mi: ~7,500 ft",
+      "elevationNote": "2025 elevation figures from the organizer course page; 2027 date is still TBA.",
       "courseUrl": "https://www.mammothtuff.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.mammothtuff.com/"
+        },
+        {
+          "label": "2026 Mammoth TUFF RideWithGPS event",
+          "url": "https://ridewithgps.com/events/502629-mammoth-tuff-2026"
         }
       ],
       "terrain": "Eastern Sierra volcanic dirt roads and high-altitude gravel."
@@ -4329,6 +4409,18 @@
         {
           "label": "Official event / course page",
           "url": "https://www.mudslingerevents.com/real-west-gravel"
+        },
+        {
+          "label": "Real West Gravel RideWithGPS event",
+          "url": "https://ridewithgps.com/events/294166-real-west-gravel"
+        },
+        {
+          "label": "2027 Short Route RideWithGPS",
+          "url": "https://ridewithgps.com/routes/48057909"
+        },
+        {
+          "label": "2027 Long Loop RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50097003"
         }
       ],
       "terrain": "Rolling Eastern Oregon ranch and farm gravel roads."
@@ -4345,17 +4437,32 @@
       "lat": 45.2943,
       "lng": -123.1773,
       "mi": 1722,
-      "dist": "Short & long Willamette gravel courses",
+      "dist": "40, 67 mi",
       "url": "https://www.mudslingerevents.com/sasquatch-duro",
       "status": "confirmed",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "distancesMi": [
+        40,
+        67
+      ],
+      "elevation": "40 mi: ~2,900 ft \u00b7 67 mi: ~5,000 ft",
+      "elevationNote": "Published by the organizer at https://www.mudslingerevents.com/sasquatch-duro",
       "courseUrl": "https://www.mudslingerevents.com/sasquatch-duro",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.mudslingerevents.com/sasquatch-duro"
+        },
+        {
+          "label": "Sasquatch Duro RideWithGPS event",
+          "url": "https://ridewithgps.com/events/342796"
+        },
+        {
+          "label": "Short 40 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/47767826"
+        },
+        {
+          "label": "Long 67 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49314729"
         }
       ],
       "terrain": "Upper Willamette Valley vineyards, forest roads, and rugged dirt paths."
@@ -4421,6 +4528,18 @@
         {
           "label": "Official event / course page",
           "url": "https://www.oregongravelgrinder.com/"
+        },
+        {
+          "label": "2026 Small Gravel Course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53902760"
+        },
+        {
+          "label": "2026 Medium Gravel Course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53729533"
+        },
+        {
+          "label": "2026 Big Gravel Course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53747219"
         }
       ],
       "terrain": "Smooth Cascade foothill farm roads, oak woodlands, and Mount Hood National Forest gravel."
@@ -4452,6 +4571,18 @@
         {
           "label": "Official event / course page",
           "url": "https://www.oregongravelgrinder.com/"
+        },
+        {
+          "label": "2026 Cascade course RideWithGPS 1",
+          "url": "https://ridewithgps.com/routes/54075623"
+        },
+        {
+          "label": "2026 Cascade course RideWithGPS 2",
+          "url": "https://ridewithgps.com/routes/54075471"
+        },
+        {
+          "label": "2026 Cascade course RideWithGPS 3",
+          "url": "https://ridewithgps.com/routes/53506493"
         }
       ],
       "terrain": "Central Oregon alpine forest roads and high-desert gravel."
@@ -4474,8 +4605,8 @@
       "distancesMi": [
         350
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Settler ~250 mi: ~15,000 ft \u00b7 Pioneer ~350 mi: ~30,000 ft",
+      "elevationNote": "Published by the organizer at https://www.oregontrailgravelgrinder.com/",
       "courseUrl": "https://www.oregontrailgravelgrinder.com/",
       "routeMaps": [
         {
@@ -4504,13 +4635,21 @@
         45,
         80
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Medio 46 mi: 3,200 ft \u00b7 Grande 85 mi: 6,800 ft",
+      "elevationNote": "Published on the official 2027 event page; organizer says weekend details are still subject to change.",
       "courseUrl": "https://www.rideviciouscycle.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.rideviciouscycle.com/"
+        },
+        {
+          "label": "Medio 46 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/35246260"
+        },
+        {
+          "label": "Grande 85 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/50022758"
         }
       ],
       "terrain": "Central Washington scablands and high-desert gravel roads (Washington Gravel Fondo Series)."
@@ -4531,8 +4670,8 @@
       "url": "https://www.racecascadia.com/cascadia-super-gravel",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "100+ mi: nearly 13,000 ft",
+      "elevationNote": "Published by the organizer at https://www.racecascadia.com/cascadia-super-gravel",
       "courseUrl": "https://www.racecascadia.com/cascadia-super-gravel",
       "routeMaps": [
         {
@@ -4561,13 +4700,21 @@
         45,
         80
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Medio 41 mi: 4,700 ft \u00b7 Grande 82 mi: 8,900 ft",
+      "elevationNote": "Published by the organizer at https://www.rideviciouscycle.com/gran-fondo-leavenworth",
       "courseUrl": "https://www.rideviciouscycle.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.rideviciouscycle.com/"
+        },
+        {
+          "label": "Medio 41 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49418642"
+        },
+        {
+          "label": "Grande 82 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49418601"
         }
       ],
       "terrain": "Eastern Cascade mountain gravel roads (Washington Gravel Fondo Series)."
@@ -4649,8 +4796,8 @@
         80,
         150
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Gravel 40 mi: ~3,500 ft \u00b7 Gravel 60 mi: ~4,100 ft",
+      "elevationNote": "Published by the organizer at https://www.bikesignup.com/Race/Events/ID/Sandpoint/Chafe150",
       "courseUrl": "https://www.bikesignup.com/Race/Events/ID/Sandpoint/Chafe150",
       "routeMaps": [
         {
@@ -4717,13 +4864,17 @@
         62,
         121
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "22 mi: 870 ft \u00b7 38 mi: 2,015 ft \u00b7 62 mi: 4,365 ft \u00b7 120.5 mi: 6,270 ft",
+      "elevationNote": "Published on the official Ruby Roubaix race page from earlier editions; 2027 date is still TBA.",
       "courseUrl": "https://www.rubyroubaix.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.rubyroubaix.com/"
+        },
+        {
+          "label": "Official Ruby Roubaix race and routes page",
+          "url": "https://www.rubyroubaix.com/the-race"
         }
       ],
       "terrain": "Rural Northern Nevada gravel and pavement beneath the Ruby Mountains."
@@ -4731,26 +4882,39 @@
     {
       "id": "tour-de-schell",
       "name": "Tour de Schell",
-      "start": "",
-      "dateLabel": "2027 TBA (typically summer)",
-      "month": 0,
-      "season": "TBA",
+      "start": "2027-06-25",
+      "dateLabel": "Jun 25, 2027",
+      "month": 6,
+      "season": "Summer",
       "city": "Ely",
       "st": "NV",
       "lat": 39.2474,
       "lng": -114.8886,
       "mi": 1151,
-      "dist": "High-mountain gravel routes",
+      "dist": "47, 64, 81, 118 mi",
       "url": "https://elynevada.net/tour-de-schell/",
-      "status": "tba",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "status": "confirmed",
+      "distancesMi": [
+        47,
+        64,
+        81,
+        118
+      ],
+      "elevation": "47 mi: 1,556 ft \u00b7 64 mi: 3,575 ft \u00b7 81 mi: 4,084 ft \u00b7 118 mi: 5,438 ft",
+      "elevationNote": "Elevation gain published on the official BikeReg event page https://www.bikereg.com/77926.",
       "courseUrl": "https://elynevada.net/tour-de-schell/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://elynevada.net/tour-de-schell/"
+        },
+        {
+          "label": "Official BikeReg registration",
+          "url": "https://www.bikereg.com/77926"
+        },
+        {
+          "label": "Route maps and elevation profiles",
+          "url": "https://experience.arcgis.com/experience/a7a7762e90404c1cbb8534574e6c4952"
         }
       ],
       "terrain": "High-mountain Schell Creek Range backcountry gravel in White Pine County."
@@ -4949,13 +5113,17 @@
       "url": "https://utahgravelseries.com/saltylizard",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2026 courses: El Lagarto 97.4 mi: 3,571 ft \u00b7 Lickety Split 73 mi: 2,559 ft \u00b7 Little Lizzie 35.9 mi: 1,565 ft",
+      "elevationNote": "Course details still shown on the official 2027 event page; the linked routes and lower schedule are from 2026.",
       "courseUrl": "https://utahgravelseries.com/saltylizard",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://utahgravelseries.com/saltylizard"
+        },
+        {
+          "label": "2026 Salty Lizard RideWithGPS",
+          "url": "https://ridewithgps.com/events/465777-2026-salty-lizard"
         }
       ],
       "terrain": "West Desert hardpack gravel and salt-flat basin roads."
@@ -4976,13 +5144,25 @@
       "url": "https://utahgravelseries.com/wildhorse",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2027 Super Stallion 91.7 mi: 6,020 ft \u00b7 Wild Horse 76 mi: 4,941 ft (2026 route listing) \u00b7 2027 My Little Pony 30.6 mi: 1,927 ft",
+      "elevationNote": "2027 figures are from routes in the RideWithGPS event linked by the organizer; the 76-mile figure is from the organizer page description associated with the 2026 route.",
       "courseUrl": "https://utahgravelseries.com/wildhorse",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://utahgravelseries.com/wildhorse"
+        },
+        {
+          "label": "Super Stallion RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57449720"
+        },
+        {
+          "label": "My Little Pony RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57449794"
+        },
+        {
+          "label": "Wild Horse 76 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/49823118"
         }
       ],
       "terrain": "Remote Tooele County desert gravel roads."
@@ -5026,17 +5206,33 @@
       "lat": 40.4555,
       "lng": -109.5287,
       "mi": 966,
-      "dist": "Multi-distance Utah Gravel Series",
+      "dist": "26.9, 58.3, 98.3 mi",
       "url": "https://utahgravelseries.com/dirtydino",
       "status": "confirmed",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "distancesMi": [
+        26.9,
+        58.3,
+        98.3
+      ],
+      "elevation": "Micro-raptor 26.9 mi: 2,095 ft \u00b7 Stegosaurus 58.3 mi: 5,766 ft \u00b7 T-Rex 98.3 mi: 9,293 ft",
+      "elevationNote": "Published by the organizer at https://utahgravelseries.com/dirtydino",
       "courseUrl": "https://utahgravelseries.com/dirtydino",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://utahgravelseries.com/dirtydino"
+        },
+        {
+          "label": "Micro-raptor RideWithGPS",
+          "url": "https://ridewithgps.com/routes/43311467"
+        },
+        {
+          "label": "Stegosaurus RideWithGPS",
+          "url": "https://ridewithgps.com/routes/47123599"
+        },
+        {
+          "label": "T-Rex RideWithGPS",
+          "url": "https://ridewithgps.com/routes/47123540"
         }
       ],
       "terrain": "Uinta Basin red-dirt and canyon backcountry gravel."
@@ -5089,13 +5285,29 @@
         60,
         100
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "40 mi: 2,092 ft \u00b7 60 mi: 3,899 ft \u00b7 100 mi: 7,671 ft",
+      "elevationNote": "Published by the organizer at https://www.thedeadswede.com/courses",
       "courseUrl": "https://www.thedeadswede.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.thedeadswede.com/"
+        },
+        {
+          "label": "20 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46481817"
+        },
+        {
+          "label": "40 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46481745"
+        },
+        {
+          "label": "60 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46479181"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46463369"
         }
       ],
       "terrain": "Bighorn Mountain foothills gravel, rolling ranch roads, and the Bekton Hill Climb."
@@ -5143,8 +5355,8 @@
       "url": "https://www.thedustybandita.com/",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "45-ish mi: ~2,500 ft \u00b7 85-ish mi: ~6,500 ft",
+      "elevationNote": "Published on the organizer homepage, subject to snowpack and weather. The Movemint 2027 registration page lists ~3,000 ft for the 45-ish mile course.",
       "courseUrl": "https://www.thedustybandita.com/",
       "routeMaps": [
         {
@@ -5226,8 +5438,8 @@
       "url": "https://www.bikesignup.com/Race/ND/Medora/BadlandsGravelBattle",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "40 mi: 2,994 ft \u00b7 80 mi: 6,985 ft \u00b7 120 mi: 10,568 ft",
+      "elevationNote": "Published by the organizer at https://www.bikesignup.com/Race/Events/ND/Medora/BadlandsGravelBattle",
       "courseUrl": "https://www.bikesignup.com/Race/ND/Medora/BadlandsGravelBattle",
       "routeMaps": [
         {
@@ -5257,13 +5469,33 @@
         65,
         100
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "35 mi: ~2,000 ft \u00b7 65 mi: ~4,000 ft \u00b7 100 mi: ~6,000 ft",
+      "elevationNote": "Approximate figures on https://www.bikesignup.com/Race/Events/ND/Mandan/LyonsHeartGravelClassic",
       "courseUrl": "https://www.bikesignup.com/Race/ND/Mandan/LyonsHeartGravelClassic",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.bikesignup.com/Race/ND/Mandan/LyonsHeartGravelClassic"
+        },
+        {
+          "label": "35 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57804176"
+        },
+        {
+          "label": "65 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57804362"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57804485"
+        },
+        {
+          "label": "65 mi wet reroute RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57811030"
+        },
+        {
+          "label": "100 mi wet reroute RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57810958"
         }
       ],
       "terrain": "Northern Great Plains gravel roads starting at USDA Research Laboratory."
@@ -5321,6 +5553,10 @@
         {
           "label": "Official event / course page",
           "url": "https://www.louisvillegravel.com/"
+        },
+        {
+          "label": "2026 Louisville Classic RideWithGPS",
+          "url": "https://ridewithgps.com/events/466704-louisville-classic-gravel-grinder-2026"
         }
       ],
       "terrain": "Eastern Nebraska rolling farm gravel roads."
@@ -5341,8 +5577,8 @@
       "url": "https://www.robidouxrendezvous.com/",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Juniper 17 mi: ~900 ft \u00b7 Spruce 38 mi: ~2,000 ft \u00b7 Cedar 72 mi: ~3,000 ft \u00b7 Ponderosa: ~4,700 ft",
+      "elevationNote": "Published by the organizer at https://www.robidouxrendezvous.com/routes",
       "courseUrl": "https://www.robidouxrendezvous.com/",
       "routeMaps": [
         {
@@ -5672,10 +5908,10 @@
     {
       "id": "filthy-50-mn",
       "name": "Filthy 50",
-      "start": "",
-      "dateLabel": "2027 TBA (typically early October)",
-      "month": 0,
-      "season": "TBA",
+      "start": "2027-10-09",
+      "dateLabel": "Oct 9, 2027",
+      "month": 10,
+      "season": "Fall",
       "city": "Lanesboro",
       "st": "MN",
       "lat": 43.7208,
@@ -5683,17 +5919,25 @@
       "mi": 982,
       "dist": "50 mi",
       "url": "https://www.filthy50.com/",
-      "status": "tba",
+      "status": "confirmed",
       "distancesMi": [
         50
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "25 mi: 1,900+ ft \u00b7 50 mi: 3,200+ ft",
+      "elevationNote": "From the organizer site the-filthy.com/info. Not explicitly labeled as the 2027 course.",
       "courseUrl": "https://www.filthy50.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.filthy50.com/"
+        },
+        {
+          "label": "Filthy 25 mile navigation RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57350023"
+        },
+        {
+          "label": "Filthy 50 mile navigation RideWithGPS",
+          "url": "https://ridewithgps.com/routes/57349917"
         }
       ],
       "terrain": "Southeastern Minnesota Driftless Area gravel and minimum-maintenance roads."
@@ -5718,13 +5962,17 @@
         60,
         100
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2027 Hungry Bear 100: 5,324 ft",
+      "elevationNote": "From the 2027 Hungry Bear 100 RideWithGPS route linked on the organizer homepage.",
       "courseUrl": "https://hungrybeargravel.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://hungrybeargravel.com/"
+        },
+        {
+          "label": "2027 Hungry Bear 100 RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46422153"
         }
       ],
       "terrain": "Remote Chequamegon-Nicolet National Forest Northwoods gravel."
@@ -5786,6 +6034,10 @@
         {
           "label": "Official event / course page",
           "url": "https://www.redgranitegrinder.com/"
+        },
+        {
+          "label": "Official Red Granite Grinder details",
+          "url": "https://www.ironbull.org/red-granite-grinder-details"
         }
       ],
       "terrain": "Central Wisconsin crushed red granite gravel roads."
@@ -5810,13 +6062,25 @@
         39,
         58
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "2027 routes: 24 mi: 934 ft \u00b7 39 mi: 1,203 ft \u00b7 58 mi: 1,537 ft",
+      "elevationNote": "From the 2027 RideWithGPS routes linked on the official Melting Mann website.",
       "courseUrl": "https://meltingmann.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://meltingmann.com/"
+        },
+        {
+          "label": "24 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53183891"
+        },
+        {
+          "label": "39 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53183897"
+        },
+        {
+          "label": "58 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53183899"
         }
       ],
       "terrain": "Early-spring Southwest Michigan rolling gravel and sand roads."
@@ -5849,6 +6113,22 @@
         {
           "label": "Official event / course page",
           "url": "https://barry-roubaix.com/"
+        },
+        {
+          "label": "2026 18 mi Strava",
+          "url": "https://www.strava.com/routes/3478872458735094038"
+        },
+        {
+          "label": "2026 36 mi Strava",
+          "url": "https://www.strava.com/routes/3478874421666380282"
+        },
+        {
+          "label": "2026 62 mi Strava",
+          "url": "https://www.strava.com/routes/3077763256143499610"
+        },
+        {
+          "label": "2026 100 mi Strava",
+          "url": "https://www.strava.com/routes/3412794902184532350"
         }
       ],
       "terrain": "80% rolling Barry County gravel roads, rough two-track, rocks, sand, and mud."
@@ -5931,13 +6211,21 @@
         40,
         62
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "64K: 742 ft \u00b7 100K: 1,454 ft",
+      "elevationNote": "From the RideWithGPS routes linked on the official course information page; the routes are not labeled specifically for 2027.",
       "courseUrl": "https://www.roughroad100.com/info",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.roughroad100.com/info"
+        },
+        {
+          "label": "64K RideWithGPS",
+          "url": "https://ridewithgps.com/routes/7564514"
+        },
+        {
+          "label": "100K RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46095348"
         }
       ],
       "terrain": "Grundy County early-spring gravel roads and windy Illinois farmland."
@@ -5981,17 +6269,33 @@
       "lat": 42.4167,
       "lng": -90.429,
       "mi": 932,
-      "dist": "Driftless Illinois gravel courses",
+      "dist": "34, 65, 105 mi",
       "url": "https://www.leadoregravel.com/",
       "status": "confirmed",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "distancesMi": [
+        34,
+        65,
+        105
+      ],
+      "elevation": "Explorer 34 mi: 2,900 ft \u00b7 Settler 65 mi: 6,000 ft \u00b7 Pioneer 105 mi: 9,400 ft",
+      "elevationNote": "Published by the organizer at https://www.leadoregravel.com/",
       "courseUrl": "https://www.leadoregravel.com/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.leadoregravel.com/"
+        },
+        {
+          "label": "Explorer 34 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/55994737"
+        },
+        {
+          "label": "Settler 65 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/55994680"
+        },
+        {
+          "label": "Pioneer 105 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/55767956"
         }
       ],
       "terrain": "Steep, relentless Driftless Area gravel climbs starting at Chestnut Mountain Resort."
@@ -6009,7 +6313,7 @@
       "lng": -85.38,
       "mi": 914,
       "dist": "32, 61 mi",
-      "url": "https://crewable.run/races/tour-de-french",
+      "url": "https://www.bikereg.com/frozen-chain-gravel-classic",
       "status": "confirmed",
       "distancesMi": [
         32,
@@ -6017,11 +6321,11 @@
       ],
       "elevation": null,
       "elevationNote": null,
-      "courseUrl": "https://crewable.run/races/tour-de-french",
+      "courseUrl": "https://www.bikereg.com/frozen-chain-gravel-classic",
       "routeMaps": [
         {
           "label": "Official event / course page",
-          "url": "https://crewable.run/races/tour-de-french"
+          "url": "https://www.bikereg.com/frozen-chain-gravel-classic"
         }
       ],
       "terrain": "Southern Indiana Ohio River hills gravel."
@@ -6064,10 +6368,10 @@
     {
       "id": "gravel-grovel-in",
       "name": "Gravel Grovel",
-      "start": "",
-      "dateLabel": "2027 TBA (typically late November)",
-      "month": 0,
-      "season": "TBA",
+      "start": "2027-11-13",
+      "dateLabel": "Nov 13, 2027",
+      "month": 11,
+      "season": "Fall",
       "city": "Norman",
       "st": "IN",
       "lat": 38.9478,
@@ -6075,7 +6379,7 @@
       "mi": 885,
       "dist": "30, 42 mi, 100K (~62 mi)",
       "url": "https://www.bikesignup.com/Race/IN/Norman/gravelgrovel",
-      "status": "tba",
+      "status": "confirmed",
       "distancesMi": [
         30,
         42,
@@ -6154,19 +6458,23 @@
     {
       "id": "red-eagle-oh",
       "name": "Red Eagle Gravel Grinder",
-      "start": "",
-      "dateLabel": "2027 TBA (typically mid-May)",
-      "month": 0,
-      "season": "TBA",
+      "start": "2027-05-16",
+      "dateLabel": "May 16, 2027",
+      "month": 5,
+      "season": "Spring",
       "city": "Geneva",
       "st": "OH",
       "lat": 41.8051,
       "lng": -80.9481,
       "mi": 1227,
-      "dist": "Multi-distance Ashtabula County gravel",
-      "url": "https://stevengcancerfoundation.org/red-eagle-gravel-grinder/",
-      "status": "tba",
-      "distancesMi": [],
+      "dist": "12, 22.5, 44 mi",
+      "url": "https://www.bikereg.com/red-eagle-gravel-grinder",
+      "status": "confirmed",
+      "distancesMi": [
+        12,
+        22.5,
+        44
+      ],
       "elevation": null,
       "elevationNote": null,
       "courseUrl": "https://stevengcancerfoundation.org/red-eagle-gravel-grinder/",
@@ -6201,6 +6509,14 @@
         {
           "label": "Official event / course page",
           "url": "https://www.bikesignup.com/Race/Events/MO/StGenevieve/TheMissouriOUTLAWGravelRace"
+        },
+        {
+          "label": "45 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54563294"
+        },
+        {
+          "label": "45 mi Strava",
+          "url": "https://www.strava.com/routes/3430685993782059214"
         }
       ],
       "terrain": "Fast rolling Eastern Missouri gravel transitioning into hilly terrain."
@@ -6257,6 +6573,10 @@
         {
           "label": "Official event / course page",
           "url": "https://www.bikesignup.com/Race/MO/Marthasville/Equalizer"
+        },
+        {
+          "label": "The 49'r Strava",
+          "url": "https://www.strava.com/routes/3521651349079861360"
         }
       ],
       "terrain": "Missouri River valley and Katy Trail region gravel roads."
@@ -6286,6 +6606,18 @@
         {
           "label": "Official event / course page",
           "url": "https://www.dirtroadcentury.com/"
+        },
+        {
+          "label": "100ish RideWithGPS (2025 detour)",
+          "url": "https://ridewithgps.com/routes/53112372"
+        },
+        {
+          "label": "60ish RideWithGPS (2025 detour)",
+          "url": "https://ridewithgps.com/routes/53112385"
+        },
+        {
+          "label": "30ish RideWithGPS (2025 detour)",
+          "url": "https://ridewithgps.com/routes/53112415"
         }
       ],
       "terrain": "East Alabama red-dirt roads and rolling countryside starting in downtown Opelika."
@@ -6348,6 +6680,22 @@
         {
           "label": "Official event / course page",
           "url": "https://www.mountaingoatadventures.com/southernx"
+        },
+        {
+          "label": "30 mi RideWithGPS (2024 file)",
+          "url": "https://ridewithgps.com/routes/45112135"
+        },
+        {
+          "label": "50 mi RideWithGPS (2024 file)",
+          "url": "https://ridewithgps.com/routes/45112075"
+        },
+        {
+          "label": "30 mi GPX",
+          "url": "https://mountaingoatadventures.com/wp-content/uploads/2026/12/2027-southern-cross-30.gpx"
+        },
+        {
+          "label": "50 mi GPX",
+          "url": "https://mountaingoatadventures.com/wp-content/uploads/2026/12/2027-southern-cross-50.gpx"
         }
       ],
       "terrain": "Mountainous Chattahoochee National Forest gravel with two sustained climbs."
@@ -6411,6 +6759,10 @@
         {
           "label": "Official event / course page",
           "url": "https://www.scratchanklegravel.com/"
+        },
+        {
+          "label": "2026 Large 100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54146546"
         }
       ],
       "terrain": "Blackwater River State Forest sand-clay and gravel roads."
@@ -6427,17 +6779,38 @@
       "lat": 34.7154,
       "lng": -81.6234,
       "mi": 987,
-      "dist": "Southeast Gravel Series #1",
+      "dist": "12.3, 31.2, 50.1, 88.7 mi",
       "url": "https://www.southeastgravel.com/",
       "status": "confirmed",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
-      "courseUrl": "https://www.southeastgravel.com/",
+      "distancesMi": [
+        12.3,
+        31.2,
+        50.1,
+        88.7
+      ],
+      "elevation": "Fun 12.3 mi: 756 ft \u00b7 Classic 31.2 mi: 1,758 ft \u00b7 Adventure 50.1 mi: 2,722 ft \u00b7 Epic 88.7 mi: 4,807 ft",
+      "elevationNote": "Published by the organizer at https://www.southeastgravel.com/gravel-battle-of-sumter-forest",
+      "courseUrl": "https://www.southeastgravel.com/gravel-battle-of-sumter-forest",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.southeastgravel.com/"
+        },
+        {
+          "label": "Fun 12.3 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58032462"
+        },
+        {
+          "label": "Classic 31.2 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58032418"
+        },
+        {
+          "label": "Adventure 50.1 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58032397"
+        },
+        {
+          "label": "Epic 88.7 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58032413"
         }
       ],
       "terrain": "Sumter National Forest fast, rolling Piedmont gravel."
@@ -6454,17 +6827,33 @@
       "lat": 34.7648,
       "lng": -83.064,
       "mi": 909,
-      "dist": "Southeast Gravel Series #2",
+      "dist": "27.8, 47.8, 72.5 mi",
       "url": "https://www.southeastgravel.com/race-to-valhalla",
       "status": "confirmed",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "distancesMi": [
+        27.8,
+        47.8,
+        72.5
+      ],
+      "elevation": "Classic 27.8 mi: 2,294 ft \u00b7 Adventure 47.8 mi: 4,996 ft \u00b7 Epic 72.5 mi: 7,707 ft",
+      "elevationNote": "Published by the organizer at https://www.southeastgravel.com/race-to-valhalla",
       "courseUrl": "https://www.southeastgravel.com/race-to-valhalla",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.southeastgravel.com/race-to-valhalla"
+        },
+        {
+          "label": "Classic 27.8 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58032532"
+        },
+        {
+          "label": "Adventure 47.8 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58193082"
+        },
+        {
+          "label": "Epic 72.5 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58193046"
         }
       ],
       "terrain": "Blue Ridge Escarpment foothill gravel roads starting in downtown Walhalla."
@@ -6472,10 +6861,10 @@
     {
       "id": "swamp-fox-sc",
       "name": "Swamp Fox Gravel Fondo",
-      "start": "",
-      "dateLabel": "2027 TBA (typically late March)",
-      "month": 0,
-      "season": "TBA",
+      "start": "2027-03-20",
+      "dateLabel": "Mar 20, 2027",
+      "month": 3,
+      "season": "Spring",
       "city": "Huger",
       "st": "SC",
       "lat": 33.0913,
@@ -6483,7 +6872,7 @@
       "mi": 1071,
       "dist": "27, 50, 100 mi",
       "url": "https://www.mtpleasantvelo.org/swampfoxgravelfondo",
-      "status": "tba",
+      "status": "confirmed",
       "distancesMi": [
         27,
         50,
@@ -6551,13 +6940,21 @@
         58,
         85
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "58 mi: 4,500 ft \u00b7 85 mi: 7,250 ft",
+      "elevationNote": "Published by the organizer at https://www.pisgahproductions.com/events/bootlegger-100/",
       "courseUrl": "https://www.pisgahproductions.com/events/bootlegger-100/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.pisgahproductions.com/events/bootlegger-100/"
+        },
+        {
+          "label": "58 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/46261937"
+        },
+        {
+          "label": "85 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/54563068"
         }
       ],
       "terrain": "Rugged Grandfather Ranger District / Wilson Creek Gorge mountain gravel in Pisgah National Forest."
@@ -6608,13 +7005,21 @@
         27,
         69
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "27 mi: over 3,000 ft \u00b7 69 mi: 8,777 ft",
+      "elevationNote": "Published by the organizer at https://www.pisgahproductions.com/events/pisgah-monster-cross-challenge/",
       "courseUrl": "https://www.pisgahproductions.com/events/pisgah-monster-cross-challenge/",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.pisgahproductions.com/events/pisgah-monster-cross-challenge/"
+        },
+        {
+          "label": "27 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58023187"
+        },
+        {
+          "label": "69 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/49409140"
         }
       ],
       "terrain": "Western NC's longest-running gravel race with steep Pisgah climbs and fast descents."
@@ -6639,13 +7044,25 @@
         63,
         88
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "63 mi: 8,800+ ft \u00b7 88 mi: 11,500+ ft",
+      "elevationNote": "Published by the organizer at https://www.rapidexpeditions.com/waucheesi-bike-race.html",
       "courseUrl": "https://www.rapidexpeditions.com/waucheesi-bike-race.html",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.rapidexpeditions.com/waucheesi-bike-race.html"
+        },
+        {
+          "label": "38 Special RideWithGPS (linked as Waucheesi 45)",
+          "url": "https://ridewithgps.com/routes/49886754"
+        },
+        {
+          "label": "63 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50001352"
+        },
+        {
+          "label": "88 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50001539"
         }
       ],
       "terrain": "Cherohala Skyway, Cherokee and Nantahala National Forest mountain gravel."
@@ -6672,11 +7089,23 @@
       ],
       "elevation": "28 mi: 3,700 ft \u00b7 46 mi: 5,600 ft \u00b7 70 mi: 8,100 ft",
       "elevationNote": "Published per distance on official Tennessee Gravel RELIANCE page.",
-      "courseUrl": "https://www.tennesseegravel.com/reliance",
+      "courseUrl": "https://www.tennesseegravel.com/reliance-routes",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.tennesseegravel.com/reliance"
+        },
+        {
+          "label": "Saturday 70 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56181185"
+        },
+        {
+          "label": "Saturday 46 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/53217619"
+        },
+        {
+          "label": "Sunday Sprint 28 mi RideWithGPS (2026)",
+          "url": "https://ridewithgps.com/routes/50635117"
         }
       ],
       "terrain": "Steep, rugged Cherokee National Forest gravel east of Chattanooga."
@@ -6768,6 +7197,10 @@
         {
           "label": "Official event / course page",
           "url": "https://runsignup.com/Race/Events/VA/Chesterfield/MonsterCross"
+        },
+        {
+          "label": "Race course RideWithGPS trip",
+          "url": "https://ridewithgps.com/trips/7929529"
         }
       ],
       "terrain": "Pocahontas State Park fast fire roads, gravel, and flowing trails."
@@ -6784,17 +7217,38 @@
       "lat": 36.9112,
       "lng": -80.3201,
       "mi": 1101,
-      "dist": "Multi-distance Blue Ridge gravel",
+      "dist": "35, 70, 100, 149 mi",
       "url": "https://www.theappalachianjourney.com/journey-26-1",
       "status": "confirmed",
-      "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "distancesMi": [
+        35,
+        70,
+        100,
+        149
+      ],
+      "elevation": "Approximate: around 100 ft per mile on each of the 35, 70, 100, and 149 mi courses",
+      "elevationNote": "Published by the organizer at https://www.movemint.cc/events/the_appalachian_journey_2027",
       "courseUrl": "https://www.theappalachianjourney.com/journey-26-1",
       "routeMaps": [
         {
           "label": "Official event / course page",
           "url": "https://www.theappalachianjourney.com/journey-26-1"
+        },
+        {
+          "label": "35 mi The Shortcake RideWithGPS (2026 file)",
+          "url": "https://ridewithgps.com/routes/45964825"
+        },
+        {
+          "label": "70 mi The Middle Distance RideWithGPS (2026 file)",
+          "url": "https://ridewithgps.com/routes/45964770"
+        },
+        {
+          "label": "100 mi The Long Doggie RideWithGPS (2026 file)",
+          "url": "https://ridewithgps.com/routes/45974730"
+        },
+        {
+          "label": "149 mi The County Traverse RideWithGPS",
+          "url": "https://ridewithgps.com/routes/45932740"
         }
       ],
       "terrain": "Blue Ridge Plateau rolling gravel roads and Appalachian climbs."
@@ -6815,8 +7269,8 @@
       "url": "https://www.dirtykittengravel.com/gralleycat",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "20\u201340 mi: 1,000\u20132,000+ ft",
+      "elevationNote": "Published by the organizer at https://www.dirtykittengravel.com/gralleycat",
       "courseUrl": "https://www.dirtykittengravel.com/gralleycat",
       "routeMaps": [
         {
@@ -7033,8 +7487,8 @@
       "distancesMi": [
         54
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "Mid 37.4 mi: ~294 ft \u00b7 Full 53.9 mi: ~403 ft",
+      "elevationNote": "Published by the organizer at https://www.ridec3.org/events/scratch-n-denton-gravel-grinder",
       "courseUrl": "https://www.bikesignup.com/Race/MD/Denton/CScratchNDenton",
       "routeMaps": [
         {
@@ -7044,6 +7498,18 @@
         {
           "label": "BikeSignup 2027 Registration",
           "url": "https://www.bikesignup.com/Race/MD/Denton/CScratchNDenton"
+        },
+        {
+          "label": "Full RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53693584"
+        },
+        {
+          "label": "Mid RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53995076"
+        },
+        {
+          "label": "Short RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53989495"
         }
       ],
       "terrain": "Caroline County Eastern Shore gravel and hardpack farm tracks (23.7 mi unpaved)."
@@ -7093,8 +7559,8 @@
       "url": "https://www.trans-sylvaniaproductions.com/tcgg",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "40.7 mi: ~3,571 ft \u00b7 71.4 mi: ~6,224 ft",
+      "elevationNote": "Published by the organizer at https://www.trans-sylvaniaproductions.com/tcgg",
       "courseUrl": "https://www.trans-sylvaniaproductions.com/tcgg",
       "routeMaps": [
         {
@@ -7120,8 +7586,8 @@
       "url": "https://www.trans-sylvaniaproductions.com/tegg",
       "status": "confirmed",
       "distancesMi": [],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "35.4 mi: ~3,789 ft \u00b7 47.8 mi: ~5,131 ft",
+      "elevationNote": "Published by the organizer at https://www.trans-sylvaniaproductions.com/tegg",
       "courseUrl": "https://www.trans-sylvaniaproductions.com/tegg",
       "routeMaps": [
         {
@@ -7464,6 +7930,10 @@
         {
           "label": "Official event / course page",
           "url": "https://www.endurancesociety.org/crazy-eight"
+        },
+        {
+          "label": "Gravel 108 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50534057"
         }
       ],
       "terrain": "80% unpaved Green Mountain steep climbs and technical descents."
@@ -7480,16 +7950,16 @@
       "lat": 43.8909,
       "lng": -72.4926,
       "mi": 1669,
-      "dist": "18, 42, 65 mi (+ 5 mi family)",
+      "dist": "18, 40, 60 mi (+ 5 mi family)",
       "url": "https://www.therangervt.com/",
       "status": "confirmed",
       "distancesMi": [
         18,
-        42,
-        65
+        40,
+        60
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "18 mi: just over 2,000 ft \u00b7 40 mi: over 5,000 ft \u00b7 60 mi: more than 7,900 ft",
+      "elevationNote": "Published by the organizer at https://www.therangervt.com/the-ride for the June 5, 2027 rides.",
       "courseUrl": "https://www.therangervt.com/",
       "routeMaps": [
         {
@@ -7517,8 +7987,8 @@
       "distancesMi": [
         55
       ],
-      "elevation": null,
-      "elevationNote": null,
+      "elevation": "55 mi: 7,000 ft",
+      "elevationNote": "Published by the organizer at https://www.vermontoverland.com/",
       "courseUrl": "https://www.vermontoverland.com/",
       "routeMaps": [
         {
@@ -7640,9 +8110,1485 @@
         {
           "label": "Official event / course page",
           "url": "https://crownofmainegravel.com/register"
+        },
+        {
+          "label": "Official Crown of Maine routes page",
+          "url": "https://crownofmainegravel.com/rides"
         }
       ],
       "terrain": "Bangor & Aroostook Trail and remote Northern Maine Aroostook County gravel."
+    },
+    {
+      "id": "gravel-and-wine-temecula",
+      "name": "Gravel & Wine - Temecula",
+      "start": "2027-01-23",
+      "dateLabel": "Jan 23, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "Temecula",
+      "st": "CA",
+      "lat": 33.54109,
+      "lng": -117.05771,
+      "mi": 1153,
+      "dist": "25, 26, 40, 60 mi",
+      "url": "https://www.bikereg.com/76364",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        26,
+        40,
+        60
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/76364",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/76364"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "rancho-rendezvous",
+      "name": "Rancho Rendezvous",
+      "start": "2027-01-23",
+      "dateLabel": "Jan 23, 2027",
+      "month": 1,
+      "season": "Winter",
+      "city": "El Cajon",
+      "st": "CA",
+      "lat": 32.79477,
+      "lng": -116.96253,
+      "mi": 1144,
+      "dist": "64 mi",
+      "url": "https://www.gravelstoke.com/calendar/rancho-rendezvous-2027",
+      "status": "confirmed",
+      "distancesMi": [
+        64
+      ],
+      "elevation": "64 mi: 7,000+ ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.gravelstoke.com/calendar/rancho-rendezvous-2027",
+      "routeMaps": [
+        {
+          "label": "2027 organizer RideWithGPS event",
+          "url": "https://ridewithgps.com/events/517280-rancho-rendezvous-ii"
+        }
+      ],
+      "terrain": "San Diego County gravel, including truck trails."
+    },
+    {
+      "id": "gravel-miami",
+      "name": "City Bikes Gravel Miami",
+      "start": "2027-02-07",
+      "dateLabel": "Feb 7, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Homestead",
+      "st": "FL",
+      "lat": 25.48559,
+      "lng": -80.54044,
+      "mi": 1100,
+      "dist": "28, 47, 88 mi",
+      "url": "https://www.gravelmiami.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        28,
+        47,
+        88
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelmiami.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelmiami.com/"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "gravel-worlds-winter-endurance",
+      "name": "Gravel Worlds: Winter Endurance",
+      "start": "2027-02-20",
+      "dateLabel": "Feb 20, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Seward",
+      "st": "NE",
+      "lat": 40.87988,
+      "lng": -96.96502,
+      "mi": 735,
+      "dist": "15, ~31, ~63 mi",
+      "url": "https://www.gravelworlds.com/winterendurance",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        31,
+        63
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.gravelworlds.com/winterendurance",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.gravelworlds.com/winterendurance"
+        }
+      ],
+      "terrain": "Nearly 100% gravel and dirt roads with rolling hills."
+    },
+    {
+      "id": "farmland-gravel",
+      "name": "Farmland Gravel",
+      "start": "2027-02-20",
+      "dateLabel": "Feb 20, 2027",
+      "month": 2,
+      "season": "Winter",
+      "city": "Saluda",
+      "st": "SC",
+      "lat": 34.00152,
+      "lng": -81.77205,
+      "mi": 968,
+      "dist": "23.2, 35.3, 54.4 mi",
+      "url": "https://farmlandgravel.com/",
+      "status": "confirmed",
+      "distancesMi": [
+        23.2,
+        35.3,
+        54.4
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://farmlandgravel.com/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://farmlandgravel.com/"
+        }
+      ],
+      "terrain": "Gravel and tertiary roads with rolling hills."
+    },
+    {
+      "id": "dirty-pecan",
+      "name": "Dirty Pecan",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Monticello",
+      "st": "FL",
+      "lat": 30.53977,
+      "lng": -83.9167,
+      "mi": 824,
+      "dist": "40, 60, 80, 100, 150, 200 mi",
+      "url": "https://www.bikereg.com/dirtypecan-2027",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        60,
+        80,
+        100,
+        150,
+        200
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/dirtypecan-2027",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/dirtypecan-2027"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "seven-branches-gravel",
+      "name": "Seven Branches Gravel Ride",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Pine Mountain",
+      "st": "GA",
+      "lat": 32.86485,
+      "lng": -84.8541,
+      "mi": 779,
+      "dist": "~20, ~40 mi",
+      "url": "https://runsignup.com/Race/GA/PineMountain/SevenBranchesGravelRide",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        40
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/GA/PineMountain/SevenBranchesGravelRide",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/GA/PineMountain/SevenBranchesGravelRide"
+        }
+      ],
+      "terrain": "Noncompetitive gravel ride through Harris, Meriwether and Troup Counties."
+    },
+    {
+      "id": "dirty-south-roubaix",
+      "name": "The Dirty South Roubaix",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Alto Pass",
+      "st": "IL",
+      "lat": 37.57033,
+      "lng": -89.31759,
+      "mi": 698,
+      "dist": "50K (31.1 mi), 100K+ (62.1+ mi)",
+      "url": "https://runsignup.com/Race/IL/AltoPass/TheDirtySouthRoubaix100k",
+      "status": "confirmed",
+      "distancesMi": [
+        31.1,
+        62.1
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/IL/AltoPass/TheDirtySouthRoubaix100k",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/IL/AltoPass/TheDirtySouthRoubaix100k"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "road-apple-roubaix",
+      "name": "Road Apple Roubaix",
+      "start": "2027-03-06",
+      "dateLabel": "Mar 6, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Garrettsville",
+      "st": "OH",
+      "lat": 41.28422,
+      "lng": -81.09649,
+      "mi": 1201,
+      "dist": "25, 50 mi",
+      "url": "https://www.ohiogravelgrinders.com/event-listings/2027/3/6/road-apple-roubaix",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.ohiogravelgrinders.com/event-listings/2027/3/6/road-apple-roubaix",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.ohiogravelgrinders.com/event-listings/2027/3/6/road-apple-roubaix"
+        }
+      ],
+      "terrain": "Gravel roads with some pavement in Portage and Geauga Counties."
+    },
+    {
+      "id": "hahira-honey-bee",
+      "name": "Gravel Roll - Hahira Honey Bee",
+      "start": "2027-03-13",
+      "dateLabel": "Mar 13, 2027",
+      "month": 3,
+      "season": "Spring",
+      "city": "Hahira",
+      "st": "GA",
+      "lat": 30.99156,
+      "lng": -83.37426,
+      "mi": 855,
+      "dist": "30, 45, 70, 110 mi",
+      "url": "https://www.bikereg.com/hahira-honey-bee",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        45,
+        70,
+        110
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/hahira-honey-bee",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/hahira-honey-bee"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "bedrock-valley-gravel",
+      "name": "Bedrock Valley Gravel Ride",
+      "start": "2027-04-04",
+      "dateLabel": "Apr 4, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Hemet",
+      "st": "CA",
+      "lat": 33.74799,
+      "lng": -116.97239,
+      "mi": 1150,
+      "dist": "1.8, 6.2, 22.4, 44.7, 67 mi (includes youth and kids rides)",
+      "url": "https://runsignup.com/Race/CA/Hemet/BedrockValleyGravelRide",
+      "status": "confirmed",
+      "distancesMi": [
+        1.8,
+        6.2,
+        22.4,
+        44.7,
+        67
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/CA/Hemet/BedrockValleyGravelRide",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/CA/Hemet/BedrockValleyGravelRide"
+        }
+      ],
+      "terrain": "Gravel loops around Diamond Valley Lake."
+    },
+    {
+      "id": "monkey-knife-fight",
+      "name": "Monkey Knife Fight",
+      "start": "2027-04-10",
+      "dateLabel": "Apr 10, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Trexlertown",
+      "st": "PA",
+      "lat": 40.54815,
+      "lng": -75.60574,
+      "mi": 1429,
+      "dist": "33, 50, 70 mi",
+      "url": "https://unpavedpennsylvania.com/monkey-knife-fight/",
+      "status": "confirmed",
+      "distancesMi": [
+        33,
+        50,
+        70
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://unpavedpennsylvania.com/monkey-knife-fight/",
+      "routeMaps": [
+        {
+          "label": "70 mi Gorilla RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53566094"
+        },
+        {
+          "label": "50 mi Baboon RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53566093"
+        },
+        {
+          "label": "33 mi Marmoset RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53566095"
+        }
+      ],
+      "terrain": "Steep hills in southeast Pennsylvania with unpaved road sectors."
+    },
+    {
+      "id": "montana-gravel-challenge",
+      "name": "Montana Gravel Challenge",
+      "start": "2027-04-16",
+      "dateLabel": "Apr 16\u201318, 2027",
+      "month": 4,
+      "season": "Spring",
+      "city": "Huson",
+      "st": "MT",
+      "lat": 47.03131,
+      "lng": -114.32734,
+      "mi": 1457,
+      "dist": "3 stages: 10.7, 58.7, 45 mi",
+      "url": "https://runsignup.com/Race/MT/Huson/MontanaHellRide",
+      "status": "confirmed",
+      "distancesMi": [
+        10.7,
+        45,
+        58.7
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MT/Huson/MontanaHellRide",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MT/Huson/MontanaHellRide"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "garbage-mountain-gravel-grinder",
+      "name": "The Steel Dynamics Garbage Mountain Gravel Grinder",
+      "start": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Terre Haute",
+      "st": "IN",
+      "lat": 39.4667,
+      "lng": -87.41391,
+      "mi": 863,
+      "dist": "35, 63 mi",
+      "url": "https://runsignup.com/Race/IN/TerreHaute/GarbageMountainGravelGrinder",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        63
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/IN/TerreHaute/GarbageMountainGravelGrinder",
+      "routeMaps": [
+        {
+          "label": "63 mi long route RideWithGPS",
+          "url": "https://ridewithgps.com/routes/35681209"
+        },
+        {
+          "label": "35 mi medium route RideWithGPS",
+          "url": "https://ridewithgps.com/routes/35710444"
+        }
+      ],
+      "terrain": "Chunky gravel, dirt roads, a bit of pavement and a few hills."
+    },
+    {
+      "id": "waterloo-gg-gravel",
+      "name": "Waterloo G+G Gravel Race",
+      "start": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Grass Lake",
+      "st": "MI",
+      "lat": 42.25087,
+      "lng": -84.21301,
+      "mi": 1117,
+      "dist": "11 mi, 50K, 100K",
+      "url": "https://runsignup.com/Race/MI/GrassLake/WaterlooGGGravelRace",
+      "status": "confirmed",
+      "distancesMi": [
+        11,
+        31.1,
+        62.1
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MI/GrassLake/WaterlooGGGravelRace",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MI/GrassLake/WaterlooGGGravelRace"
+        }
+      ],
+      "terrain": "Mostly dirt and rock roads in Waterloo Recreational Area, with some paved sections."
+    },
+    {
+      "id": "mammoth-endurance-gravel",
+      "name": "MAMMOTH Endurance Gravel",
+      "start": "2027-05-01",
+      "dateLabel": "May 1, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Wellsboro",
+      "st": "PA",
+      "lat": 41.75146,
+      "lng": -77.29292,
+      "mi": 1386,
+      "dist": "29, 71, 136 mi",
+      "url": "https://www.bikereg.com/mammoth-endurance-gravel",
+      "status": "confirmed",
+      "distancesMi": [
+        29,
+        71,
+        136
+      ],
+      "elevation": "136 mi: ~13,000+ ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.bikereg.com/mammoth-endurance-gravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/mammoth-endurance-gravel"
+        }
+      ],
+      "terrain": "Gravel roads around Wellsboro and the Pennsylvania Grand Canyon."
+    },
+    {
+      "id": "jersey-gravel-grinder",
+      "name": "Jersey Gravel Grinder",
+      "start": "2027-05-02",
+      "dateLabel": "May 2, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Bedminster",
+      "st": "NJ",
+      "lat": 40.66267,
+      "lng": -74.64678,
+      "mi": 1478,
+      "dist": "40 mi (60K), 65 mi (100K), 90 mi (150K), 125 mi (200K)",
+      "url": "https://www.bikereg.com/78204",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        65,
+        90,
+        125
+      ],
+      "elevation": "40 mi: 2,500 ft \u00b7 65 mi: 4,000 ft \u00b7 90 mi: 6,200 ft \u00b7 125 mi: 9,000 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.bikereg.com/78204",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78204"
+        }
+      ],
+      "terrain": "Mixed-surface backroads, dirt lanes and gravel."
+    },
+    {
+      "id": "white-squirrel-roubaix",
+      "name": "White Squirrel Roubaix",
+      "start": "2027-05-15",
+      "dateLabel": "May 15, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Olney",
+      "st": "IL",
+      "lat": 38.72965,
+      "lng": -88.08469,
+      "mi": 802,
+      "dist": "100K / 62 mi gravel",
+      "url": "https://runsignup.com/Race/IL/Olney/WhiteSquirrelRoubaix",
+      "status": "confirmed",
+      "distancesMi": [
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/IL/Olney/WhiteSquirrelRoubaix",
+      "routeMaps": [
+        {
+          "label": "100K gravel RideWithGPS",
+          "url": "https://ridewithgps.com/routes/58240588"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "southwest-idaho-gravel",
+      "name": "Southwest Idaho Gravel",
+      "start": "2027-05-22",
+      "dateLabel": "May 22, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Boise",
+      "st": "ID",
+      "lat": 43.61662,
+      "lng": -116.20089,
+      "mi": 1369,
+      "dist": "40, 74, 94 mi",
+      "url": "https://runsignup.com/Race/ID/Boise/raceboisebackcountry",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        74,
+        94
+      ],
+      "elevation": "40 mi: 1,300 ft \u00b7 74 mi: 6,700 ft \u00b7 94 mi: 8,500 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/ID/Boise/raceboisebackcountry",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/ID/Boise/raceboisebackcountry"
+        }
+      ],
+      "terrain": "High-desert gravel roads and backcountry public lands."
+    },
+    {
+      "id": "grasshopper-ukiah-mendo",
+      "name": "Grasshopper Adventure Series: Ukiah Mendo Gravel Epic",
+      "start": "2027-05-23",
+      "dateLabel": "May 23, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Ukiah",
+      "st": "CA",
+      "lat": 39.15017,
+      "lng": -123.20779,
+      "mi": 1564,
+      "dist": "23, 34, 76 mi",
+      "url": "https://www.grasshopperadventureseries.com/ukiah-mendo-gravel-epic",
+      "status": "confirmed",
+      "distancesMi": [
+        23,
+        34,
+        76
+      ],
+      "elevation": "23 mi: 2,291 ft \u00b7 34 mi: 3,897 ft \u00b7 76 mi: 8,420 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.grasshopperadventureseries.com/ukiah-mendo-gravel-epic",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.grasshopperadventureseries.com/ukiah-mendo-gravel-epic"
+        }
+      ],
+      "terrain": "Mixed terrain, mostly dirt and gravel on private Mendocino Redwoods property, with some pavement."
+    },
+    {
+      "id": "bonnie-clyde-ambush-gravel",
+      "name": "Bonnie & Clyde Ambush Gravel & Run",
+      "start": "2027-05-29",
+      "dateLabel": "May 29, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Gibsland",
+      "st": "LA",
+      "lat": 32.54404,
+      "lng": -93.05294,
+      "mi": 318,
+      "dist": "18, 32, 68 mi (approximate mixed-surface routes)",
+      "url": "https://runsignup.com/Race/LA/Gibsland/BonnieClydeAmbushRideRun",
+      "status": "confirmed",
+      "distancesMi": [
+        18,
+        32,
+        68
+      ],
+      "elevation": "18 mi: 750 ft \u00b7 32 mi: 1,300 ft \u00b7 68 mi: 2,700 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/LA/Gibsland/BonnieClydeAmbushRideRun",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/LA/Gibsland/BonnieClydeAmbushRideRun"
+        }
+      ],
+      "terrain": "Mixed-surface gravel-bike ride on paved rolling roads and compacted dirt with some gravel."
+    },
+    {
+      "id": "mine-hill-gravel-challenge",
+      "name": "Mine Hill Gravel Challenge",
+      "start": "2027-05-30",
+      "dateLabel": "May 30, 2027",
+      "month": 5,
+      "season": "Spring",
+      "city": "Roxbury",
+      "st": "CT",
+      "lat": 41.55683,
+      "lng": -73.30889,
+      "mi": 1566,
+      "dist": "26, 39 mi",
+      "url": "https://steependurance.com/event/gravel-bike-race/mine-hill-gravel-challenge/",
+      "status": "confirmed",
+      "distancesMi": [
+        26,
+        39
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://steependurance.com/event/gravel-bike-race/mine-hill-gravel-challenge/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://steependurance.com/event/gravel-bike-race/mine-hill-gravel-challenge/"
+        }
+      ],
+      "terrain": "Country gravel and soft dirt roads in Northwest Connecticut."
+    },
+    {
+      "id": "keuka-lake-gravel-classic",
+      "name": "Keuka Lake Gravel Classic",
+      "start": "2027-06-06",
+      "dateLabel": "Jun 6, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Hammondsport",
+      "st": "NY",
+      "lat": 42.50152,
+      "lng": -77.18712,
+      "mi": 1416,
+      "dist": "50K (31 mi), 100K (62 mi), plus noncompetitive Nugget course",
+      "url": "https://www.bikereg.com/78343",
+      "status": "confirmed",
+      "distancesMi": [
+        31,
+        62
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78343",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78343"
+        }
+      ],
+      "terrain": "Gravel and mixed-surface dirt roads in the Finger Lakes."
+    },
+    {
+      "id": "skull-crusher-seg",
+      "name": "Skull Crusher",
+      "start": "2027-06-12",
+      "dateLabel": "Jun 12, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Washington",
+      "st": "GA",
+      "lat": 33.73679,
+      "lng": -82.73931,
+      "mi": 910,
+      "dist": "15, 28, 50, 70 mi",
+      "url": "https://www.southeastgravel.com/skull-crusher",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        28,
+        50,
+        70
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.southeastgravel.com/skull-crusher",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.southeastgravel.com/skull-crusher"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "loudoun-1725-gravel",
+      "name": "Loudoun 1725 Gravel Grinder",
+      "start": "2027-06-13",
+      "dateLabel": "Jun 13, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Middleburg",
+      "st": "VA",
+      "lat": 38.96902,
+      "lng": -77.73551,
+      "mi": 1283,
+      "dist": "40, 60, 80 mi",
+      "url": "https://runsignup.com/Race/VA/Middleburg/Loudoun1725GravelGrinder",
+      "status": "confirmed",
+      "distancesMi": [
+        40,
+        60,
+        80
+      ],
+      "elevation": "40 mi: 2,000+ ft \u00b7 60 mi: 3,300+ ft \u00b7 80 mi: 5,000+ ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/VA/Middleburg/Loudoun1725GravelGrinder",
+      "routeMaps": [
+        {
+          "label": "40 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50274210"
+        },
+        {
+          "label": "60 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50274406"
+        },
+        {
+          "label": "80 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50274591"
+        }
+      ],
+      "terrain": "Historic crushed-rock gravel roads in Loudoun County; routes are 93\u201395% gravel."
+    },
+    {
+      "id": "big-sky-gravel",
+      "name": "Big Sky Gravel",
+      "start": "2027-06-26",
+      "dateLabel": "Jun 26, 2027",
+      "month": 6,
+      "season": "Summer",
+      "city": "Red Lodge",
+      "st": "MT",
+      "lat": 45.1859,
+      "lng": -109.24706,
+      "mi": 1205,
+      "dist": "22, 50, 100 mi",
+      "url": "https://runsignup.com/Race/MT/RedLodge/BigSkyGravelTour",
+      "status": "confirmed",
+      "distancesMi": [
+        22,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MT/RedLodge/BigSkyGravelTour",
+      "routeMaps": [
+        {
+          "label": "22 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/40451859"
+        },
+        {
+          "label": "50 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/44870343"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/44870279"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "koocanusa-scramble",
+      "name": "Koocanusa Scramble",
+      "start": "2027-07-10",
+      "dateLabel": "Jul 10, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Rexford",
+      "st": "MT",
+      "lat": 48.89941,
+      "lng": -115.17212,
+      "mi": 1579,
+      "dist": "20, 43.4, 44.2, 89.7 mi",
+      "url": "https://runsignup.com/Race/MT/Rexford/KoocanusaRamble",
+      "status": "confirmed",
+      "distancesMi": [
+        20,
+        43.4,
+        44.2,
+        89.7
+      ],
+      "elevation": "20 mi: 2,000 ft \u00b7 43.4 mi e-bike: 4,741 ft \u00b7 44.2 mi: 4,757 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/MT/Rexford/KoocanusaRamble",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MT/Rexford/KoocanusaRamble"
+        }
+      ],
+      "terrain": "Backcountry gravel and mixed-surface loops in the Salish Mountains."
+    },
+    {
+      "id": "get-lost-gravel",
+      "name": "Get Lost Gravel",
+      "start": "2027-07-11",
+      "dateLabel": "Jul 11, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Hamilton",
+      "st": "MT",
+      "lat": 46.2472,
+      "lng": -114.15555,
+      "mi": 1412,
+      "dist": "32, 47, 82\u201383 mi",
+      "url": "https://runsignup.com/Race/MT/Hamilton/GetLostGravel",
+      "status": "confirmed",
+      "distancesMi": [
+        32,
+        47,
+        82
+      ],
+      "elevation": "32 mi: 2,700 ft \u00b7 47 mi: 4,100 ft \u00b7 82 mi: 6,100 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/MT/Hamilton/GetLostGravel",
+      "routeMaps": [
+        {
+          "label": "The Forge RideWithGPS",
+          "url": "https://ridewithgps.com/routes/51917637"
+        },
+        {
+          "label": "The Smelter RideWithGPS",
+          "url": "https://ridewithgps.com/routes/50839755"
+        },
+        {
+          "label": "The Prospector RideWithGPS",
+          "url": "https://ridewithgps.com/routes/53729260"
+        }
+      ],
+      "terrain": "Backcountry gravel loops in the Bitterroot Valley, with some short singletrack."
+    },
+    {
+      "id": "tour-de-gravelly",
+      "name": "Tour de Gravelly",
+      "start": "2027-07-18",
+      "dateLabel": "Jul 18, 2027",
+      "month": 7,
+      "season": "Summer",
+      "city": "Ennis",
+      "st": "MT",
+      "lat": 45.34882,
+      "lng": -111.7297,
+      "mi": 1288,
+      "dist": "37.7, 60.7 mi",
+      "url": "https://runsignup.com/Race/MT/Ennis/TourdeGravelly",
+      "status": "confirmed",
+      "distancesMi": [
+        37.7,
+        60.7
+      ],
+      "elevation": "60.7 mi: 7,600+ ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/MT/Ennis/TourdeGravelly",
+      "routeMaps": [
+        {
+          "label": "60.7 mi The Beast Garmin",
+          "url": "https://connect.garmin.com/app/course/506769499"
+        },
+        {
+          "label": "37.7 mi The Animal Garmin",
+          "url": "https://connect.garmin.com/app/course/506502405"
+        }
+      ],
+      "terrain": "High-altitude gravel over the Gravelly mountain range into the Ruby Valley."
+    },
+    {
+      "id": "guts-gravel-glory",
+      "name": "Guts Gravel Glory",
+      "start": "2027-08-01",
+      "dateLabel": "Aug 1, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Chesterfield",
+      "st": "VA",
+      "lat": 37.37779,
+      "lng": -77.50467,
+      "mi": 1258,
+      "dist": "19, 36, 50 mi",
+      "url": "https://runsignup.com/Race/VA/Chesterfield/GutsGravelGlory",
+      "status": "confirmed",
+      "distancesMi": [
+        19,
+        36,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/VA/Chesterfield/GutsGravelGlory",
+      "routeMaps": [
+        {
+          "label": "GGG course RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56398739"
+        }
+      ],
+      "terrain": "Dirt roads and paths at Pocahontas State Park."
+    },
+    {
+      "id": "garden-city-gravel",
+      "name": "Garden City Gravel",
+      "start": "2027-08-21",
+      "dateLabel": "Aug 21, 2027",
+      "month": 8,
+      "season": "Summer",
+      "city": "Huson",
+      "st": "MT",
+      "lat": 47.03131,
+      "lng": -114.32734,
+      "mi": 1457,
+      "dist": "55, 110 mi",
+      "url": "https://runsignup.com/Race/MT/Huson/GardenCityGravel",
+      "status": "confirmed",
+      "distancesMi": [
+        55,
+        110
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MT/Huson/GardenCityGravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MT/Huson/GardenCityGravel"
+        }
+      ],
+      "terrain": "Gravel in the 9 Mile Valley west of Missoula."
+    },
+    {
+      "id": "snallygaster-200",
+      "name": "The Snallygaster 200",
+      "start": "2027-09-11",
+      "dateLabel": "Sep 11, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Oakland",
+      "st": "MD",
+      "lat": 39.40991,
+      "lng": -79.40627,
+      "mi": 1213,
+      "dist": "100K, 100, 200 mi",
+      "url": "https://www.thetinycornerbikeshop.com/general-8",
+      "status": "confirmed",
+      "distancesMi": [
+        62.1,
+        100,
+        200
+      ],
+      "elevation": "100K: ~7,000 ft \u00b7 100 mi: ~12,000 ft \u00b7 200 mi: ~22,000 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.thetinycornerbikeshop.com/general-8",
+      "routeMaps": [
+        {
+          "label": "200 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/40782322"
+        },
+        {
+          "label": "100 mi RideWithGPS",
+          "url": "https://ridewithgps.com/routes/40946496"
+        },
+        {
+          "label": "100K RideWithGPS",
+          "url": "https://ridewithgps.com/routes/56943318"
+        }
+      ],
+      "terrain": "Self-supported gravel and bikepacking routes in western Maryland and Preston County; the 200-mile route is 65\u201370% gravel/dirt/rural roads."
+    },
+    {
+      "id": "pinewood-showdown",
+      "name": "The Pinewood Showdown",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Lakeside",
+      "st": "AZ",
+      "lat": 34.20187,
+      "lng": -109.91551,
+      "mi": 761,
+      "dist": "25, 40, ~80 mi",
+      "url": "https://www.bikereg.com/pinewoodshowdown",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        40,
+        80
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/pinewoodshowdown",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/pinewoodshowdown"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "hazzard-county-gravel-run",
+      "name": "Hazzard County Gravel Run",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Union Point",
+      "st": "GA",
+      "lat": 33.61568,
+      "lng": -83.0746,
+      "mi": 890,
+      "dist": "15, 28, 50, 70 mi",
+      "url": "https://www.southeastgravel.com/hazzard-county-gravel-run",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        28,
+        50,
+        70
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.southeastgravel.com/hazzard-county-gravel-run",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.southeastgravel.com/hazzard-county-gravel-run"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "dirty-mitten-gravel",
+      "name": "The Dirty Mitten Gravel Bike Race",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Middleville",
+      "st": "MI",
+      "lat": 42.71309,
+      "lng": -85.46196,
+      "mi": 1095,
+      "dist": "10, 28, 50 mi",
+      "url": "https://runsignup.com/Race/MI/Middleville/TheDirtyMittenGravelBikeRace",
+      "status": "confirmed",
+      "distancesMi": [
+        10,
+        28,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MI/Middleville/TheDirtyMittenGravelBikeRace",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MI/Middleville/TheDirtyMittenGravelBikeRace"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "mora-graveloppet",
+      "name": "Mora GraveLoppet Race",
+      "start": "2027-09-18",
+      "dateLabel": "Sep 18, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Mora",
+      "st": "MN",
+      "lat": 45.87636,
+      "lng": -93.29695,
+      "mi": 1105,
+      "dist": "~25, ~50, ~100 mi",
+      "url": "https://runsignup.com/Race/MN/Mora/MoraBikeTour",
+      "status": "confirmed",
+      "distancesMi": [
+        25,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MN/Mora/MoraBikeTour",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MN/Mora/MoraBikeTour"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "maine-woods-rambler",
+      "name": "Maine Woods Rambler",
+      "start": "2027-09-25",
+      "dateLabel": "Sep 25, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Greenville",
+      "st": "ME",
+      "lat": 45.45896,
+      "lng": -69.59168,
+      "mi": 1845,
+      "dist": "19, 32, 55, 79, 100 mi",
+      "url": "https://www.bikemaine.org/the-maine-woods-rambler/",
+      "status": "confirmed",
+      "distancesMi": [
+        19,
+        32,
+        55,
+        79,
+        100
+      ],
+      "elevation": "19 mi: 1,300 ft \u00b7 32 mi: 2,000 ft \u00b7 55 mi: 4,200 ft \u00b7 79 mi: 6,800 ft \u00b7 100 mi: 7,700 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.bikemaine.org/the-maine-woods-rambler/",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikemaine.org/the-maine-woods-rambler/"
+        }
+      ],
+      "terrain": "Mostly 100% gravel roads in Maine\u2019s 100-Mile Wilderness; longer routes include rugged sections."
+    },
+    {
+      "id": "lone-wolf-gravel",
+      "name": "The Lone Wolf Gravel Race",
+      "start": "2027-09-26",
+      "dateLabel": "Sep 26, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Iron Mountain",
+      "st": "MI",
+      "lat": 45.91628,
+      "lng": -87.99001,
+      "mi": 1202,
+      "dist": "8, 36, 50, 100 mi",
+      "url": "https://runsignup.com/Race/MI/IronMountain/TheLoneWolfGravelRace",
+      "status": "confirmed",
+      "distancesMi": [
+        8,
+        36,
+        50,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MI/IronMountain/TheLoneWolfGravelRace",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MI/IronMountain/TheLoneWolfGravelRace"
+        }
+      ],
+      "terrain": "Upper Peninsula gravel courses; navigation requires a GPS device."
+    },
+    {
+      "id": "jersey-gravel-grinder-deux",
+      "name": "Jersey Gravel Grinder Deux",
+      "start": "2027-09-26",
+      "dateLabel": "Sep 26, 2027",
+      "month": 9,
+      "season": "Fall",
+      "city": "Bedminster",
+      "st": "NJ",
+      "lat": 40.66267,
+      "lng": -74.64678,
+      "mi": 1478,
+      "dist": "35, 65, 100 mi",
+      "url": "https://www.bikereg.com/78204",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        65,
+        100
+      ],
+      "elevation": "35 mi: 2,300 ft \u00b7 65 mi: 4,400 ft \u00b7 100 mi: 7,000 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://www.bikereg.com/78204",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78204"
+        }
+      ],
+      "terrain": "Mixed-surface backroads, dirt lanes and gravel."
+    },
+    {
+      "id": "opelika-okey-dokey",
+      "name": "Gravel Roll - Opelika Okey Dokey",
+      "start": "2027-10-02",
+      "dateLabel": "Oct 2, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Opelika",
+      "st": "AL",
+      "lat": 32.64901,
+      "lng": -85.37933,
+      "mi": 747,
+      "dist": "~25\u201335, ~60\u201370, ~90\u2013100 mi (2027 courses being updated)",
+      "url": "https://www.bikereg.com/78092",
+      "status": "confirmed",
+      "distancesMi": [],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.bikereg.com/78092",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.bikereg.com/78092"
+        }
+      ],
+      "terrain": "Rolling terrain on hard red dirt interspersed with some gravel."
+    },
+    {
+      "id": "alkemist-gravel-fest",
+      "name": "The AlKEMist Gravel Fest",
+      "start": "2027-10-02",
+      "dateLabel": "Oct 2, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Mandan",
+      "st": "ND",
+      "lat": 46.82641,
+      "lng": -100.8897,
+      "mi": 1156,
+      "dist": "30, 55 mi",
+      "url": "https://runsignup.com/Race/ND/Mandan/TheAlKEMistGravelFest",
+      "status": "confirmed",
+      "distancesMi": [
+        30,
+        55
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/ND/Mandan/TheAlKEMistGravelFest",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/ND/Mandan/TheAlKEMistGravelFest"
+        }
+      ],
+      "terrain": "Gravel, minimum-maintenance roads and prairie climbs in Morton County."
+    },
+    {
+      "id": "rode-to-hell-gravel",
+      "name": "Rode to Hell Gravel Bike Race",
+      "start": "2027-10-03",
+      "dateLabel": "Oct 3, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Chelsea",
+      "st": "MI",
+      "lat": 42.31802,
+      "lng": -84.02022,
+      "mi": 1127,
+      "dist": "22, 43, 70, 100 mi",
+      "url": "https://runsignup.com/Race/MI/Chelsea/RodetoHellGravelBikeRace",
+      "status": "confirmed",
+      "distancesMi": [
+        22,
+        43,
+        70,
+        100
+      ],
+      "elevation": "43 mi: ~1,466 ft \u00b7 70 mi: ~2,550 ft \u00b7 100 mi: ~3,337 ft",
+      "elevationNote": "Published on the official event/registration source.",
+      "courseUrl": "https://runsignup.com/Race/MI/Chelsea/RodetoHellGravelBikeRace",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MI/Chelsea/RodetoHellGravelBikeRace"
+        }
+      ],
+      "terrain": "Mostly gravel roads with smaller paved segments."
+    },
+    {
+      "id": "carolina-reapers-revenge",
+      "name": "Carolina Reaper's Revenge",
+      "start": "2027-10-09",
+      "dateLabel": "Oct 9, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "McCormick",
+      "st": "SC",
+      "lat": 33.91259,
+      "lng": -82.2939,
+      "mi": 938,
+      "dist": "15, 46, 71 mi",
+      "url": "https://www.southeastgravel.com/2026-carolina-reaper-revenge",
+      "status": "confirmed",
+      "distancesMi": [
+        15,
+        46,
+        71
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://www.southeastgravel.com/2026-carolina-reaper-revenge",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://www.southeastgravel.com/2026-carolina-reaper-revenge"
+        }
+      ],
+      "terrain": null
+    },
+    {
+      "id": "smoking-tiger-gravel",
+      "name": "Smoking Tiger Gravel Race",
+      "start": "2027-10-23",
+      "dateLabel": "Oct 23, 2027",
+      "month": 10,
+      "season": "Fall",
+      "city": "Rogersville",
+      "st": "MO",
+      "lat": 37.11737,
+      "lng": -93.05692,
+      "mi": 544,
+      "dist": "32, 46, 73 mi",
+      "url": "https://runsignup.com/Race/MO/Rogersville/SmokingTigerGravelRaceSpringfieldMO",
+      "status": "confirmed",
+      "distancesMi": [
+        32,
+        46,
+        73
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/MO/Rogersville/SmokingTigerGravelRaceSpringfieldMO",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/MO/Rogersville/SmokingTigerGravelRaceSpringfieldMO"
+        }
+      ],
+      "terrain": "Mostly gravel, with backroad gravel and punchy Ozark rollers."
+    },
+    {
+      "id": "camp-gravelujah",
+      "name": "Camp Gravelujah",
+      "start": "2027-11-06",
+      "dateLabel": "Nov 6, 2027",
+      "month": 11,
+      "season": "Fall",
+      "city": "Guthrie",
+      "st": "OK",
+      "lat": 35.87892,
+      "lng": -97.42528,
+      "mi": 388,
+      "dist": "10, 30, 50 mi",
+      "url": "https://runsignup.com/Race/OK/Guthrie/TwinCedarsGravelEvent",
+      "status": "confirmed",
+      "distancesMi": [
+        10,
+        30,
+        50
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/OK/Guthrie/TwinCedarsGravelEvent",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/OK/Guthrie/TwinCedarsGravelEvent"
+        }
+      ],
+      "terrain": "Canopy-covered gravel roads and scenic B roads."
+    },
+    {
+      "id": "old-florida-gravel",
+      "name": "Old Florida Gravel",
+      "start": "2027-11-07",
+      "dateLabel": "Nov 7, 2027",
+      "month": 11,
+      "season": "Fall",
+      "city": "Lake City",
+      "st": "FL",
+      "lat": 30.18943,
+      "lng": -82.63948,
+      "mi": 901,
+      "dist": "35, 70, 100 mi",
+      "url": "https://runsignup.com/Race/FL/LakeCity/OldFloridaGravel",
+      "status": "confirmed",
+      "distancesMi": [
+        35,
+        70,
+        100
+      ],
+      "elevation": null,
+      "elevationNote": null,
+      "courseUrl": "https://runsignup.com/Race/FL/LakeCity/OldFloridaGravel",
+      "routeMaps": [
+        {
+          "label": "Official event / course page",
+          "url": "https://runsignup.com/Race/FL/LakeCity/OldFloridaGravel"
+        }
+      ],
+      "terrain": "Dirt roads and gravel through rural North Florida."
     }
   ]
 }
